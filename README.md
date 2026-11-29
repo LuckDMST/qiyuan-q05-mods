@@ -15,7 +15,7 @@
 
 | Что нужно | Страница и загрузка | LSPosed |
 | --- | --- | --- |
-| Перевести меню, настройки и климат | [Русский интерфейс](docs/modules/russian-ui.md) · [Скачать](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/russian-ui-code349) | 1.9.2 (7024). На 2.2.1 (7912) включён код 353. |
+| Перевести меню, настройки и климат | [Русский интерфейс](docs/modules/russian-ui.md) · [Скачать](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-ru-3.44) | 1.9.2 (7024). На 2.2.1 (7912) включён код 353. |
 | Показать карты на приборке | [Навигация на приборке](docs/modules/cluster-navigation.md) · [Скачать](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/yandex-cluster-0.56-test) | 1.9.2 (7024). На 2.2.1 (7912) включён код 95. |
 | Изменить масштаб отдельных приложений на центральном экране | [Масштаб приложений](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-app-scale-0.1-preview) | 1.9.2 (7024) для опубликованной 0.1. Отдельная сборка 0.2 с API 100 отключается на 2.2.1. |
 | Настроить плитки и разделение экрана | [Интерфейс и настройки](docs/modules/interface-tweaks.md) · [Скачать](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/interface-tweaks-code52) | 1.9.2 (7024). На 2.2.1 (7912) включён код 65. |
