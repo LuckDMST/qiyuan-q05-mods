@@ -2,33 +2,47 @@
   "schemaVersion": 1,
   "modules": {
     "io.github.luckdmst.qiyuanq05": {
-      "versionCode": 356
+      "versionCode": 356,
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.46/qiyuan-q05-russian-ui-3.46.apk",
+      "sha256": "5ae2dae2f0b0588240ce4528645199b3cb4e2167e2ca4a8abf5ee950e45c4483"
     },
     "io.github.luckdmst.q05.yandexcluster": {
-      "versionCode": 95
+      "versionCode": 95,
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.95-test/yandex-cluster-0.95-test.apk",
+      "sha256": "127bea9301f60519a54d2cf5fb5d307cb1137d164159796e2b8297afc549a96c"
     },
     "io.github.luckdmst.q05.interface": {
-      "versionCode": 60
+      "versionCode": 60,
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-v0.1.59-dock-edit/q05-interface-preview.apk",
+      "sha256": "83fdb874db0b929e72c7c93529ca9725386247095457a9c927675dd458494c15"
     },
     "io.github.luckdmst.q05.appworkspace": {
-      "versionCode": 7
+      "versionCode": 7,
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-workspace-code7/qiyuan-q05-app-workspace-code7.apk",
+      "sha256": "266cbc65b8e820e5415570a0db595f90790a1cfa99af862ff3a58f22f2147332"
     },
     "io.github.luckdmst.q05.alicevoice": {
-      "versionCode": 10
+      "versionCode": 10,
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code10/qiyuan-q05-alice-voice-code10.apk",
+      "sha256": "9a90e8630e3624570b5ae8f04e56f69f64fba4d12fa86d0e9bd7263d9f076b41"
     },
     "io.github.luckdmst.q05.gigaasr": {
-      "versionCode": 41
+      "versionCode": 41,
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-giga-asr-0.41-q05-app-label/q05-giga-asr-0.41-q05-app-label.apk",
+      "sha256": "581747e35bc2b589b2963ed113fdef02dcc70678114a888aa44f9b0b25e767ae"
     },
     "io.github.luckdmst.q05.appscale": {
-      "versionCode": 1
+      "versionCode": 1,
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-app-scale-0.1-preview/q05-app-scale-0.1-preview.apk",
+      "sha256": "16faafb913c0d6a74b6b50e3a63691fa71edde8cd683d5a133f18076362a906d"
     }
   },
   "service": {
     "packageId": "io.github.luckdmst.q05.service",
-    "versionCode": 115,
-    "versionName": "0.7.98",
-    "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-0.7.98/q05-service-0.7.98.apk",
-    "sha256": "6a17a5d9d959416a848a36dd71d316af97d9855edf2fb3d5dddef0cd0cd5bfc5"
+    "versionCode": 117,
+    "versionName": "1.0.0",
+    "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.0/q05-service-1.0.0.apk",
+    "sha256": "41c1193186a550969b86c0dd66ee1441928017e6014c0d348201ae568d02b8b2"
   },
   "moduleVariants": {
     "io.github.luckdmst.q05.appscale": [
@@ -36,13 +50,17 @@
         "versionCode": 4,
         "lsposedVersionCodes": [
           7024
-        ]
+        ],
+        "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-app-scale-0.4-preview/q05-app-scale-0.4-preview.apk",
+        "sha256": "b341e46b3a38294a00c97a46a5538e4e1aca522eb095b76422940ec980630257"
       },
       {
         "versionCode": 5,
         "lsposedVersionCodes": [
           7912
-        ]
+        ],
+        "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-app-scale-0.5-api102-preview/q05-app-scale-0.5-api102-preview.apk",
+        "sha256": "d07f1306e5a9dbc097003572e0c64a81487e8c470932d10bfbe5f9cb36beeeb0"
       }
     ]
   }
