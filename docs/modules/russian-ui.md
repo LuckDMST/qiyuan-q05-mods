@@ -6,9 +6,9 @@
 
 ## Скачать
 
-[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.44/qiyuan-q05-russian-ui-3.44.apk) · [Описание выпуска](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-ru-3.44)
+[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.46/qiyuan-q05-russian-ui-3.46.apk) · [Описание выпуска](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-ru-3.46)
 
-SHA-256 APK: `9E30F06F5FC487DADF9F86EEDEFE1C29A9338F9D7DE3CE73316D68D7AC0299DC`.
+SHA-256 APK: `5AE2DAE2F0B0588240CE4528645199B3CB4E2167E2CA4A8ABF5EE950E45C4483`.
 
 ## Что понадобится
 
@@ -26,7 +26,7 @@ SHA-256 APK: `9E30F06F5FC487DADF9F86EEDEFE1C29A9338F9D7DE3CE73316D68D7AC0299DC`.
 
 ## Что проверено
 
-Новые правки NetEase, WeChat и CarPlay прошли офлайн-проверки. Их отображение и работа новых хуков на ГУ ещё требуют проверки. В области LSPosed проверьте отметки этих приложений.
+Новые правки NetEase, WeChat, CarPlay и AISpace прошли офлайн-проверки. Их отображение и работа новых хуков на ГУ ещё требуют проверки. В области LSPosed проверьте отметки этих приложений.
 
 На B216 проверена страница «Вождение» после синхронизации таблиц. Другие экраны проверены частично. Этот выпуск не является полным переводом всех экранов.
 
