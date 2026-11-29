@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "modules": {
     "io.github.luckdmst.qiyuanq05": {
-      "versionCode": 350
+      "versionCode": 354
     },
     "io.github.luckdmst.q05.yandexcluster": {
       "versionCode": 95
