@@ -1,49 +1,52 @@
 # Changan Qiyuan Q05 LU+ — русификация и модули
 
-Этот проект помогает пользоваться русским интерфейсом на центральном экране и приборке Changan Qiyuan Q05 Laser Ultra Plus. Здесь собраны Android-модули, установщик для приборки, аудиопримеры и понятные инструкции.
+Здесь собраны русские переводы и модули для Changan Qiyuan Q05 Laser Ultra Plus: для центрального экрана, приборки и голосовых функций.
 
-Откройте страницу нужного модуля: там указаны требования, установка и то, что уже проверено. Модули и установщик рассчитаны на ГУ B216; отдельные функции ещё требуют проверки.
+## Установка
 
-## Установить модуль
+1. Откройте страницу нужного модуля и скачайте файл.
+2. Проверьте требования к автомобилю и программам.
+3. Установите файл по инструкции модуля.
+4. Для Android-модулей включите его в LSPosed только для указанных приложений.
 
-> Перед включением русского интерфейса отключите в LSPosed другие русификаторы, если они работают с теми же приложениями. Для каждого приложения оставляйте включённым только один переводчик.
+> Перед включением русского интерфейса отключите в LSPosed другие русификаторы для тех же приложений. Для каждого приложения оставляйте включённым только один переводчик.
 
-1. Откройте страницу нужного модуля и скачайте файл из раздела «Скачать».
-2. Для Android-модулей проверьте версию LSPosed в таблице и на странице выбранного модуля.
-3. Установите файл по инструкции модуля и включите только указанные приложения.
-4. Проверяйте результат на стоянке.
+## Модули
 
-| Что нужно | Страница и загрузка | LSPosed |
+| Назначение | Инструкция | Скачать |
 | --- | --- | --- |
-| Перевести меню, настройки и климат | [Русский интерфейс](docs/modules/russian-ui.md) · [Скачать](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-ru-3.46) | 1.9.2 (7024). На 2.2.1 (7912) включён код 353. |
-| Показать карты на приборке | [Навигация на приборке](docs/modules/cluster-navigation.md) · [Скачать](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/yandex-cluster-0.56-test) | 1.9.2 (7024). На 2.2.1 (7912) включён код 95. |
-| Изменить масштаб отдельных приложений на центральном экране | [Масштаб приложений](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-app-scale-0.1-preview) | 1.9.2 (7024) для опубликованной 0.1. Отдельная сборка 0.2 с API 100 отключается на 2.2.1. |
-| Настроить плитки и разделение экрана | [Интерфейс и настройки](docs/modules/interface-tweaks.md) · [Скачать](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/interface-tweaks-code52) | 1.9.2 (7024). На 2.2.1 (7912) включён код 65. |
-| Исправить размер окна EzMod | [Рабочая область](docs/modules/app-workspace.md) · [Скачать](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/app-workspace-code7) | 1.9.2 (7024). На 2.2.1 (7912) включён код 7. |
-| Перевести реплики TSpeech голосом Алисы | [Русская озвучка](docs/modules/russian-voice.md) · [Скачать](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/alice-voice-code10) | 1.9.2 (7024). На 2.2.1 (7912) включён код 14. |
-| Распознавать русскую речь и выполнять поддерживаемые команды | [Русское распознавание (GigaAM)](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-giga-asr-0.41-q05-app-label) | 1.9.2 (7024). На 2.2.1 (7912) включён код 41. |
-| Перевести нативную приборку | [Инструкция и установщик Windows x64](docs/modules/native-cluster.md) · [Скачать](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/cluster-native-ru-2026-11-21_04) | Linux, установщик Windows. |
+| Русский язык в меню, настройках и климате | [Q05 Русский интерфейс](docs/modules/russian-ui.md) | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.49/qiyuan-q05-russian-ui-3.49.apk) |
+| Карта и подсказки Яндекс Навигатора на приборке | [Навигация на приборке](docs/modules/cluster-navigation.md) | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.95-test/yandex-cluster-0.95-test.apk) · [Установщик Windows](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.95-test/Qiyuan-Q05-B216-Cluster-Navigation.zip) |
+| Настройка размера приложений | [Масштаб приложений](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-app-scale-0.5-api102-preview) | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-app-scale-0.5-api102-preview/q05-app-scale-0.5-api102-preview.apk) |
+| Нижняя панель, плитки и разделение экрана | [Интерфейс и настройки](docs/modules/interface-tweaks.md) | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-v0.1.59-dock-edit/q05-interface-preview.apk) |
+| Размер окна EzMod | [Рабочая область EzMod](docs/modules/app-workspace.md) | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-workspace-code7/qiyuan-q05-app-workspace-code7.apk) |
+| Русская озвучка отдельных фраз Алисы | [Русская озвучка Алисы](docs/modules/russian-voice.md) | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code10/qiyuan-q05-alice-voice-code10.apk) |
+| Распознавание русской речи и команды автомобиля | [Q05 Голосовой помощник](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-giga-asr-0.41-q05-app-label) | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-giga-asr-0.41-q05-app-label/q05-giga-asr-0.41-q05-app-label.apk) |
+| Русский интерфейс нативной приборки | [Инструкция для приборки](docs/modules/native-cluster.md) | [Установщик Windows](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/cluster-native-ru-2026-11-21_04/Qiyuan-Q05-B216-Cluster-RU-Windows.zip) |
+| Настройки и управление модулями | [Q05 Сервис](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-service-1.0.1) | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.1/q05-service-1.0.1.apk) |
 
-На B216 с LSPosed 2.2.1 (7912, API 102) статусы сверены в LSPosed Manager. Указанные коды относятся к установленным на проверочном ГУ сборкам. Проверка включения в Manager подтверждает состояние модуля; проверка отдельных функций проводится дополнительно.
+Для Android-модулей нужны головное устройство B216 и LSPosed. У отдельных модулей могут быть дополнительные требования — они указаны в инструкции.
 
-Другие материалы: [русские реплики внешнего громкоговорителя](docs/modules/exterior-charge-voice.md), [перевод кругового обзора](docs/modules/avm-magisk.md), [голосовой ввод Dicio](docs/modules/dicio-voice-input.md).
+Другие материалы: [русские реплики внешнего громкоговорителя во время зарядки](docs/modules/exterior-charge-voice.md), [перевод предупреждения кругового обзора](docs/modules/avm-magisk.md), [голосовой ввод Dicio](docs/modules/dicio-voice-input.md).
 
 ## Скриншоты
 
-[Qiyuan Q05 Сервис на ГУ B216](screenshots/q05-service/README.md)
-
-[Примеры перевода на центральном экране](screenshots/russian-ui/README.md) · [Приборка до и после перевода](docs/modules/native-cluster.md#скриншоты-до-и-после)
+[Русский интерфейс на центральном экране](screenshots/russian-ui/README.md) · [Приборка до и после перевода](docs/modules/native-cluster.md#скриншоты-до-и-после)
 
 ![Настройки автомобиля, раздел «Вождение»](screenshots/russian-ui/01-driving.png)
 
+## Примеры озвучки
+
+[Русские реплики внешнего громкоговорителя при зарядке](docs/modules/exterior-charge-voice.md)
+
 ## Таблицы перевода
 
-В папке [translations](translations/) лежат TSV-файлы с русскими строками для приложений автомобиля. Название файла соответствует Android-пакету приложения. Если редактируете таблицу, сохраняйте имена ресурсов, индексы, исходные строки и параметры форматирования.
+В папке [translations](translations/) лежат русские строки для приложений автомобиля. Название файла соответствует Android-пакету приложения.
 
-Если нашли ошибку, [создайте Issue](https://github.com/LuckDMST/qiyuan-q05-mods/issues). Укажите модель автомобиля, версию модуля, путь к экрану и текст ошибки. Перед отправкой снимка скройте VIN, номера, имена, контакты и данные аккаунтов.
+Если нашли ошибку, [создайте Issue](https://github.com/LuckDMST/qiyuan-q05-mods/issues). Укажите модель автомобиля, модуль, экран и текст ошибки. Перед отправкой снимка скройте VIN, номера, имена, контакты и данные аккаунтов.
 
 ## Благодарности
 
 - [Павлу](https://gitverse.ru/PavelAravin/q05ru) — за помощь с получением root-доступа к головному устройству.
 - Автору проекта [changan-a06-ru-assistant](https://github.com/voronoff2803/changan-a06-ru-assistant) — за работу над голосовым помощником. Этот проект я изучал при разработке решения.
-- Активным участникам обсуждения на [форуме 4PDA](https://4pda.to/forum/index.php?showtopic=1123480) — за участие и обмен опытом по теме проекта.
+- Активным участникам обсуждения на [форуме 4PDA](https://4pda.to/forum/index.php?showtopic=1123480) — за обмен опытом по теме проекта.

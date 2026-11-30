@@ -7,8 +7,6 @@
 ## Скачать
 
 - [Скачать установщик Windows x64](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/cluster-native-ru-2026-11-21_04/Qiyuan-Q05-B216-Cluster-RU-Windows.zip). Распакуйте ZIP и запустите `Start.cmd`.
-- [Описание выпуска](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/cluster-native-ru-2026-11-21_04).
-- [Архив ресурсов Linux HMI для ручной установки](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/cluster-native-ru-2026-11-16_14).
 
 ## Что понадобится
 
@@ -34,9 +32,5 @@
 | Текущая поездка | [![Текущая поездка: штатный экран](../../screenshots/cluster/release-2026-11-20_15/trip-zh.png)](../../screenshots/cluster/release-2026-11-20_15/trip-zh.png) | [![Текущая поездка: русский перевод](../../screenshots/cluster/release-2026-11-20_15/trip-ru.png)](../../screenshots/cluster/release-2026-11-20_15/trip-ru.png) |
 | Давление в шинах | [![Давление в шинах: штатный экран](../../screenshots/cluster/release-2026-11-20_15/tires-zh.png)](../../screenshots/cluster/release-2026-11-20_15/tires-zh.png) | [![Давление в шинах: русский перевод](../../screenshots/cluster/release-2026-11-20_15/tires-ru.png)](../../screenshots/cluster/release-2026-11-20_15/tires-ru.png) |
 | Средняя скорость | [![Средняя скорость: штатный экран](../../screenshots/cluster/release-2026-11-20_15/average-speed-zh.png)](../../screenshots/cluster/release-2026-11-20_15/average-speed-zh.png) | [![Средняя скорость: русский перевод](../../screenshots/cluster/release-2026-11-20_15/average-speed-ru.png)](../../screenshots/cluster/release-2026-11-20_15/average-speed-ru.png) |
-
-## Что проверено
-
-На машине проверены русские ресурсы, предупреждения и состояния приборки, включая запас хода, заряд, давление в шинах и страницы самопроверки. Установщик запускался на Windows с пустым `PATH`; автоматический вход проверен с имитацией подключения. Работа на компьютере с чистой Windows и на автомобиле отдельно не проверялась.
 
 ![Приборка на русском языке во время зарядки](../../screenshots/cluster/charging-2026-11-20.png)

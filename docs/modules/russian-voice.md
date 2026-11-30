@@ -6,9 +6,7 @@
 
 ## Скачать
 
-[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code10/qiyuan-q05-alice-voice-code10.apk) · [Описание выпуска](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/alice-voice-code10)
-
-SHA-256 APK: `9A90E8630E3624570B5AE8F04E56F69F64FBA4D12FA86D0E9BD7263D9F076B41`.
+[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code10/qiyuan-q05-alice-voice-code10.apk)
 
 ## Что понадобится
 
@@ -20,10 +18,6 @@ SHA-256 APK: `9A90E8630E3624570B5AE8F04E56F69F64FBA4D12FA86D0E9BD7263D9F076B41`.
 1. Установите APK и включите модуль в LSPosed только для TSpeech.
 2. Перезапустите TSpeech, если LSPosed этого потребует.
 3. Проверяйте работу на стоянке. Модуль меняет только поддерживаемые фразы.
-
-## Что проверено
-
-На B216 подтверждены установка модуля, его загрузка и готовность трёх коротких PCM-клипов. Воспроизведение всех фраз в реальных сценариях ещё не проверено.
 
 ## Как разрабатывался голосовой помощник
 
