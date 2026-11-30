@@ -14,10 +14,10 @@
       "versionName": "0.95-test"
     },
     "io.github.luckdmst.q05.interface": {
-      "versionCode": 60,
-      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-v0.1.59-dock-edit/q05-interface-preview.apk",
-      "sha256": "83fdb874db0b929e72c7c93529ca9725386247095457a9c927675dd458494c15",
-      "versionName": "0.1.59-dock-edit"
+      "versionCode": 68,
+      "versionName": "0.1.67-autostart",
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.67-autostart/q05-interface-0.1.67-autostart.apk",
+      "sha256": "da27d9aebe1a85f017e677e55ecee62f41640ae718ef40844606d8efb7a9e90f"
     },
     "io.github.luckdmst.q05.appworkspace": {
       "versionCode": 7,
