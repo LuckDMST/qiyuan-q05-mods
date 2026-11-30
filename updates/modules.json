@@ -59,7 +59,8 @@
           7024
         ],
         "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-app-scale-0.4-preview/q05-app-scale-0.4-preview.apk",
-        "sha256": "b341e46b3a38294a00c97a46a5538e4e1aca522eb095b76422940ec980630257"
+        "sha256": "b341e46b3a38294a00c97a46a5538e4e1aca522eb095b76422940ec980630257",
+        "versionName": "0.4-preview"
       },
       {
         "versionCode": 5,
@@ -67,7 +68,8 @@
           7912
         ],
         "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-app-scale-0.5-api102-preview/q05-app-scale-0.5-api102-preview.apk",
-        "sha256": "d07f1306e5a9dbc097003572e0c64a81487e8c470932d10bfbe5f9cb36beeeb0"
+        "sha256": "d07f1306e5a9dbc097003572e0c64a81487e8c470932d10bfbe5f9cb36beeeb0",
+        "versionName": "0.5-api102-preview"
       }
     ]
   },
