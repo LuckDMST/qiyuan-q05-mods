@@ -3,6 +3,7 @@
   "apps": [
     {"packageId": "ru.yandex.yandexnavi", "name": "Яндекс Навигатор", "description": "Автомобильные маршруты с учётом пробок и голосовыми подсказками."},
     {"packageId": "ru.dublgis.dgismobile", "name": "2ГИС", "description": "Карты, поиск организаций и автомобильная навигация."},
+    {"packageId": "com.aimp.player", "name": "AIMP", "description": "Музыкальный плеер для локальных файлов и интернет-радио."},
     {"packageId": "mark.via.gp", "name": "Via Browser", "description": "Лёгкий браузер для сайтов и веб-сервисов."},
     {"packageId": "com.ottplay.ottplay", "name": "Televizo", "description": "IPTV-плеер для своего плейлиста."},
     {"packageId": "com.vk.vkvideo", "name": "VK Видео", "description": "Видео и трансляции для просмотра на стоянке."},
