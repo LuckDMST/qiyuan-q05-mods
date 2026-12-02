@@ -14,10 +14,10 @@
       "versionName": "0.95-test"
     },
     "io.github.luckdmst.q05.interface": {
-      "versionCode": 69,
-      "versionName": "0.1.68-split-screen",
-      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.68-split-screen/q05-interface-0.1.68-split-screen.apk",
-      "sha256": "015f5969977c7ca27f29a0649d3081d24fdbaba57bb05556b8b9c2f600e13a9f"
+      "versionCode": 81,
+      "versionName": "0.1.79-autostart-minimize",
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.79-autostart-minimize/q05-interface-0.1.79-autostart-minimize.apk",
+      "sha256": "8b672988d4e7301521f8615f692e6a1b2423b2387c860a09ad5b4f591c715b0b"
     },
     "io.github.luckdmst.q05.appworkspace": {
       "versionCode": 7,
@@ -45,11 +45,11 @@
     }
   },
   "service": {
-    "packageId": "io.github.luckdmst.q05.service",
-    "versionCode": 128,
-    "versionName": "1.0.11",
-    "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.11/q05-service-1.0.11.apk",
-    "sha256": "404fc47e78952a6c9c0ea965b6690b23d42d97bdd81f2ba0db1fc62d0fc4103c"
+    "versionCode": 133,
+    "versionName": "1.0.16",
+    "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.16/q05-service-1.0.16.apk",
+    "sha256": "3baf99fe315bedca73059ae9f6d833baac7477c7307e02b349f5e5b24dd26dc3",
+    "packageId": "io.github.luckdmst.q05.service"
   },
   "moduleVariants": {
     "io.github.luckdmst.q05.appscale": [
