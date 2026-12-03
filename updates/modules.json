@@ -14,10 +14,10 @@
       "versionName": "0.95-test"
     },
     "io.github.luckdmst.q05.interface": {
-      "versionCode": 99,
-      "versionName": "0.1.97-call-banner-fix",
-      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.97-call-banner-fix/q05-interface-0.1.97-call-banner-fix.apk",
-      "sha256": "b616259706fc8c8fb157491ece5a947b7cf88ada69dc8fdb37fa86f0bc233067"
+      "versionCode": 100,
+      "versionName": "0.1.98-avm-backplates",
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.98-avm-backplates/q05-interface-0.1.98-avm-backplates.apk",
+      "sha256": "1b6105ddc93bf90abbc71a3edf8700d0f466379119c67dda0f676d2dde88e2e0"
     },
     "io.github.luckdmst.q05.appworkspace": {
       "versionCode": 7,
