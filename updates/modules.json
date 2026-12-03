@@ -26,10 +26,10 @@
       "versionName": "0.4.3-preview"
     },
     "io.github.luckdmst.q05.alicevoice": {
-      "versionCode": 10,
-      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code10/qiyuan-q05-alice-voice-code10.apk",
-      "sha256": "9a90e8630e3624570b5ae8f04e56f69f64fba4d12fa86d0e9bd7263d9f076b41",
-      "versionName": "0.10-short-results"
+      "versionCode": 14,
+      "versionName": "0.14-russian-tts-fallback",
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code14/q05-alice-voice-code14.apk",
+      "sha256": "a6ffcb0a08481990eb2098722221da4222c749138b17b2c31164f0d348050a2e"
     },
     "io.github.luckdmst.q05.gigaasr": {
       "versionCode": 41,
