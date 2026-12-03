@@ -14,10 +14,10 @@
       "versionName": "0.95-test"
     },
     "io.github.luckdmst.q05.interface": {
-      "versionCode": 81,
-      "versionName": "0.1.79-autostart-minimize",
-      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.79-autostart-minimize/q05-interface-0.1.79-autostart-minimize.apk",
-      "sha256": "8b672988d4e7301521f8615f692e6a1b2423b2387c860a09ad5b4f591c715b0b"
+      "versionCode": 99,
+      "versionName": "0.1.97-call-banner-fix",
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.97-call-banner-fix/q05-interface-0.1.97-call-banner-fix.apk",
+      "sha256": "b616259706fc8c8fb157491ece5a947b7cf88ada69dc8fdb37fa86f0bc233067"
     },
     "io.github.luckdmst.q05.appworkspace": {
       "versionCode": 7,
