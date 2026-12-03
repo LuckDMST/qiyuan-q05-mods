@@ -46,10 +46,10 @@
   },
   "service": {
     "packageId": "io.github.luckdmst.q05.service",
-    "versionCode": 141,
-    "versionName": "1.0.24",
-    "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.24/q05-service-1.0.24.apk",
-    "sha256": "1a8a55e5fe25c642c995c330cb48284c8bdd17995d98c269733196ca94176d0f"
+    "versionCode": 146,
+    "versionName": "1.0.29",
+    "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.29/q05-service-1.0.29.apk",
+    "sha256": "8c24c215fd282f86eee8d404b589da1b6988baa410fbad5317de3e6f8b5e1da3"
   },
   "moduleVariants": {
     "io.github.luckdmst.q05.appscale": [
@@ -75,16 +75,16 @@
   },
   "magiskModules": {
     "luckdmst_q05_avm_ru": {
-      "versionCode": 3,
-      "versionName": "1.2",
-      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/magisk-avm-1.2/luckdmst_q05_avm_ru-1.2.zip",
-      "sha256": "9388b49df331eeccf616d3cf95c7adb1ba3241f97e28334d8fef81f53df3c7ac"
+      "versionCode": 4,
+      "versionName": "1.3",
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/magisk-avm-1.3/luckdmst_q05_avm_ru-1.3.zip",
+      "sha256": "14740c242d56aa96193bda0fd0bd5cdf49ee8aff1be7f204bb0b21d03cc56855"
     },
     "q05_avm_ru": {
-      "versionCode": 3,
-      "versionName": "1.2",
-      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/magisk-avm-1.2/q05_avm_ru-1.2.zip",
-      "sha256": "fb2f4a52e9c047da6a5a4681a77ed57acb28d0edb225ae48d62b43c82d02b791"
+      "versionCode": 4,
+      "versionName": "1.3",
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/magisk-avm-1.3/q05_avm_ru-1.3.zip",
+      "sha256": "326110a45b4e03b5227e571abd1c09345a7d9bbd9bab1a51a141b9978524c3a1"
     }
   },
   "nativeCluster": {
