@@ -6,7 +6,7 @@
 
 ## Скачать
 
-[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.49/qiyuan-q05-russian-ui-3.49.apk)
+[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.62/qiyuan-q05-russian-ui-3.62.apk)
 
 ## Что понадобится
 
