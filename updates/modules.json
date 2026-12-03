@@ -45,11 +45,11 @@
     }
   },
   "service": {
-    "versionCode": 134,
-    "versionName": "1.0.17",
-    "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.17/q05-service-1.0.17.apk",
-    "sha256": "308a4cb1ec72f172325841a0fba42cc9dcc000298ccf86d3e732de1c9a65e679",
-    "packageId": "io.github.luckdmst.q05.service"
+    "packageId": "io.github.luckdmst.q05.service",
+    "versionCode": 141,
+    "versionName": "1.0.24",
+    "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.24/q05-service-1.0.24.apk",
+    "sha256": "1a8a55e5fe25c642c995c330cb48284c8bdd17995d98c269733196ca94176d0f"
   },
   "moduleVariants": {
     "io.github.luckdmst.q05.appscale": [
@@ -86,5 +86,20 @@
       "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/magisk-avm-1.2/q05_avm_ru-1.2.zip",
       "sha256": "fb2f4a52e9c047da6a5a4681a77ed57acb28d0edb225ae48d62b43c82d02b791"
     }
+  },
+  "nativeCluster": {
+    "versionCode": 2026120301,
+    "versionName": "2026.12.03",
+    "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/cluster-native-2026.12.03/q05-cluster-update.zip",
+    "sha256": "b781604fe1fe38feee83bc2a62bba7107af63606be8eb5c334622d7039c634c9",
+    "containerBytes": 57125631,
+    "archiveBytes": 57125451,
+    "archiveEntry": "Q05-Cluster-Update/data_ev.ru-preview.zip",
+    "archiveSha256": "351635cfbb16d8fc8253b91ee15fd9f74f1de561cb1db93643f762eea0d47efd",
+    "previousArchiveHashes": [
+      "7ecd2740e3a8d6ebfadcba6eb0106fa4cb3dbb40f2aeb9b776d29da971e57c33",
+      "1f47a0030f8960431d9e1971e9d2b99b9a6202ba992341619c198a5a44101133",
+      "50dd7f65ba70f11186d18501cf0afcd983140dc9babeb61642e14a4011304bf1"
+    ]
   }
 }
