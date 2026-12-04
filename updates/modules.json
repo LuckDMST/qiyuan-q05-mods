@@ -88,15 +88,16 @@
     }
   },
   "nativeCluster": {
-    "versionCode": 2026120301,
+    "versionCode": 2026120302,
     "versionName": "2026.12.03",
-    "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/cluster-native-2026.12.03/q05-cluster-update.zip",
-    "sha256": "b781604fe1fe38feee83bc2a62bba7107af63606be8eb5c334622d7039c634c9",
-    "containerBytes": 57125631,
-    "archiveBytes": 57125451,
+    "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/cluster-native-2026.12.03/q05-cluster-update-r2.zip",
+    "sha256": "c66f4a2116a96ae799b5eccd96433c8d342ac00c3b32174911c7d212839ce444",
+    "containerBytes": 57125633,
+    "archiveBytes": 57125453,
     "archiveEntry": "Q05-Cluster-Update/data_ev.ru-preview.zip",
-    "archiveSha256": "351635cfbb16d8fc8253b91ee15fd9f74f1de561cb1db93643f762eea0d47efd",
+    "archiveSha256": "bc7521f127e7e51f120036d8fce745292a15813b84921659b7a012e03a00f951",
     "previousArchiveHashes": [
+      "351635cfbb16d8fc8253b91ee15fd9f74f1de561cb1db93643f762eea0d47efd",
       "7ecd2740e3a8d6ebfadcba6eb0106fa4cb3dbb40f2aeb9b776d29da971e57c33",
       "1f47a0030f8960431d9e1971e9d2b99b9a6202ba992341619c198a5a44101133",
       "50dd7f65ba70f11186d18501cf0afcd983140dc9babeb61642e14a4011304bf1"
