@@ -267,8 +267,8 @@ com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_cyc
 com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_cycle_6	-1	23秒/7天		23 с / 7 д.
 com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_hint_1	-1	使用吸尘器		Работа пылесоса
 com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_hint_2	-1	嘈杂的办公室		Шумный офис
-com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_hint_3	-1	重型卡车通过		Проезжающий тяжёлый грузовик
-com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_hint_4	-1	切割中的电器		Режущий электроинструмент
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_hint_3	-1	重型卡车通过		Проезд\nгрузовика
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_hint_4	-1	切割中的电器		Режущий\nинструмент
 com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_hint_5	-1	摇滚音乐会现场		Рок-концерт
 com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_hint_6	-1	近距离放爆竹		Петарда вблизи
 com.autopai.smart.sound.effect:string/smart_sound_dolby_and	-1	和		и
@@ -482,3 +482,387 @@ com.autopai.smart.sound.effect:string/wt_navigation_group_search_hint	-1	搜索	
 com.autopai.smart.sound.effect:string/wtcapsule_item_default_name	-1	自定义		Свой вариант
 com.autopai.smart.sound.effect:string/wtinput_text_hint	-1	请输入		Введите текст
 com.autopai.smart.sound.effect:string/wtsearch_text_hint	-1	请输入		Введите запрос
+com.autopai.smart.sound.effect:array/exo_controls_playback_speeds	3	正常		нормальный
+com.autopai.smart.sound.effect:array/week	0	周日	Воскресенье	Вс
+com.autopai.smart.sound.effect:array/week	1	周一	в понедельник	Пн
+com.autopai.smart.sound.effect:array/week	2	周二	Вторник	Вт
+com.autopai.smart.sound.effect:array/week	3	周三	Среда	Ср
+com.autopai.smart.sound.effect:array/week	4	周四	Четверг	Чт
+com.autopai.smart.sound.effect:array/week	5	周五	Пятница	Пт
+com.autopai.smart.sound.effect:array/week	6	周六	Суббота	Сб
+com.autopai.smart.sound.effect:string/abc_action_bar_up_description	-1	转到上一层级		Перейти на предыдущий уровень
+com.autopai.smart.sound.effect:string/abc_action_mode_done	-1	完成		Заканчивать
+com.autopai.smart.sound.effect:string/abc_activity_chooser_view_see_all	-1	查看全部		Посмотреть все
+com.autopai.smart.sound.effect:string/abc_activitychooserview_choose_application	-1	选择应用		Выберите приложение
+com.autopai.smart.sound.effect:string/abc_capital_off	-1	关闭	закрытие	Выключено
+com.autopai.smart.sound.effect:string/abc_capital_off	-1	關閉	ВЫКЛ	ВЫКЛ
+com.autopai.smart.sound.effect:string/abc_capital_on	-1	开启	включать	Включено
+com.autopai.smart.sound.effect:string/abc_capital_on	-1	開啟	ВКЛ	ВКЛ
+com.autopai.smart.sound.effect:string/abc_search_hint	-1	搜索…		поиск…
+com.autopai.smart.sound.effect:string/abc_searchview_description_search	-1	搜索		Поиск
+com.autopai.smart.sound.effect:string/abc_toolbar_collapse_description	-1	收起		закрывать
+com.autopai.smart.sound.effect:string/app_name	-1	个性化声效	Персонализированные звуковые эффекты	Звуковые эффекты
+com.autopai.smart.sound.effect:string/areaid	-1	域		Зона
+com.autopai.smart.sound.effect:string/bottomsheet_action_expand_halfway	-1	展开到一半高度		Развернуть наполовину
+com.autopai.smart.sound.effect:string/brvah_load_complete	-1	点击加载更多	Нажмите, чтобы загрузить больше	Нажмите для загрузки
+com.autopai.smart.sound.effect:string/brvah_load_end	-1	没有更多数据	больше нет данных	Больше данных нет
+com.autopai.smart.sound.effect:string/brvah_load_failed	-1	加载失败，请点我重试	Не удалось загрузиться. Нажмите на меня, чтобы повторить попытку.	Не удалось загрузить. Нажмите для повтора.
+com.autopai.smart.sound.effect:string/brvah_loading	-1	正在加载中...	Загрузка...	Загрузка...
+com.autopai.smart.sound.effect:string/character_counter_content_description	-1	输入了 %1$d 个字符（上限为 %2$d 个）		Введено %1$d из %2$d
+com.autopai.smart.sound.effect:string/character_counter_overflowed_content_description	-1	超出字符数限制（共 %1$d 个，上限为 %2$d 个）		Лимит символов: %1$d из %2$d
+com.autopai.smart.sound.effect:string/clear_text_end_icon_content_description	-1	清除文字		Очистить текст
+com.autopai.smart.sound.effect:string/error_icon_content_description	-1	错误		Ошибка
+com.autopai.smart.sound.effect:string/exo_controls_fastforward_description	-1	快进		перемотка вперед
+com.autopai.smart.sound.effect:string/exo_controls_next_description	-1	下一首		Следующая песня
+com.autopai.smart.sound.effect:string/exo_controls_pause_description	-1	暂停		пауза
+com.autopai.smart.sound.effect:string/exo_controls_play_description	-1	播放		играть
+com.autopai.smart.sound.effect:string/exo_controls_previous_description	-1	上一首		Предыдущая песня
+com.autopai.smart.sound.effect:string/exo_controls_previous_description	-1	返回		Назад
+com.autopai.smart.sound.effect:string/exo_controls_rewind_description	-1	快退		Перемотка назад
+com.autopai.smart.sound.effect:string/exo_controls_settings_description	-1	设置		настраивать
+com.autopai.smart.sound.effect:string/exo_controls_stop_description	-1	停止		останавливаться
+com.autopai.smart.sound.effect:string/exo_download_description	-1	下载		скачать
+com.autopai.smart.sound.effect:string/exo_download_downloading	-1	正在下载		Загрузка
+com.autopai.smart.sound.effect:string/exo_download_paused	-1	下载已暂停		Загрузка приостановлена
+com.autopai.smart.sound.effect:string/exo_track_role_alternate	-1	其他		другой
+com.autopai.smart.sound.effect:string/exo_track_role_closed_captions	-1	字幕		субтитры
+com.autopai.smart.sound.effect:string/exo_track_selection_auto	-1	自动		Авто
+com.autopai.smart.sound.effect:string/exo_track_selection_none	-1	无		никто
+com.autopai.smart.sound.effect:string/exo_track_selection_title_audio	-1	音频		Аудио
+com.autopai.smart.sound.effect:string/exo_track_selection_title_video	-1	视频		видео
+com.autopai.smart.sound.effect:string/exo_track_unknown	-1	未知		неизвестный
+com.autopai.smart.sound.effect:string/exposed_dropdown_menu_content_description	-1	显示下拉菜单		Показать список
+com.autopai.smart.sound.effect:string/funcid	-1	功能ID		ID функции
+com.autopai.smart.sound.effect:string/icon_content_description	-1	对话框图标		Значок
+com.autopai.smart.sound.effect:string/item_view_role_description	-1	标签页		Вкладка
+com.autopai.smart.sound.effect:string/material_timepicker_am	-1	上午		Утро
+com.autopai.smart.sound.effect:string/material_timepicker_hour	-1	小时		Час
+com.autopai.smart.sound.effect:string/material_timepicker_minute	-1	分钟		минута
+com.autopai.smart.sound.effect:string/material_timepicker_pm	-1	下午		День
+com.autopai.smart.sound.effect:string/material_timepicker_select_time	-1	选择时间		Выберите время
+com.autopai.smart.sound.effect:string/mtrl_picker_save	-1	保存		сохранять
+com.autopai.smart.sound.effect:string/mtrl_picker_text_input_day_abbr	-1	日		Вс
+com.autopai.smart.sound.effect:string/mtrl_picker_text_input_month_abbr	-1	月		луна
+com.autopai.smart.sound.effect:string/mtrl_picker_text_input_year_abbr	-1	年		Год
+com.autopai.smart.sound.effect:string/nav_app_bar_navigate_up_description	-1	转到上一层级		Перейти на предыдущий уровень
+com.autopai.smart.sound.effect:string/nav_app_bar_open_drawer_description	-1	打开抽屉式导航栏		Откройте панель навигации
+com.autopai.smart.sound.effect:string/password_toggle_content_description	-1	显示密码		Показать пароль
+com.autopai.smart.sound.effect:string/search_menu_title	-1	搜索		Поиск
+com.autopai.smart.sound.effect:string/smart_sound_activity_debug_main_text_delete	-1	开启运营卡片删除权限		Включить разрешение на удаление карты операции
+com.autopai.smart.sound.effect:string/smart_sound_activity_debug_main_text_delete_no_inner	-1	删除所有非内置音效		Удалить все не встроенные звуковые эффекты
+com.autopai.smart.sound.effect:string/smart_sound_app_name_other_jump	-1	返回	Назад	Назад
+com.autopai.smart.sound.effect:string/smart_sound_app_not_enough_storage_space_please_delete_data	-1	应用存储空间不足，请删除部分自定义声效	Недостаточно места для хранения приложений. Удалите некоторые пользовательские звуковые эффекты.	Недостаточно места приложения. Удалите часть своих звуков.
+com.autopai.smart.sound.effect:string/smart_sound_banner_purchase	-1	购买	Купить	Купить
+com.autopai.smart.sound.effect:string/smart_sound_cheack	-1	查看	Проверять	Посмотреть
+com.autopai.smart.sound.effect:string/smart_sound_command_effect_mega_bass	-1	超重低音	дополнительный бас	Усиленный бас
+com.autopai.smart.sound.effect:string/smart_sound_command_effect_subwoofer	-1	虚拟低音炮	виртуальный сабвуфер	Виртуальный сабвуфер
+com.autopai.smart.sound.effect:string/smart_sound_cornering	-1	转向提示音	Рулевой тон	Звук указателя поворота
+com.autopai.smart.sound.effect:string/smart_sound_cornering_dynamic	-1	动态	динамичный	Динамический
+com.autopai.smart.sound.effect:string/smart_sound_custom_record	-1	我创建的	созданный мной	Мои записи
+com.autopai.smart.sound.effect:string/smart_sound_db0	-1	0分贝	0 дБ	0 дБ
+com.autopai.smart.sound.effect:string/smart_sound_db100	-1	100分贝	100 децибел	100 дБ
+com.autopai.smart.sound.effect:string/smart_sound_db50	-1	50分贝	50 децибел	50 дБ
+com.autopai.smart.sound.effect:string/smart_sound_debug_deleting	-1	删除中请稍后	Удаление, пожалуйста, подождите	Удаление. Подождите.
+com.autopai.smart.sound.effect:string/smart_sound_dialog_pay_sound_listen_pause	-1	继续试听	Продолжить прослушивание	Продолжить прослушивание
+com.autopai.smart.sound.effect:string/smart_sound_dialog_pay_sound_listen_playing	-1	试听中	На суде	Пробное прослушивание
+com.autopai.smart.sound.effect:string/smart_sound_dialog_play_failure	-1	播放失败	Игра не удалась	Не удалось воспроизвести
+com.autopai.smart.sound.effect:string/smart_sound_dialog_record_failure	-1	录音失败	Запись не удалась	Не удалось записать
+com.autopai.smart.sound.effect:string/smart_sound_dialog_record_tip_start	-1	点击开始录音	Нажмите, чтобы начать запись	Нажмите для начала записи
+com.autopai.smart.sound.effect:string/smart_sound_dialog_record_tip_stop	-1	点击结束录音	Нажмите, чтобы завершить запись	Нажмите для завершения записи
+com.autopai.smart.sound.effect:string/smart_sound_dialog_record_title	-1	录音名称	Имя записи	Название записи
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_1	-1	75分贝	75 децибел	75 дБ
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_2	-1	80分贝	80 децибел	80 дБ
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_3	-1	90分贝	90 децибел	90 дБ
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_4	-1	100分贝	100 децибел	100 дБ
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_5	-1	110分贝	110 децибел	110 дБ
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_6	-1	120分贝	120 децибел	120 дБ
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_cycle_1	-1	127小时/7天	127 часов/7 дней	127 ч / 7 д.
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_cycle_2	-1	40小时/7天	40 часов/7 дней	40 ч / 7 д.
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_cycle_3	-1	4小时/7天	4 часа/7 дней	4 ч / 7 д.
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_cycle_4	-1	24分钟/7天	24 минуты/7 дней	24 мин / 7 д.
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_cycle_5	-1	2分钟/7天	2 минуты/7 дней	2 мин / 7 д.
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_cycle_6	-1	23秒/7天	23 секунды/7 дней	23 с / 7 д.
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_hint_1	-1	使用吸尘器	Используйте пылесос	Работа пылесоса
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_hint_2	-1	嘈杂的办公室	шумный офис	Шумный офис
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_hint_3	-1	重型卡车通过	Проезжают тяжелые грузовики	Проезд\nгрузовика
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_hint_4	-1	切割中的电器	Электроприборы режут	Режущий\nинструмент
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_hint_5	-1	摇滚音乐会现场	Сцена рок-концерта	Рок-концерт
+com.autopai.smart.sound.effect:string/smart_sound_dialog_report_item_decibel_hint_6	-1	近距离放爆竹	Запуск петарды с близкого расстояния	Петарда вблизи
+com.autopai.smart.sound.effect:string/smart_sound_dolby_and	-1	和	и	и
+com.autopai.smart.sound.effect:string/smart_sound_dolby_door	-1	车门	дверь автомобиля	двери
+com.autopai.smart.sound.effect:string/smart_sound_dolby_experience	-1	立即体验	Попробуйте сейчас	Попробовать сейчас
+com.autopai.smart.sound.effect:string/smart_sound_dolby_play_tip	-1	建议您关闭所有%1$s，以进行沉浸体验。	Для более полного погружения рекомендуется отключить все [0].	Для полного погружения рекомендуется закрыть все %1$s.
+com.autopai.smart.sound.effect:string/smart_sound_dolby_play_tip_all_screen	-1	全景视窗下，不支持播放	Воспроизведение не поддерживается в панорамном окне.	В режиме панорамного окна воспроизведение недоступно
+com.autopai.smart.sound.effect:string/smart_sound_dolby_play_tip_ispark	-1	视频仅支持在P档下播放	Видео поддерживает воспроизведение только в формате P.	Видео доступно только в положении P
+com.autopai.smart.sound.effect:string/smart_sound_dolby_sky_light	-1	天窗	световой люк	люк
+com.autopai.smart.sound.effect:string/smart_sound_dolby_tip	-1	长安汽车 x 杜比联袂打造沉浸式聆听体验,悦享无尽趣驾	Changan Automobile x Dolby работают вместе, чтобы создать захватывающий опыт прослушивания для бесконечного удовольствия от вождения.	Changan и Dolby создали объёмное звучание для полного погружения в музыку.
+com.autopai.smart.sound.effect:string/smart_sound_dolby_window	-1	车窗	окно автомобиля	окна
+com.autopai.smart.sound.effect:string/smart_sound_download_fail	-1	下载失败，请稍后重试	Загрузка не удалась, повторите попытку позже	Не удалось скачать. Повторите попытку позже.
+com.autopai.smart.sound.effect:string/smart_sound_download_in_progress	-1	下载中	Загрузка	Скачивание
+com.autopai.smart.sound.effect:string/smart_sound_download_no_net	-1	网络异常，请联网后重试	Неисправность сети. Повторите попытку после подключения к Интернету.	Ошибка сети. Подключитесь и повторите попытку.
+com.autopai.smart.sound.effect:string/smart_sound_download_success	-1	下载成功	Загрузка прошла успешно	Скачано
+com.autopai.smart.sound.effect:string/smart_sound_downloading	-1	下载中	Загрузка	Скачивание
+com.autopai.smart.sound.effect:string/smart_sound_edit_name_confirm	-1	确定	Конечно	ОК
+com.autopai.smart.sound.effect:string/smart_sound_edit_name_delete	-1	删除	удалить	Удалить
+com.autopai.smart.sound.effect:string/smart_sound_edit_name_no_empty	-1	请输入有效字符	Пожалуйста, введите допустимые символы	Введите допустимые символы
+com.autopai.smart.sound.effect:string/smart_sound_edit_name_please_input	-1	请输入	Введите	Введите
+com.autopai.smart.sound.effect:string/smart_sound_edit_name_tip	-1	仅支持输入10个字符以内的汉字、字母、数字	Поддерживается ввод только китайских иероглифов, букв и цифр длиной до 10 символов.	Не более 10 символов: китайские иероглифы, латинские буквы или цифры
+com.autopai.smart.sound.effect:string/smart_sound_edit_name_title	-1	重命名	Переименовать	Переименовать
+com.autopai.smart.sound.effect:string/smart_sound_edit_name_upper_limit	-1	输入字数已达到上限	Количество введенных символов достигло верхнего предела	Достигнут предел ввода
+com.autopai.smart.sound.effect:string/smart_sound_explose_hear	-1	暴露量限制	пределы воздействия	Предел звукового воздействия
+com.autopai.smart.sound.effect:string/smart_sound_explose_hear_explain	-1	例如：7天内，不能处于在75分贝音量环境下超过127小时，不然对听力可能有损伤	Например: в течение 7 дней нельзя подвергаться воздействию звука громкостью 75 децибел более 127 часов, иначе это может привести к повреждению слуха.	Например, за 7 дней нельзя находиться при 75 дБ более 127 часов, иначе возможно повреждение слуха.
+com.autopai.smart.sound.effect:string/smart_sound_explose_hear_two	-1	以下是对高音量使用的建议	Ниже приведены рекомендации для использования в больших объемах.	Рекомендации по использованию высокой громкости:
+com.autopai.smart.sound.effect:string/smart_sound_exposure_prompt	-1	长期、持续暴露于高噪音环境中可能会导致听力永久损伤	Длительное и постоянное воздействие среды с высоким уровнем шума может привести к необратимому повреждению слуха.	Длительное непрерывное воздействие сильного шума может вызвать необратимое повреждение слуха.
+com.autopai.smart.sound.effect:string/smart_sound_farewell	-1	下车欢送音	Прощальный звук при выходе из машины	Прощание при выходе
+com.autopai.smart.sound.effect:string/smart_sound_farewell_switch_explanation	-1	当主驾开门下车时，播放欢送音效	Когда водитель открывает дверь и выходит из машины, воспроизводится прощальный звуковой эффект.	Проигрывает прощание, когда водитель открывает дверь и выходит.
+com.autopai.smart.sound.effect:string/smart_sound_farewell_switch_explanation	-1	当主驾开门下车时，播放欢送音效	Проигрывает прощание, когда водитель открывает дверь и выходит.	Проигрывает прощание, когда водитель открывает дверь и выходит.
+com.autopai.smart.sound.effect:string/smart_sound_file_name_non_standard	-1	下载失败：资源名称不符合协议	Не удалось загрузить: имя ресурса не соответствует протоколу.	Не удалось скачать: имя ресурса не соответствует протоколу
+com.autopai.smart.sound.effect:string/smart_sound_get_media_volume	-1	获取媒体播放音量		Получить громкость воспроизведения мультимедиа
+com.autopai.smart.sound.effect:string/smart_sound_get_sound_effect	-1	获取媒体音效		Получите мультимедийные звуковые эффекты
+com.autopai.smart.sound.effect:string/smart_sound_get_welcome_sound	-1	获取上车问候音音效		Получите звуковой эффект приветствия при посадке
+com.autopai.smart.sound.effect:string/smart_sound_go_to_app_market	-1	未安装该应用，请在应用市场安装该应用	Приложение не установлено, пожалуйста, установите его в магазине приложений.	Приложение не установлено. Установите его в магазине.
+com.autopai.smart.sound.effect:string/smart_sound_have_pay	-1	已购%1$s	Куплен%1$s	Куплено: %1$s
+com.autopai.smart.sound.effect:string/smart_sound_healthy	-1	正常	нормальный	Норма
+com.autopai.smart.sound.effect:string/smart_sound_hearing_report	-1	音量检测	Обнаружение объема	Измерение громкости
+com.autopai.smart.sound.effect:string/smart_sound_hearing_report_content	-1	这是一份计算后的声音报告，让您了解车内声音环境是否有利于健康	Это рассчитанный звуковой отчет, который позволяет узнать, полезна ли звуковая среда в вашем автомобиле для вашего здоровья.	Расчётный отчёт помогает оценить, насколько звуковая обстановка в салоне благоприятна для здоровья.
+com.autopai.smart.sound.effect:string/smart_sound_hearing_report_date	-1	%1$d年%2$d月%3$d日-%4$d年%5$d月%6$d日	[0] год [1] месяц [2] день - [3] год [4] месяц [5] день	%1$d-%2$d-%3$d — %4$d-%5$d-%6$d
+com.autopai.smart.sound.effect:string/smart_sound_hearing_report_new	-1	音量关怀	уход за объемом	Забота о слухе
+com.autopai.smart.sound.effect:string/smart_sound_hearing_report_see_speech_open	-1	音量检测^打开音量检测		Обнаружение громкости^Включить обнаружение громкости
+com.autopai.smart.sound.effect:string/smart_sound_hearing_title	-1	这是一份计算后的声音报告，让您了解车内声音环境是否有利于健康	Это рассчитанный звуковой отчет, который позволяет узнать, полезна ли звуковая среда в вашем автомобиле для вашего здоровья.	Расчётный отчёт помогает оценить, насколько звуковая обстановка в салоне благоприятна для здоровья.
+com.autopai.smart.sound.effect:string/smart_sound_hour	-1	%1$d小时	[0] часов	%1$d ч
+com.autopai.smart.sound.effect:string/smart_sound_information_tip	-1	信息提示音	Звук сообщения	Информационный сигнал
+com.autopai.smart.sound.effect:string/smart_sound_item_search_result_text	-1	搜索的结果	Результаты поиска	Результаты поиска
+com.autopai.smart.sound.effect:string/smart_sound_ksing_open_toast	-1	为保证K歌体验，头枕模式暂不可用	Для обеспечения возможности караоке режим подголовника временно недоступен.	Для качественного караоке режим подголовника временно недоступен
+com.autopai.smart.sound.effect:string/smart_sound_layout_activity_debug_main_secret	-1	请输入密码	请输入密码	Введите пароль
+com.autopai.smart.sound.effect:string/smart_sound_listen_phone_call	-1	通话中，暂不支持试听播放	Во время разговора пробное воспроизведение пока не поддерживается.	Во время разговора пробное прослушивание недоступно
+com.autopai.smart.sound.effect:string/smart_sound_low_speed	-1	低速提示音	Звуковой сигнал низкой скорости	Сигнал пешеходам
+com.autopai.smart.sound.effect:string/smart_sound_low_speed_tip	-1	根据国家相关法规要求，车辆低速行驶时，车外扬声器应发声提示行人注意车辆。若关闭此功能，下次开机时，仍会自动开启。	Согласно соответствующим национальным правилам, когда автомобиль движется на низкой скорости, динамики снаружи автомобиля должны звучать, напоминая пешеходам о необходимости обратить внимание на автомобиль. Если эта функция отключена, она все равно включится автоматически при следующем включении телефона.	По требованиям нормативов при движении на малой скорости наружный громкоговоритель предупреждает пешеходов об автомобиле. Если выключить функцию, она снова включится при следующем запуске.
+com.autopai.smart.sound.effect:string/smart_sound_media_effect	-1	媒体音效	звуковые эффекты мультимедиа	Эффекты мультимедиа
+com.autopai.smart.sound.effect:string/smart_sound_media_extend_tip_ispark	-1	扩展屏仅支持在P档下显示	Расширенный экран поддерживает отображение только в режиме P.	Расширенный экран доступен только в положении P
+com.autopai.smart.sound.effect:string/smart_sound_mine_already_create	-1	已创建%1$s	Создано%1$s	Создано: %1$s
+com.autopai.smart.sound.effect:string/smart_sound_minute	-1	%1$d分	[0] баллов	%1$d мин
+com.autopai.smart.sound.effect:string/smart_sound_mute	-1	闭锁音	звук защелки	Звук запирания
+com.autopai.smart.sound.effect:string/smart_sound_mute_switch_explanation	-1	当车辆闭锁成功时，车外扬声器发出提示音	Если автомобиль успешно заперт, динамик снаружи автомобиля подаст звуковой сигнал.	После успешного запирания наружный громкоговоритель подаёт сигнал.
+com.autopai.smart.sound.effect:string/smart_sound_mute_switch_explanation	-1	当车辆闭锁成功时，车外扬声器发出提示音	После успешного запирания наружный громкоговоритель подаёт сигнал.	После успешного запирания наружный громкоговоритель подаёт сигнал.
+com.autopai.smart.sound.effect:string/smart_sound_my_pay	-1	我购买的	я купил	Мои покупки
+com.autopai.smart.sound.effect:string/smart_sound_name_already_exits	-1	此名称已被占用，请输入其他名称	Это имя уже занято, введите другое имя	Имя уже занято. Введите другое.
+com.autopai.smart.sound.effect:string/smart_sound_no_content	-1	无添加记录	Нет добавленных записей	Добавленных записей нет
+com.autopai.smart.sound.effect:string/smart_sound_no_pay_content	-1	无购买记录	Нет записи о покупке	Покупок пока нет
+com.autopai.smart.sound.effect:string/smart_sound_no_safedai	-1	安全带未系	Ремень безопасности не пристегнут	Непристёгнутый ремень
+com.autopai.smart.sound.effect:string/smart_sound_phone_call_toast	-1	通话中，暂不支持操作	Во время звонка операция на данный момент не поддерживается.	Во время разговора действие недоступно
+com.autopai.smart.sound.effect:string/smart_sound_player_controller_pause	-1	暂停	пауза	Пауза
+com.autopai.smart.sound.effect:string/smart_sound_player_controller_play	-1	播放	играть	Воспроизвести
+com.autopai.smart.sound.effect:string/smart_sound_plz_input	-1	请输入音效名称	Пожалуйста, введите название звукового эффекта	Введите название эффекта
+com.autopai.smart.sound.effect:string/smart_sound_plz_login	-1	请在驾驶员中心登录	Пожалуйста, войдите в Центр водителей	Войдите в профиль водителя
+com.autopai.smart.sound.effect:string/smart_sound_price_tip_them_card	-1	%1$d购买	%1$dКупить	Купить за %1$d
+com.autopai.smart.sound.effect:string/smart_sound_recommend_common_product_text_more	-1	更多	Более	Ещё
+com.autopai.smart.sound.effect:string/smart_sound_record_del_dialog_title	-1	是否录音删除？	Удалить запись?	Удалить запись?
+com.autopai.smart.sound.effect:string/smart_sound_record_playing	-1	播放中	Играя	Воспроизведение
+com.autopai.smart.sound.effect:string/smart_sound_record_save_dialog_title	-1	是否保存录音？	Сохранить запись?	Сохранить запись?
+com.autopai.smart.sound.effect:string/smart_sound_record_tip_content	-1	单条录音最长支持5s，最多支持录制5张卡片	Одна запись поддерживает до 5 секунд и поддерживает запись до 5 карт.	Одна запись — не более 5 с. Можно создать не более 5 карточек.
+com.autopai.smart.sound.effect:string/smart_sound_record_view_model_default_record_name	-1	我的录音	моя запись	Моя запись
+com.autopai.smart.sound.effect:string/smart_sound_record_view_model_record_error	-1	录音失败	Запись не удалась	Не удалось записать
+com.autopai.smart.sound.effect:string/smart_sound_record_view_model_record_mic_permission	-1	请先开启麦克风权限	Пожалуйста, сначала включите разрешение микрофона	Сначала разрешите доступ к микрофону
+com.autopai.smart.sound.effect:string/smart_sound_record_view_model_record_time_limit	-1	录音时间过短，无法保存录音	Время записи слишком короткое, и запись невозможно сохранить.	Запись слишком короткая для сохранения
+com.autopai.smart.sound.effect:string/smart_sound_record_view_model_save_file_error	-1	文件保存失败	Не удалось сохранить файл	Не удалось сохранить файл
+com.autopai.smart.sound.effect:string/smart_sound_root_nav_car_farewell	-1	下车欢送音	Прощальный звук при выходе из машины	Прощание при выходе
+com.autopai.smart.sound.effect:string/smart_sound_root_nav_car_welcome	-1	上车问候音	Звук приветствия при посадке	Приветствие при посадке
+com.autopai.smart.sound.effect:string/smart_sound_root_nav_dolby	-1	全景声	Атмосфера	Dolby Atmos
+com.autopai.smart.sound.effect:string/smart_sound_root_nav_low_speed_tip	-1	低速提示音	Звуковой сигнал низкой скорости	Звук на малой скорости
+com.autopai.smart.sound.effect:string/smart_sound_root_nav_media_effect	-1	媒体音效	звуковые эффекты мультимедиа	Эффекты мультимедиа
+com.autopai.smart.sound.effect:string/smart_sound_root_nav_media_effect_old	-1	玩转音效	Играйте со звуковыми эффектами	Настройка эффектов
+com.autopai.smart.sound.effect:string/smart_sound_root_nav_mine	-1	我的	мой	Моё
+com.autopai.smart.sound.effect:string/smart_sound_root_nav_mute	-1	闭锁音	звук защелки	Звук запирания
+com.autopai.smart.sound.effect:string/smart_sound_root_nav_recommend	-1	推荐	рекомендовать	Рекомендуется
+com.autopai.smart.sound.effect:string/smart_sound_root_nav_search	-1	搜索	Поиск	Поиск
+com.autopai.smart.sound.effect:string/smart_sound_root_nav_tip_sound	-1	提示音主题	Тема оповещения	Тема звуковых сигналов
+com.autopai.smart.sound.effect:string/smart_sound_school_name	-1	当前流派：%s	Текущий жанр: [0]	Текущий жанр: %s
+com.autopai.smart.sound.effect:string/smart_sound_school_name_default	-1	默认	по умолчанию	По умолчанию
+com.autopai.smart.sound.effect:string/smart_sound_school_name_none	-1	无	никто	Нет
+com.autopai.smart.sound.effect:string/smart_sound_search_empty_text_hint	-1	抱歉，没有找到相关内容	К сожалению, соответствующего контента не найдено	Подходящего содержимого не найдено
+com.autopai.smart.sound.effect:string/smart_sound_search_empty_tip	-1	未搜到任何内容	Ничего не найдено	Ничего не найдено
+com.autopai.smart.sound.effect:string/smart_sound_see_speech_add	-1	添加^增加		добавить^увеличить
+com.autopai.smart.sound.effect:string/smart_sound_see_speech_back	-1	返回		Назад
+com.autopai.smart.sound.effect:string/smart_sound_see_speech_banner_sound_buy_or_use	-1	购买^使用		Купить^Использовать
+com.autopai.smart.sound.effect:string/smart_sound_see_speech_banner_sound_listen	-1	试听		прослушивание
+com.autopai.smart.sound.effect:string/smart_sound_see_speech_banner_sound_use	-1	使用		использовать
+com.autopai.smart.sound.effect:string/smart_sound_see_speech_close	-1	关掉^关闭^返回		Закрыть^Закрыть^Назад
+com.autopai.smart.sound.effect:string/smart_sound_see_speech_more	-1	更多信息^提示		Дополнительная информация ^ Советы
+com.autopai.smart.sound.effect:string/smart_sound_see_speech_sound_click	-1	点击		Нажмите
+com.autopai.smart.sound.effect:string/smart_sound_see_speech_sound_is_open	-1	开关		выключатель
+com.autopai.smart.sound.effect:string/smart_sound_see_speech_sound_is_open_low_speed	-1	开关^低速提示音		Переключатель^Низкоскоростной звуковой сигнал
+com.autopai.smart.sound.effect:string/smart_sound_see_speech_sound_select	-1	选择		выбирать
+com.autopai.smart.sound.effect:string/smart_sound_see_speech_sound_switch	-1	切换		切换
+com.autopai.smart.sound.effect:string/smart_sound_see_speech_sound_switch_to	-1	切换到		переключиться на
+com.autopai.smart.sound.effect:string/smart_sound_set_farewell_sound_2	-1	设置下车问候音为机械		Установите механический сигнал приветствия при выходе
+com.autopai.smart.sound.effect:string/smart_sound_set_sound_hifi	-1	设置媒体音效为HiFi原声		Установите звуковой эффект мультимедиа на оригинальный звук HiFi.
+com.autopai.smart.sound.effect:string/smart_sound_set_welcome_sound_2	-1	设置上车问候音为机械		Установите механический тон приветствия при посадке.
+com.autopai.smart.sound.effect:string/smart_sound_setting_effect_manager_default_classics	-1	经典	классический	Классическая
+com.autopai.smart.sound.effect:string/smart_sound_setting_effect_manager_default_concise	-1	简洁	краткий	Минималистичная
+com.autopai.smart.sound.effect:string/smart_sound_setting_effect_manager_default_media_hifi	-1	HiFi原声	HiFi оригинальный звук	Оригинальное звучание Hi-Fi
+com.autopai.smart.sound.effect:string/smart_sound_setting_effect_manager_default_sky	-1	天空之瀚	Небо огромное	Безграничное небо
+com.autopai.smart.sound.effect:string/smart_sound_smart_equalizer_switch_explain	-1	开启后，自动匹配均衡效果	При включении эффект эквалайзера будет автоматически согласован.	Автоматически подбирает настройки эквалайзера.
+com.autopai.smart.sound.effect:string/smart_sound_smart_equalizer_text	-1	智能均衡	Умное выравнивание	Умный эквалайзер
+com.autopai.smart.sound.effect:string/smart_sound_sound_card_cancel	-1	取消	Отмена	Отмена
+com.autopai.smart.sound.effect:string/smart_sound_sound_card_change_cover	-1	更换封面	Сменить обложку	Сменить обложку
+com.autopai.smart.sound.effect:string/smart_sound_sound_card_confirm	-1	确定	Конечно	ОК
+com.autopai.smart.sound.effect:string/smart_sound_sound_card_delete	-1	删除	удалить	Удалить
+com.autopai.smart.sound.effect:string/smart_sound_sound_card_delete_title	-1	确定删除此音效?	Вы уверены, что хотите удалить этот звуковой эффект?	Удалить этот звуковой эффект?
+com.autopai.smart.sound.effect:string/smart_sound_sound_card_rename	-1	重命名	Переименовать	Переименовать
+com.autopai.smart.sound.effect:string/smart_sound_sound_card_type_custom	-1	自定义	Своё	Индивидуальный
+com.autopai.smart.sound.effect:string/smart_sound_sound_card_type_free_discount_new	-1	限时免费￥%1$s	Бесплатно в течение ограниченного времени￥%1$s	Временно бесплатно, ¥%1$s
+com.autopai.smart.sound.effect:string/smart_sound_sound_card_type_free_new	-1	已拥有 免费	Уже есть бесплатно	Уже есть · бесплатно
+com.autopai.smart.sound.effect:string/smart_sound_sound_card_type_purchase	-1	%1$s购买	%1$sКупить	Купить за %1$s
+com.autopai.smart.sound.effect:string/smart_sound_sound_card_type_purchase_discount_new	-1	限时￥%1$s %2$s	Ограниченное время￥%1$s%2$s	Временно ¥%1$s %2$s
+com.autopai.smart.sound.effect:string/smart_sound_sound_card_type_purchased_new	-1	已拥有 ￥%1$s	Уже есть ￥%1$s	Уже есть · ¥%1$s
+com.autopai.smart.sound.effect:string/smart_sound_sound_card_use	-1	使用	использовать	Использовать
+com.autopai.smart.sound.effect:string/smart_sound_sound_card_using	-1	使用中	В использовании	Используется
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_bass	-1	超重低音	дополнительный бас	Усиленный бас
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_bass_describe	-1	加重低音，带来深厚听音体验	Подчеркнутый бас для глубокого прослушивания	Усиливает низкие частоты для насыщенного звучания.
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_concert_hal	-1	音乐厅	концертный зал	Концертный зал
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_concert_hal_describe	-1	声场更加宽阔，乐器和人声细节丰满	Звуковое поле шире, а детали инструментов и вокала полны.	Расширяет звуковую сцену, раскрывает детали инструментов и вокала.
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_film	-1	影院	кино	Кинотеатр
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_film_describe	-1	影院级音响效果模拟	Имитация звуковых эффектов кинематографического уровня	Воссоздаёт звучание кинотеатра.
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_hifi	-1	HiFi原声	HiFi оригинальный звук	Оригинальное звучание Hi-Fi
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_hifi_describe	-1	声音具有空间感，有深度，有层次	Звук имеет ощущение пространства, глубины и слоев.	Объёмный, глубокий и многослойный звук.
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_immersion	-1	沉浸式环绕	Захватывающее объемное звучание	Объёмное звучание
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_immersion_describe	-1	3D声场全景沉浸式体验	Панорамное погружение в 3D-звуковое поле	Полное погружение в трёхмерную звуковую сцену.
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_live_house_describe	-1	置身于聚光灯下的小型音乐会	Небольшой концерт в центре внимания	Атмосфера небольшого концерта в свете прожекторов.
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_none	-1	关闭	закрытие	Выключить
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_none_describe	-1	无音效处理	Нет обработки звуковых эффектов	Без обработки звука
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_surge	-1	澎湃音效	Звуковые эффекты	Мощное звучание
+com.autopai.smart.sound.effect:string/smart_sound_sound_effect_media_surge_describe	-1	低音下潜，带来深厚、震撼的听音体验	Глубокие басы обеспечивают глубокое и шокирующее впечатление от прослушивания.	Глубокий бас для насыщенного и впечатляющего звучания.
+com.autopai.smart.sound.effect:string/smart_sound_sound_equalizer	-1	均衡器	эквалайзер	Эквалайзер
+com.autopai.smart.sound.effect:string/smart_sound_sound_field_customize	-1	自定义	Своё	Индивидуальное
+com.autopai.smart.sound.effect:string/smart_sound_sound_field_main_driver	-1	主驾	Водитель	Водитель
+com.autopai.smart.sound.effect:string/smart_sound_sound_field_whole_car	-1	全车	вся машина	Весь салон
+com.autopai.smart.sound.effect:string/smart_sound_sound_head_pillow	-1	头枕	подголовник	Подголовник
+com.autopai.smart.sound.effect:string/smart_sound_sound_headrest_aid	-1	头枕辅助	Ассистент подголовника	Дополнительный динамик подголовника
+com.autopai.smart.sound.effect:string/smart_sound_sound_headrest_aid_reminder	-1	导航播报和蓝牙电话仅由头枕扬声器发声	Сообщения навигации и телефонные звонки по Bluetooth озвучиваются только через динамики в подголовниках.	Навигация и звонки Bluetooth звучат только в подголовнике.
+com.autopai.smart.sound.effect:string/smart_sound_sound_headrest_drive_main	-1	主驾	Водитель	Водитель
+com.autopai.smart.sound.effect:string/smart_sound_sound_headrest_drive_second	-1	副驾	Пассажир	Пассажир
+com.autopai.smart.sound.effect:string/smart_sound_sound_headrest_mode_close	-1	头枕关闭	подголовник закрыт	Подголовник выключен
+com.autopai.smart.sound.effect:string/smart_sound_sound_headrest_mode_open	-1	头枕模式	Режим подголовника	Основной динамик подголовника
+com.autopai.smart.sound.effect:string/smart_sound_sound_headrest_open_reminder	-1	只有头枕扬声器发声，其余扬声器静音	Звучат только динамики в подголовниках, остальные динамики отключены.	Звучит только подголовник. Остальные динамики выключены.
+com.autopai.smart.sound.effect:string/smart_sound_sound_listen_music	-1	试听	прослушивание	Послушать
+com.autopai.smart.sound.effect:string/smart_sound_sound_listen_pause	-1	暂停	пауза	Пауза
+com.autopai.smart.sound.effect:string/smart_sound_sound_pay_dialog_alipay	-1	支付宝	Алипей	Alipay
+com.autopai.smart.sound.effect:string/smart_sound_sound_pay_dialog_btn_refresh	-1	刷新	обновить	Обновить
+com.autopai.smart.sound.effect:string/smart_sound_sound_pay_dialog_code_expired	-1	二维码过期	Срок действия QR-кода истек	QR-код истёк
+com.autopai.smart.sound.effect:string/smart_sound_sound_pay_dialog_code_net_break	-1	当前暂无网络	На данный момент нет сети	Нет сети
+com.autopai.smart.sound.effect:string/smart_sound_sound_pay_dialog_listen_button	-1	试听	прослушивание	Послушать
+com.autopai.smart.sound.effect:string/smart_sound_sound_pay_dialog_loading_failure	-1	加载失败	Загрузка не удалась	Не удалось загрузить
+com.autopai.smart.sound.effect:string/smart_sound_sound_pay_dialog_loading_timeout	-1	加载超时	Тайм-аут загрузки	Истекло время загрузки
+com.autopai.smart.sound.effect:string/smart_sound_sound_pay_dialog_wechat	-1	微信	Вичат	WeChat
+com.autopai.smart.sound.effect:string/smart_sound_sound_pay_success	-1	购买成功	Покупка прошла успешно	Покупка выполнена
+com.autopai.smart.sound.effect:string/smart_sound_sound_pay_text	-1	支付	платить	Оплатить
+com.autopai.smart.sound.effect:string/smart_sound_speech_stop_please	-1	请先暂停与小安的对话	Пожалуйста, сначала приостановите разговор с Сяоанем.	Сначала приостановите разговор с Сяоань
+com.autopai.smart.sound.effect:string/smart_sound_test_command_change_low_speed	-1	更换低速提示音		Изменение звукового сигнала низкой скорости
+com.autopai.smart.sound.effect:string/smart_sound_test_command_change_tip_theme	-1	换一个提示音主题		Изменение темы тона
+com.autopai.smart.sound.effect:string/smart_sound_test_command_close_equalizer	-1	关闭智能均衡		Отключите умный эквалайзер
+com.autopai.smart.sound.effect:string/smart_sound_test_command_close_low_speed	-1	关闭低速提示音		Выключите звуковой сигнал низкой скорости
+com.autopai.smart.sound.effect:string/smart_sound_test_command_close_sound	-1	关闭音效		Отключить звуковые эффекты
+com.autopai.smart.sound.effect:string/smart_sound_test_command_hifi_sound	-1	HiFi原声		HiFi оригинальный звук
+com.autopai.smart.sound.effect:string/smart_sound_test_command_open_custom_field_sound	-1	打开自定义声场		Открыть собственное звуковое поле
+com.autopai.smart.sound.effect:string/smart_sound_test_command_open_equalizer	-1	打开均衡设置		Открыть настройки эквалайзера
+com.autopai.smart.sound.effect:string/smart_sound_test_command_open_low_speed	-1	打开低速提示音		Включите звуковой сигнал на низкой скорости
+com.autopai.smart.sound.effect:string/smart_sound_test_command_open_main_driver_field_sound	-1	打开主驾声场		Включите основное звуковое поле драйвера
+com.autopai.smart.sound.effect:string/smart_sound_theme	-1	提示音主题	Тема оповещения	Тема звуковых сигналов
+com.autopai.smart.sound.effect:string/smart_sound_tip_theme	-1	提示音主题	Тема оповещения	Тема звуковых сигналов
+com.autopai.smart.sound.effect:string/smart_sound_tip_theme_des	-1	可以选择喜欢的提示音主题，每个主题包含：信息提示音，安全带未系提示音，轻微警告音，转向提示音	Вы можете выбрать свою любимую тему тона. Каждая тема включает в себя: информационный сигнал, сигнал непристегнутого ремня безопасности, легкий предупреждающий сигнал и сигнал поворота.	Каждая тема содержит информационный сигнал, сигнал непристёгнутого ремня, мягкое предупреждение и звук указателей поворота.
+com.autopai.smart.sound.effect:string/smart_sound_title_debug	-1	工程配置	Конфигурация проекта	Инженерные настройки
+com.autopai.smart.sound.effect:string/smart_sound_touch_tip	-1	触摸提示音	Сенсорный тон	Звук касания
+com.autopai.smart.sound.effect:string/smart_sound_treble_exposure	-1	高音暴露量：%1$s分贝	Высокие частоты: [0] децибел	Воздействие громкого звука: %1$s дБ
+com.autopai.smart.sound.effect:string/smart_sound_treble_exposure_no_data	-1	高音暴露量：近期无高音量使用记录	Воздействие высокого звука: в последнее время нет записей об использовании в больших объемах.	Воздействие громкого звука: за последнее время не зафиксировано
+com.autopai.smart.sound.effect:string/smart_sound_tts_common_already_close	-1	开关已经关闭了哦		Переключатель был выключен
+com.autopai.smart.sound.effect:string/smart_sound_tts_common_already_success	-1	已经打开了哦		Уже открыто
+com.autopai.smart.sound.effect:string/smart_sound_tts_common_close_fail	-1	关闭失败		Закрыть не удалось
+com.autopai.smart.sound.effect:string/smart_sound_tts_common_open_fail	-1	打开失败		Открыть не удалось
+com.autopai.smart.sound.effect:string/smart_sound_tts_common_page_opened	-1	页面已经打开了哦		Страница открыта
+com.autopai.smart.sound.effect:string/smart_sound_tts_common_success	-1	执行成功		Выполнено успешно
+com.autopai.smart.sound.effect:string/smart_sound_tts_media_is_close	-1	当前音效模式是关闭的哦		Текущий режим звуковых эффектов отключен.
+com.autopai.smart.sound.effect:string/smart_sound_tts_media_is_unknow	-1	暂不支持此功能哦		Эта функция еще не поддерживается
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_all_car	-1	全车		вся машина
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_all_dirver	-1	所有		все
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_already_close_sound	-1	已经是关闭音效了		Звуковые эффекты уже отключены
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_already_closed_sound	-1	已关闭		Закрыто
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_already_opend_sound	-1	已打开		Открыто
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_copilot	-1	副驾		Пассажир
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_custom_driver	-1	自定义		Своё
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_do_not_support_close_sound	-1	当前音效不支持切换到关闭音效		Текущий звуковой эффект не поддерживает отключение звукового эффекта.
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_do_not_support_custom_field_sound	-1	当前音效不支持自定义声场设置		Текущий звуковой эффект не поддерживает пользовательские настройки звукового поля.
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_do_not_support_equalizer_sound	-1	当前音效不支持均衡调节		Текущий звуковой эффект не поддерживает регулировку баланса.
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_do_not_support_field_sound	-1	当前音效不支持%s声场设置		Текущий звуковой эффект не поддерживает [0] настройки звукового поля.
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_do_not_support_switch_some_sound	-1	当前音效不支持切换到%s音效		Текущий звуковой эффект не поддерживает переключение на звуковой эффект [0].
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_main_driver	-1	主驾		Водитель
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_sound_get_off	-1	下车		отправиться
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_sound_get_on	-1	上车		Садись в автобус
+com.autopai.smart.sound.effect:string/smart_sound_tts_message_sound_mute	-1	闭锁音		звук защелки
+com.autopai.smart.sound.effect:string/smart_sound_tts_no_open_farewell_mode	-1	还没有打开下车欢送音开关哦		Я еще не включил переключатель прощального звука.
+com.autopai.smart.sound.effect:string/smart_sound_tts_no_open_low_speed_mode	-1	还没有打开低速提示音开关哦		Я еще не включил переключатель низкой скорости звукового сигнала.
+com.autopai.smart.sound.effect:string/smart_sound_tts_no_open_mute_mode	-1	还没有打开闭锁音开关哦		Я еще не включил переключатель звука защелки.
+com.autopai.smart.sound.effect:string/smart_sound_tts_no_open_wellcome_mode	-1	还没有打开上车问候音开关哦		Я еще не включил звуковой сигнал приветствия при посадке.
+com.autopai.smart.sound.effect:string/smart_sound_unhealthy	-1	不健康	нездоровый	Неблагоприятно
+com.autopai.smart.sound.effect:string/smart_sound_upload	-1	上传	загрузить	Загрузить
+com.autopai.smart.sound.effect:string/smart_sound_upload_fail	-1	上传失败	Загрузка не удалась	Не удалось загрузить
+com.autopai.smart.sound.effect:string/smart_sound_upload_success	-1	上传成功	Загрузка успешна	Загружено
+com.autopai.smart.sound.effect:string/smart_sound_usb_disconnect	-1	U盘已拔出	USB-диск был удален	USB-накопитель извлечён
+com.autopai.smart.sound.effect:string/smart_sound_usb_edit_ensure	-1	上传	загрузить	Загрузить
+com.autopai.smart.sound.effect:string/smart_sound_usb_edit_exit_cancel	-1	取消	Отмена	Отмена
+com.autopai.smart.sound.effect:string/smart_sound_usb_edit_exit_save	-1	确定	Конечно	ОК
+com.autopai.smart.sound.effect:string/smart_sound_usb_edit_exit_title	-1	退出前是否保存音频并上传?	Хотите сохранить аудио и загрузить его перед выходом?	Перед выходом сохранить аудио и загрузить его?
+com.autopai.smart.sound.effect:string/smart_sound_usb_edit_title	-1	创作	создание	Создать
+com.autopai.smart.sound.effect:string/smart_sound_usb_empty	-1	未读取到有效音频文件	Ни один действительный аудиофайл не был прочитан	Подходящие аудиофайлы не найдены
+com.autopai.smart.sound.effect:string/smart_sound_usb_loading	-1	文件读取中	Чтение файлов	Чтение файлов
+com.autopai.smart.sound.effect:string/smart_sound_usb_next_step	-1	下一步	Следующий шаг	Далее
+com.autopai.smart.sound.effect:string/smart_sound_usb_not_connected	-1	请插入U盘	Пожалуйста, вставьте USB-диск	Подключите USB-накопитель
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_cancel	-1	取消	Отмена	Отмена
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_click_play	-1	试听	прослушивание	Послушать
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_completed	-1	松开完成	Выпуск завершен	Отпустите для завершения
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_delete	-1	删除	удалить	Удалить
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_max_long_time	-1	最多支持5s的时长	Поддерживает максимальную продолжительность 5 с.	Не более 5 с
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_name	-1	录音	запись	Запись
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_playing	-1	暂停播放	Пауза воспроизведения	Приостановить
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_press	-1	按住录音	Нажмите и удерживайте, чтобы записать	Удерживайте для записи
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_save	-1	保存	сохранять	Сохранить
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_save_false	-1	保存失败	Сохранить не удалось	Не удалось сохранить
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_save_success	-1	保存成功	Сохранено успешно.	Сохранено
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_use	-1	使用	использовать	Использовать
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_use_fail	-1	使用失败	не удалось использовать	Не удалось применить
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_used	-1	使用成功	Успешно используется	Применено
+com.autopai.smart.sound.effect:string/smart_sound_usb_record_within_the_limit	-1	内容已达上限，请删除内容后使用	Контент достиг предела, пожалуйста, удалите контент перед использованием	Достигнут предел. Удалите ненужное содержимое.
+com.autopai.smart.sound.effect:string/smart_sound_usb_support_format_new	-1	可插入U盘上传喜欢的声音，仅支持 .wav和 .mp3格式，仅支持48kHz采样率，单段素材时长≤5s，最多可生成10张卡片	Вы можете вставить USB-накопитель и загрузить свои любимые звуки. Он поддерживает только форматы .wav и .mp3. Он поддерживает только частоту дискретизации 48 кГц. Продолжительность одного сегмента материала составляет ≤5 с. Можно создать до 10 карт.	Можно загрузить звук с USB: только WAV и MP3, частота 48 кГц, фрагмент не более 5 с. Доступно не более 10 карточек.
+com.autopai.smart.sound.effect:string/smart_sound_usb_title	-1	U盘上传	Загрузка на диск U	Загрузить с USB
+com.autopai.smart.sound.effect:string/smart_sound_usb_upload_file	-1	正在上传文件	Загрузка файла	Загрузка файлов
+com.autopai.smart.sound.effect:string/smart_sound_usb_upload_file_with_progress	-1	正在上传文件（%s%S）	Загрузка файлов ([0][1])	Загрузка файлов (%s%S)
+com.autopai.smart.sound.effect:string/smart_sound_usb_upload_to_common	-1	5秒以内的素材支持多选，超过5秒的素材仅支持单选	Материалы длительностью менее 5 секунд поддерживают множественный выбор, а материалы длительностью более 5 секунд поддерживают только одиночный выбор.	Для материалов до 5 с доступен множественный выбор. Более длинные можно выбирать только по одному.
+com.autopai.smart.sound.effect:string/smart_sound_usb_upload_to_limit	-1	添加内容已达上限，请删除后再上传	Добавленный контент достиг предела, удалите его и загрузите снова.	Достигнут предел. Удалите ненужное перед загрузкой.
+com.autopai.smart.sound.effect:string/smart_sound_use	-1	使用	использовать	Использовать
+com.autopai.smart.sound.effect:string/smart_sound_user_switching	-1	切换中	Переключение	Переключение
+com.autopai.smart.sound.effect:string/smart_sound_using	-1	使用中	В использовании	Используется
+com.autopai.smart.sound.effect:string/smart_sound_value_reset	-1	复位	перезагрузить	Сбросить
+com.autopai.smart.sound.effect:string/smart_sound_vpa_push_ten_sound	-1	通过VPA推送10个新音效		Загрузите 10 новых звуковых эффектов через VPA.
+com.autopai.smart.sound.effect:string/smart_sound_weak_tip	-1	轻微警告音	легкий предупредительный тон	Мягкое предупреждение
+com.autopai.smart.sound.effect:string/smart_sound_welcome	-1	上车问候音	Звук приветствия при посадке	Приветствие при посадке
+com.autopai.smart.sound.effect:string/smart_sound_welcome_switch_explanation	-1	当打开主驾车门时，车内播放问候音效	При открывании водительской двери в салоне звучит приветствие.	При открывании водительской двери в салоне звучит приветствие.
+com.autopai.smart.sound.effect:string/smart_sound_welcome_switch_explanation	-1	当打开主驾车门时，车内播放问候音效	При открытии основной водительской двери в автомобиле раздается звуковое приветствие.	При открывании водительской двери в салоне звучит приветствие.
+com.autopai.smart.sound.effect:string/wt_date_picker_friday	-1	五	Пт	Пт
+com.autopai.smart.sound.effect:string/wt_date_picker_monday	-1	一	Пн	Пн
+com.autopai.smart.sound.effect:string/wt_date_picker_saturday	-1	六	Сб	Сб
+com.autopai.smart.sound.effect:string/wt_date_picker_sunday	-1	日	Вс	Вс
+com.autopai.smart.sound.effect:string/wt_date_picker_thursday	-1	四	Чт	Чт
+com.autopai.smart.sound.effect:string/wt_date_picker_tuesday	-1	二	Вт	Вт
+com.autopai.smart.sound.effect:string/wt_date_picker_wednesday	-1	三	Ср	Ср
+com.autopai.smart.sound.effect:string/wt_edit_text_hint	-1	默认文字	Текст	Текст по умолчанию
+com.autopai.smart.sound.effect:string/wt_edit_text_prompt	-1	提示文字	Подсказка	Подсказка
+com.autopai.smart.sound.effect:string/wt_keyboard_hint_bubble_text	-1	按住键盘任意位置可拖动（包括候选字区域）	Удерживайте клавиатуру, чтобы перетащить	Чтобы переместить клавиатуру, удерживайте любую её область, включая строку подсказок.
+com.autopai.smart.sound.effect:string/wt_navigation_group_app_back_text	-1	返回	Назад	Назад
+com.autopai.smart.sound.effect:string/wt_navigation_group_search_hint	-1	搜索	Поиск	Поиск
+com.autopai.smart.sound.effect:string/wtcapsule_item_default_name	-1	自定义	Своё	Свой вариант
+com.autopai.smart.sound.effect:string/wtinput_text_hint	-1	请输入	Введите	Введите текст
+com.autopai.smart.sound.effect:string/wtsearch_text_hint	-1	请输入	Введите	Введите запрос
+com.autopai.smart.sound.effect:view/hearing_help_intro	-1	长期、持续暴露于高噪音环境中可能会导致听力永久损伤，以下是对高音量使用的建议：	Длительное непрерывное воздействие сильного шума может вызвать необратимое повреждение слуха.，Рекомендации по использованию высокой громкости:：	Длительный сильный шум может необратимо повредить слух.\nРекомендуемые пределы громкости и длительности воздействия:
+com.autopai.smart.sound.effect:view/low_speed_card_name	-1	仙境微风	Сказо... бриз	Бриз
+com.autopai.smart.sound.effect:view/low_speed_card_name	-1	仙境微风	Сказочный бриз	Бриз
+com.autopai.smart.sound.effect:view/low_speed_card_name	-1	璀璨星辰		Звёзды
+com.autopai.smart.sound.effect:view/main_heading	-1	个性化声效	Звуковые эффекты	Звуки

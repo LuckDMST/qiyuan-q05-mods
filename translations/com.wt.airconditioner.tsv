@@ -57,7 +57,7 @@ com.wt.airconditioner:string/air_level_severity_pollution	-1	严重污染		Оч�
 com.wt.airconditioner:string/air_level_slight_pollution	-1	轻度污染		Небольшое загрязнение
 com.wt.airconditioner:string/air_level_very_severity_pollution	-1	重度污染		Сильное загрязнение
 com.wt.airconditioner:string/air_settings_title_text	-1	空调设置		Настройки климата
-com.wt.airconditioner:string/auto_defog_tip	-1	自动除雾已开启！		Автоустранение запотевания включено.
+com.wt.airconditioner:string/auto_defog_tip	-1	自动除雾已开启！		Автоматическое устранение запотевания включено.
 com.wt.airconditioner:string/automaticCycleErrorTip	-1	自动内外循环功能异常		Неисправность автоматического переключения рециркуляции.
 com.wt.airconditioner:string/bottomsheet_action_expand_halfway	-1	展開一半		Развернуть наполовину
 com.wt.airconditioner:string/character_counter_content_description	-1	已輸入 %1$d 個字元 (上限為 %2$d 個字元)		Введено символов: %1$d из %2$d
@@ -164,7 +164,7 @@ com.wt.airconditioner:string/stv_fall_window_vent_name	-1	解锁降窗通风		П
 com.wt.airconditioner:string/stv_fresh_air_system_desc	-1	锁车后也可进行外循环通风		Приточная вентиляция может работать и после запирания автомобиля.
 com.wt.airconditioner:string/stv_fresh_air_system_name	-1	座舱新风系统		Свежий воздух в салоне
 com.wt.airconditioner:string/stv_purify_voice_tip_desc	-1	车内PM值过高，自动进行空气净化		При повышенном уровне частиц PM в салоне автоматически включается очистка воздуха.
-com.wt.airconditioner:string/stv_purify_voice_tip_name	-1	空气净化语音提示		Голосовые сообщения об очистке воздуха
+com.wt.airconditioner:string/stv_purify_voice_tip_name	-1	空气净化语音提示		Голосовые оповещения об очистке
 com.wt.airconditioner:string/text_massage_finish_tip	-1	座椅按摩循环结束，如需继续，请重新开启按摩功能		Цикл массажа завершён. Чтобы продолжить, включите массаж снова.
 com.wt.airconditioner:string/tips_activate_at_4s	-1	请到4s店开通该功能		Для активации функции обратитесь к дилеру.
 com.wt.airconditioner:string/tips_low_battery_unavailable_massage	-1	电量过低，无法使用座椅按摩		Массаж сидений недоступен: низкий заряд батареи.
@@ -204,3 +204,121 @@ com.wt.airconditioner:string/wt_navigation_group_search_hint	-1	搜索		Поис
 com.wt.airconditioner:string/wtcapsule_item_default_name	-1	自定义		Свой вариант
 com.wt.airconditioner:string/wtinput_text_hint	-1	请输入		Введите текст
 com.wt.airconditioner:string/wtsearch_text_hint	-1	请输入		Введите запрос
+com.wt.airconditioner:array/air_comfort_eco_mode	0	舒适	Комфорт	Комфорт
+com.wt.airconditioner:array/air_comfort_eco_mode	1	节能	Эко	Эко
+com.wt.airconditioner:array/fresh_air_system_capsule_text	0	自动	Авто	Автоматически
+com.wt.airconditioner:array/fresh_air_system_capsule_text	1	自定义通风时间	Своё время вентиляции	Задать время проветривания
+com.wt.airconditioner:array/main_tab_titles	0	空调控制	Управление климатом	Климат-контроль
+com.wt.airconditioner:array/main_tab_titles	1	座椅舒适	Комфорт сидений	Комфорт сидений
+com.wt.airconditioner:array/massage_mode_group	0	波浪	Волна	Волна
+com.wt.airconditioner:array/massage_mode_group	1	猫步	Кошачий шаг	Кошачьи шаги
+com.wt.airconditioner:array/massage_mode_group	2	腰部	Поясница	Поясница
+com.wt.airconditioner:array/massage_mode_group	3	肩部	Плечи	Плечи
+com.wt.airconditioner:array/massage_mode_group	4	蛇形	Змейка	Змейка
+com.wt.airconditioner:array/massage_mode_group	5	脉冲	Импульс	Пульсация
+com.wt.airconditioner:array/massage_mode_group	6	舒适	Комфорт	Комфорт
+com.wt.airconditioner:array/massage_mode_group	7	推拿	Разминание	Разминание
+com.wt.airconditioner:array/seat_massage_times	0	15分钟	15 мин	15 минут
+com.wt.airconditioner:array/seat_massage_times	1	20分钟	20 мин	20 минут
+com.wt.airconditioner:array/seat_massage_times	2	30分钟	30 мин	30 минут
+com.wt.airconditioner:array/seat_vent_heat_massage	0	通风加热	Обогрев	Вентиляция и подогрев
+com.wt.airconditioner:array/seat_vent_heat_massage	1	放松按摩	Расслабляющий массаж	Расслабляющий массаж
+com.wt.airconditioner:string/abc_action_bar_up_description	-1	转到上一层级		Перейти на предыдущий уровень
+com.wt.airconditioner:string/abc_action_mode_done	-1	完成		Заканчивать
+com.wt.airconditioner:string/abc_activity_chooser_view_see_all	-1	查看全部		Посмотреть все
+com.wt.airconditioner:string/abc_activitychooserview_choose_application	-1	选择应用		Выберите приложение
+com.wt.airconditioner:string/abc_capital_off	-1	关闭		закрытие
+com.wt.airconditioner:string/abc_capital_on	-1	开启		включать
+com.wt.airconditioner:string/abc_search_hint	-1	搜索…		поиск…
+com.wt.airconditioner:string/abc_searchview_description_search	-1	搜索		Поиск
+com.wt.airconditioner:string/abc_toolbar_collapse_description	-1	收起		закрывать
+com.wt.airconditioner:string/ac_voice_report_air_quality_low	-1	车内PM2.5超标，已为您开启智能净化		Пыль в салоне высокая, включена очистка
+com.wt.airconditioner:string/ac_voice_report_auto_air_clean_over	-1	自动净化已完成，当前空气质量优		Очистка закончена, воздух отличный
+com.wt.airconditioner:string/ac_voice_report_massage_time_over	-1	您本次的按摩时长已达15分钟，为了您的健康，已为您关闭按摩		Массаж шёл 15 минут и выключен
+com.wt.airconditioner:string/air_level_excellent	-1	优	Отлично	Отлично
+com.wt.airconditioner:string/air_level_good	-1	良	Хорошо	Хорошо
+com.wt.airconditioner:string/air_level_middle_pollution	-1	中度污染	Умеренное загрязнение	Умеренное загрязнение
+com.wt.airconditioner:string/air_level_severity_pollution	-1	严重污染	Сильное загрязнение	Очень сильное загрязнение
+com.wt.airconditioner:string/air_level_slight_pollution	-1	轻度污染	Лёгкое загрязнение	Небольшое загрязнение
+com.wt.airconditioner:string/air_level_very_severity_pollution	-1	重度污染	Тяжёлое загрязнение	Сильное загрязнение
+com.wt.airconditioner:string/air_settings_title_text	-1	空调设置	Настройки климата	Настройки климата
+com.wt.airconditioner:string/app_name	-1	空调		Климат
+com.wt.airconditioner:string/areaid	-1	域		Зона
+com.wt.airconditioner:string/auto_defog_tip	-1	自动除雾已开启！	Автообогрев стекла включён	Автоматическое устранение запотевания включено.
+com.wt.airconditioner:string/auto_defog_tts	-1	车内相对湿度较高，自动除雾已开启！		Влажность высокая, автообогрев стекла включён
+com.wt.airconditioner:string/automaticCycleErrorTip	-1	自动内外循环功能异常	Сбой автоциркуляции	Неисправность автоматического переключения рециркуляции.
+com.wt.airconditioner:string/bottomsheet_action_expand_halfway	-1	展开到一半高度		Развернуть наполовину
+com.wt.airconditioner:string/character_counter_content_description	-1	输入了 %1$d 个字符（上限为 %2$d 个）		Введено %1$d из %2$d
+com.wt.airconditioner:string/character_counter_overflowed_content_description	-1	超出字符数限制（共 %1$d 个，上限为 %2$d 个）		Лимит символов: %1$d из %2$d
+com.wt.airconditioner:string/clear_text_end_icon_content_description	-1	清除文字		Очистить текст
+com.wt.airconditioner:string/error_icon_content_description	-1	错误		Ошибка
+com.wt.airconditioner:string/exposed_dropdown_menu_content_description	-1	显示下拉菜单		Показать список
+com.wt.airconditioner:string/frontWindshieldWarmTips	-1	单次开启时长4分钟，怠速下请勿频繁开启	Один цикл 4 минуты, на холостых не включайте часто	Включается на 4 минуты. Не включайте часто при работе двигателя на холостом ходу.
+com.wt.airconditioner:string/funcid	-1	功能ID		ID функции
+com.wt.airconditioner:string/icon_content_description	-1	对话框图标		Значок
+com.wt.airconditioner:string/item_view_role_description	-1	标签页		Вкладка
+com.wt.airconditioner:string/material_timepicker_am	-1	上午		Утро
+com.wt.airconditioner:string/material_timepicker_hour	-1	小时		Час
+com.wt.airconditioner:string/material_timepicker_minute	-1	分钟		минута
+com.wt.airconditioner:string/material_timepicker_pm	-1	下午		День
+com.wt.airconditioner:string/material_timepicker_select_time	-1	选择时间		Выберите время
+com.wt.airconditioner:string/mtrl_picker_save	-1	保存		сохранять
+com.wt.airconditioner:string/mtrl_picker_text_input_day_abbr	-1	日		Вс
+com.wt.airconditioner:string/mtrl_picker_text_input_month_abbr	-1	月		луна
+com.wt.airconditioner:string/mtrl_picker_text_input_year_abbr	-1	年		Год
+com.wt.airconditioner:string/password_toggle_content_description	-1	显示密码		Показать пароль
+com.wt.airconditioner:string/search_menu_title	-1	搜索		Поиск
+com.wt.airconditioner:string/stv_auto_breath_desc	-1	遥控解锁时，空调自动通风换气	При открытии с брелока климат проветривает салон	При отпирании с ключа климатическая система автоматически проветривает салон.
+com.wt.airconditioner:string/stv_auto_breath_name	-1	解锁自动换气	Проветривание при открытии	Проветривание при отпирании
+com.wt.airconditioner:string/stv_auto_defrost_desc	-1	前挡风玻璃将要起雾时，自动开启除雾	Если лобовое запотевает, обогрев включается сам	Если лобовое стекло начинает запотевать, автоматически включается устранение запотевания.
+com.wt.airconditioner:string/stv_auto_defrost_name	-1	自动除霜	Автообогрев стекла	Автоустранение запотевания
+com.wt.airconditioner:string/stv_auto_dry_desc	-1	停车前使用过空调，锁车后空调自动通风换气	Если климат работал, после закрытия машины он проветривает салон	Если перед парковкой использовался климат-контроль, после запирания автоматически проветривается климатическая система.
+com.wt.airconditioner:string/stv_auto_dry_name	-1	空调自干燥	Сушка кондиционера	Просушка климатической системы
+com.wt.airconditioner:string/stv_auto_purify_desc	-1	车内PM值过高，自动进行空气净化	При высокой пыли включается очистка	При повышенном уровне частиц PM в салоне автоматически включается очистка воздуха.
+com.wt.airconditioner:string/stv_auto_purify_name	-1	自动空气净化	Автоочистка воздуха	Автоматическая очистка воздуха
+com.wt.airconditioner:string/stv_fall_window_vent_desc	-1	长按钥匙解锁降窗时，空调自动通风换气	При открытии окон с брелока климат проветривает салон	При опускании окон долгим нажатием кнопки отпирания на ключе климатическая система проветривает салон.
+com.wt.airconditioner:string/stv_fall_window_vent_name	-1	解锁降窗通风	Проветривание окнами	Проветривание при открытии окон с ключа
+com.wt.airconditioner:string/stv_fresh_air_system_desc	-1	锁车后也可进行外循环通风	После закрытия машины можно включить приток снаружи	Приточная вентиляция может работать и после запирания автомобиля.
+com.wt.airconditioner:string/stv_fresh_air_system_name	-1	座舱新风系统	Приток воздуха	Свежий воздух в салоне
+com.wt.airconditioner:string/stv_purify_voice_tip_desc	-1	车内PM值过高，自动进行空气净化	При высокой пыли включается очистка	При повышенном уровне частиц PM в салоне автоматически включается очистка воздуха.
+com.wt.airconditioner:string/stv_purify_voice_tip_name	-1	空气净化语音提示	Голосовая подсказка очистки	Голосовые оповещения об очистке
+com.wt.airconditioner:string/text_massage_finish_tip	-1	座椅按摩循环结束，如需继续，请重新开启按摩功能	Цикл массажа закончен. Чтобы продолжить, включите его снова	Цикл массажа завершён. Чтобы продолжить, включите массаж снова.
+com.wt.airconditioner:string/tips_activate_at_4s	-1	请到4s店开通该功能	Функцию включает дилер	Для активации функции обратитесь к дилеру.
+com.wt.airconditioner:string/tips_low_battery_unavailable_massage	-1	电量过低，无法使用座椅按摩	Заряд низкий, массаж недоступен	Массаж сидений недоступен: низкий заряд батареи.
+com.wt.airconditioner:string/tv_at_ease_driver_title_text	-1	安心驾驶	Спокойная поездка	Комфорт в поездке
+com.wt.airconditioner:string/tv_auto_engine_low_temp_desc_text	-1	当环境温度低于设定值时，空调可以启动发动机进行采暖	Если на улице холоднее заданного, климат может запустить двигатель для обогрева	Если температура снаружи ниже заданной, климатическая система может запустить двигатель для обогрева.
+com.wt.airconditioner:string/tv_auto_engine_low_temp_name_text	-1	自动启动发动机采暖的最低温度设置	Минимальная температура запуска двигателя для обогрева	Температура запуска двигателя для обогрева
+com.wt.airconditioner:string/tv_fresh_air_system_auto_tip_text	-1	锁⻋后，空调每隔4小时进行一次外循环通⻛，最多通⻛3次	После закрытия машины климат раз в 4 часа берёт воздух снаружи, не больше 3 раз	После запирания автомобиля приточная вентиляция включается каждые 4 часа, но не более 3 раз.
+com.wt.airconditioner:string/tv_fresh_air_system_time_evening_text_text	-1	晚上	Вечер	Вечер
+com.wt.airconditioner:string/tv_fresh_air_system_time_morning_text_text	-1	上午	Утро	Утро
+com.wt.airconditioner:string/tv_fresh_air_system_time_noon_text_text	-1	下午	День	День
+com.wt.airconditioner:string/tv_front_seat_position_text	-1	前排按摩	Массаж спереди	Массаж передних сидений
+com.wt.airconditioner:string/tv_left_driver_name_main	-1	主驾	Водитель	Водитель
+com.wt.airconditioner:string/tv_left_driver_name_rear_left	-1	主驾后排	Сзади слева	Сзади слева
+com.wt.airconditioner:string/tv_lock_car_convoy_title_text	-1	锁车护航	Охрана после закрытия	После запирания
+com.wt.airconditioner:string/tv_outside_air_quality_name_text	-1	外	Снаружи	Снаружи
+com.wt.airconditioner:string/tv_outside_air_quality_value_text	-1	中度 36	Умеренно 36	Умеренное загрязнение 36
+com.wt.airconditioner:string/tv_purge_text	-1	净化	Очистка	Очистка
+com.wt.airconditioner:string/tv_rear_seat_position_text	-1	后排按摩	Массаж сзади	Массаж задних сидений
+com.wt.airconditioner:string/tv_right_driver_name_copilot	-1	副驾	Пассажир	Передний пассажир
+com.wt.airconditioner:string/tv_right_driver_name_rear_right	-1	副驾后排	Сзади справа	Сзади справа
+com.wt.airconditioner:string/tv_temp_sync_text	-1	温度同步	Синхронизация	Синхронизация температуры
+com.wt.airconditioner:string/tv_ventilate_text	-1	通风	Обдув	Вентиляция
+com.wt.airconditioner:string/tv_within_air_quality_name_text	-1	内	Внутри	В салоне
+com.wt.airconditioner:string/tv_within_air_quality_value_text	-1	良 25	Хорошо 25	Хорошо 25
+com.wt.airconditioner:string/wt_date_picker_friday	-1	五	Пт	Пт
+com.wt.airconditioner:string/wt_date_picker_monday	-1	一	Пн	Пн
+com.wt.airconditioner:string/wt_date_picker_saturday	-1	六	Сб	Сб
+com.wt.airconditioner:string/wt_date_picker_sunday	-1	日	Вс	Вс
+com.wt.airconditioner:string/wt_date_picker_thursday	-1	四	Чт	Чт
+com.wt.airconditioner:string/wt_date_picker_tuesday	-1	二	Вт	Вт
+com.wt.airconditioner:string/wt_date_picker_wednesday	-1	三	Ср	Ср
+com.wt.airconditioner:string/wt_edit_text_hint	-1	默认文字	Текст	Текст по умолчанию
+com.wt.airconditioner:string/wt_edit_text_prompt	-1	提示文字	Подсказка	Подсказка
+com.wt.airconditioner:string/wt_keyboard_hint_bubble_text	-1	按住键盘任意位置可拖动（包括候选字区域）	Удерживайте клавиатуру, чтобы перетащить	Чтобы переместить клавиатуру, удерживайте любую её область, включая строку подсказок.
+com.wt.airconditioner:string/wt_navigation_group_app_back_text	-1	返回	Назад	Назад
+com.wt.airconditioner:string/wt_navigation_group_search_hint	-1	搜索	Поиск	Поиск
+com.wt.airconditioner:string/wtcapsule_item_default_name	-1	自定义	Своё	Свой вариант
+com.wt.airconditioner:string/wtinput_text_hint	-1	请输入	Введите	Введите текст
+com.wt.airconditioner:string/wtsearch_text_hint	-1	请输入	Введите	Введите запрос
+com.wt.airconditioner:view/massage_timeout	-1	您本次的按摩时长已达15分钟，为了您的健康，已为您关闭按摩	Массаж шёл 15 минут и выключен	Массаж автоматически выключен после 15 минут работы.

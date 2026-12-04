@@ -1,0 +1,4 @@
+com.autopai.theme.resholder:string/hicar_car_brand	-1	长安启源		Чанган Циюань
+com.autopai.theme.resholder:string/installing	-1	安装中		Установка
+com.autopai.theme.resholder:string/voice_state_no_wake_up_launcher_tip	-1	“小安你好”		«Привет, Сяо Ань»
+com.autopai.theme.resholder:string/voice_state_no_wake_up_try	-1	唤醒说：%s	Проснувшись, сказал: [0]	Скажите: %s

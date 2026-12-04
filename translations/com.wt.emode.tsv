@@ -122,3 +122,373 @@ com.wt.emode:string/mtrl_picker_toggle_to_year_selection	-1	点按即可切换�
 com.wt.emode:string/mtrl_picker_toggle_to_year_selection	-1	輕按以切換至選擇年份		Нажмите, чтобы перейти к выбору года
 com.wt.emode:string/mtrl_picker_toggle_to_year_selection	-1	輕觸即可切換為選取年份		Нажмите, чтобы перейти к выбору года
 com.wt.emode:string/password_toggle_content_description	-1	顯示密碼		Показать пароль
+com.wt.emode:array/log_level_name	0	默认		по умолчанию
+com.wt.emode:array/net_evns_name	0	测试环境		тестовая среда
+com.wt.emode:array/net_evns_name	1	预生产环境		Предпроизводственная среда
+com.wt.emode:array/net_evns_name	2	正式环境		формальная среда
+com.wt.emode:array/wt_evns_name	0	正式环境		формальная среда
+com.wt.emode:array/wt_evns_name	1	预生产环境		Предпроизводственная среда
+com.wt.emode:array/wt_evns_name	2	测试环境		тестовая среда
+com.wt.emode:string/a_map	-1	高德地图:		Карта Гаоде:
+com.wt.emode:string/abc_action_bar_up_description	-1	转到上一层级		Перейти на предыдущий уровень
+com.wt.emode:string/abc_action_mode_done	-1	完成		Заканчивать
+com.wt.emode:string/abc_activity_chooser_view_see_all	-1	查看全部		Посмотреть все
+com.wt.emode:string/abc_activitychooserview_choose_application	-1	选择应用		Выберите приложение
+com.wt.emode:string/abc_capital_off	-1	关闭	закрытие	ВЫКЛ
+com.wt.emode:string/abc_capital_on	-1	开启	включать	ВКЛ
+com.wt.emode:string/abc_search_hint	-1	搜索…		поиск…
+com.wt.emode:string/abc_searchview_description_search	-1	搜索		Поиск
+com.wt.emode:string/abc_toolbar_collapse_description	-1	收起		закрывать
+com.wt.emode:string/activity_status	-1	激活状态		активное состояние
+com.wt.emode:string/adb	-1	打开ADB	Открыть АБР	Открыть ADB
+com.wt.emode:string/adb_debug	-1	ADB调试模式		Режим отладки ADB
+com.wt.emode:string/areaid	-1	域		Зона
+com.wt.emode:string/audio_gain	-1	音频增益: 调节范围为0~20		Усиление звука: диапазон регулировки: 0–20.
+com.wt.emode:string/authentication_failed	-1	认证失败		Аутентификация не удалась
+com.wt.emode:string/authentication_failed_agin	-1	认证失败，请重新认证		Ошибка аутентификации, пожалуйста, повторите аутентификацию
+com.wt.emode:string/authentication_failed_tomorrow	-1	认证失败次数过多，请明日认证		Слишком много ошибок аутентификации. Пожалуйста, подтвердите свою личность завтра.
+com.wt.emode:string/authentication_status	-1	鉴权状态:		Статус аутентификации:
+com.wt.emode:string/authutils_title_txt	-1	Secondary access can be enabled only when the vehicle is online and authentication is complete!		Для доступа 2-го уровня подключите ГУ к сети и пройдите проверку в авто или облаке.
+com.wt.emode:string/authutils_title_txt	-1	请在车机联网状态下，完成车端或者云端认证后，开启二级权限！	Пожалуйста, включите дополнительные разрешения после завершения аутентификации автомобиля или облака, когда автомобиль подключен к компьютеру!	Для доступа 2-го уровня подключите ГУ к сети и пройдите проверку в авто или облаке.
+com.wt.emode:string/back_end_network_environment_of_changan_tsp	-1	长安TSP后台网络环境:		Внутренняя сетевая среда Changan TSP:
+com.wt.emode:string/back_end_network_environment_of_tinnove	-1	梧桐后台网络环境:		Внутренняя сетевая среда Wutong:
+com.wt.emode:string/bottomsheet_action_expand_halfway	-1	展开到一半高度		Развернуть наполовину
+com.wt.emode:string/bt_firmware_version	-1	BT固件版本		Версия прошивки БТ
+com.wt.emode:string/bt_text_return	-1	返回		Назад
+com.wt.emode:string/burn_in	-1	Burn-in		Прогрев
+com.wt.emode:string/burn_in	-1	煲机	Выгорание	Прогрев
+com.wt.emode:string/can_result	-1	CAN信号测试结果:		Результаты проверки сигнала CAN:
+com.wt.emode:string/can_sign	-1	CAN信号		CAN-сигнал
+com.wt.emode:string/cancel	-1	取消		Отмена
+com.wt.emode:string/cancel_can	-1	取消(CAN信号)		Отмена (сигнал CAN)
+com.wt.emode:string/cancel_ddr_flash	-1	取消(DDR/FLASH)		Отмена(DDR/FLASH)
+com.wt.emode:string/cancel_eeprom	-1	取消(EEPRom)		Отмена (EEPRom)
+com.wt.emode:string/cancel_emmc	-1	取消(EMMC)		Отмена(EMMC)
+com.wt.emode:string/cancel_ping	-1	取消(ping)		Отмена (пинг)
+com.wt.emode:string/cancel_test	-1	取消测试		Отменить тест
+com.wt.emode:string/car_level	-1	当前配置车型:		Текущие модели конфигурации:
+com.wt.emode:string/car_speed_sign	-1	测试依赖车速信号,请设置车速大于0		Тест основан на сигнале скорости автомобиля. Установите скорость автомобиля больше 0.
+com.wt.emode:string/car_spotlights	-1	车顶射灯/营地照明灯/大行李架		Прожектор на крыше/лагерное освещение/большой багажник
+com.wt.emode:string/car_sunblind	-1	Sunshade of sunroof		Шторка люка
+com.wt.emode:string/car_sunblind	-1	天窗遮阳帘	жалюзи на крыше	Шторка люка
+com.wt.emode:string/car_type_list	-1	车型列表选项：		Варианты списка моделей автомобилей:
+com.wt.emode:string/cert_default	-1	一机一密证书		Одна машина, один секретный сертификат
+com.wt.emode:string/cert_exists	-1	已导入		Импортировано
+com.wt.emode:string/cert_export	-1	导入证书	Импортный сертификат	Импорт сертификата
+com.wt.emode:string/cert_exporting	-1	证书导入中…		Импорт сертификата...
+com.wt.emode:string/cert_failed	-1	导入失败		Импорт не удался
+com.wt.emode:string/cert_ok	-1	导入成功		Импорт выполнен успешно.
+com.wt.emode:string/cert_ota	-1	OTA证书		ОТА сертификат
+com.wt.emode:string/certificate_state	-1	THU-certificate status:		Состояние сертификата ГУ:
+com.wt.emode:string/certificate_state	-1	车机证书状态:	Статус сертификата транспортного средства:	Состояние сертификата ГУ:
+com.wt.emode:string/certification_encrypt	-1	证书加密:		Шифрование сертификата:
+com.wt.emode:string/certification_path	-1	证书路径:		Путь сертификата:
+com.wt.emode:string/certification_wait	-1	认证中，请稍等		Идет аутентификация, подождите.
+com.wt.emode:string/character_counter_content_description	-1	输入了 %1$d 个字符（上限为 %2$d 个）		Введено %1$d из %2$d
+com.wt.emode:string/character_counter_overflowed_content_description	-1	超出字符数限制（共 %1$d 个，上限为 %2$d 个）		Лимит символов: %1$d из %2$d
+com.wt.emode:string/clean_cp	-1	清除CP数据		Очистить данные CP
+com.wt.emode:string/clean_fota	-1	Clear FOTA data		Очистить данные FOTA
+com.wt.emode:string/clean_fota	-1	清除fota	ясная фота	Очистить данные FOTA
+com.wt.emode:string/clear	-1	清除信息	Четкая информация	Очистить данные
+com.wt.emode:string/clear_cache	-1	清理缓存台		Очистить таблицу кэша
+com.wt.emode:string/clear_text_end_icon_content_description	-1	清除文字		Очистить текст
+com.wt.emode:string/close	-1	关闭		закрытие
+com.wt.emode:string/close_adb	-1	关闭ADB	Закрыть АБР	Закрыть ADB
+com.wt.emode:string/close_bluetooth_log	-1	关闭蓝牙日志		Отключить ведение журнала Bluetooth
+com.wt.emode:string/close_mcu_heart	-1	关闭MCU心跳机制		Отключите механизм сердцебиения MCU.
+com.wt.emode:string/close_mcu_log	-1	关闭MCU LOG存储		Отключить хранилище журнала MCU.
+com.wt.emode:string/close_soc_power	-1	关闭上电超时复位功能的心跳		Отключите тактовый сигнал функции сброса тайм-аута при включении.
+com.wt.emode:string/cloud_end_authentication	-1	云端认证		Облачная сертификация
+com.wt.emode:string/color_test	-1	颜色测试		цветовой тест
+com.wt.emode:string/config_data	-1	配置数据：		Данные конфигурации:
+com.wt.emode:string/config_have	-1	YES		Есть
+com.wt.emode:string/config_have	-1	有	иметь	Есть
+com.wt.emode:string/config_no_have	-1	NO		Нет
+com.wt.emode:string/config_no_have	-1	无	никто	Нет
+com.wt.emode:string/configuration_data_err	-1	下线配置数据获取为空.CarService异常		Полученные данные автономной конфигурации пусты. Исключение CarService
+com.wt.emode:string/configure_resource_file_copy	-1	配置资源文件拷贝		Копия файла ресурсов конфигурации
+com.wt.emode:string/confirm	-1	confirm		Подтвердить
+com.wt.emode:string/confirm	-1	确认	подтверждать	Подтвердить
+com.wt.emode:string/confirm_delete_log	-1	确定删除日志		Подтвердите удаление журнала
+com.wt.emode:string/confiuration_files	-1	配置文件:		Конфигурационный файл:
+com.wt.emode:string/copy_configuration_file	-1	拷贝配置文件		Скопировать файл конфигурации
+com.wt.emode:string/copy_configuration_file_txtg	-1	配置文件存放U盘的WTConfig目录下，OTA_REPO资源文件存放U盘的ota_repo目录下，拷贝完成后需要重启车机生效		Файл конфигурации хранится в каталоге WTConfig USB-накопителя, а файл ресурсов OTA_REPO хранится в каталоге ota_repo USB-накопителя. После завершения копирования необходимо перезапустить автомобиль, чтобы изменения вступили в силу.
+com.wt.emode:string/copy_ota_repo_resource_file	-1	拷贝OTA_REPO资源文件		Скопируйте файл ресурсов OTA_REPO.
+com.wt.emode:string/copy_settings_files	-1	拷贝settings文件		Скопировать файл настроек
+com.wt.emode:string/copy_state	-1	拷贝结果:		Результаты копирования:
+com.wt.emode:string/copy_type	-1	拷贝位置		Копировать местоположение
+com.wt.emode:string/current_car_type	-1	当前车型:		Текущая модель:
+com.wt.emode:string/current_channel	-1	当前频道:		Текущий канал:
+com.wt.emode:string/current_config	-1	当前车型		Текущая модель
+com.wt.emode:string/current_language	-1	当前语言：		Текущий язык:
+com.wt.emode:string/current_test_environment	-1	当前测试环境:		Текущая тестовая среда:
+com.wt.emode:string/ddr_flash_result	-1	DDR/FLASH读写结果:		Результаты чтения и записи DDR/FLASH:
+com.wt.emode:string/ddr_info	-1	DDR信息		Информация о ГДР
+com.wt.emode:string/debug_changan_evs	-1	科技EVS调试		Технология отладки EVS
+com.wt.emode:string/debug_incall_evs	-1	EVS调试		отладка EVS
+com.wt.emode:string/debug_tool	-1	调试工具		Инструменты отладки
+com.wt.emode:string/del_tuid	-1	删除非本机tuid目录		Удалить неродной каталог tuid
+com.wt.emode:string/delete_audio_dump	-1	删除音频录制文件		Удалить файлы аудиозаписи
+com.wt.emode:string/delete_log	-1	删除日志		Удалить журнал
+com.wt.emode:string/deleting	-1	正在删除		Удаление
+com.wt.emode:string/determine	-1	确定		Конечно
+com.wt.emode:string/does_envelope_key_exist	-1	本地数字信封存在状态		Статус присутствия локального цифрового конверта
+com.wt.emode:string/domain_detect	-1	域名检测		Обнаружение доменного имени
+com.wt.emode:string/e_call_set	-1	设置		настраивать
+com.wt.emode:string/ed_limit_distance	-1	输入里程数		Введите пробег
+com.wt.emode:string/eeprom_result	-1	EEPRom读写测试结果:		Результаты теста чтения и записи EEPRom:
+com.wt.emode:string/emmc_result	-1	EMMC读写测试结果:		Результаты теста чтения и записи EMMC:
+com.wt.emode:string/empty_config	-1	获取下线配置数据为空.CarService异常		Получение данных автономной конфигурации пусто. Исключение CarService
+com.wt.emode:string/encrypted	-1	加密		шифрование
+com.wt.emode:string/encryption_se_secret_key_canning_state	-1	加密SE密钥罐装状态		Статус стандартного ключа шифрования SE
+com.wt.emode:string/encryption_se_secret_key_state	-1	加密SE密钥状态		Статус ключа шифрования SE
+com.wt.emode:string/encryption_type	-1	拷贝证书类型		Копировать тип сертификата
+com.wt.emode:string/error_icon_content_description	-1	错误		Ошибка
+com.wt.emode:string/evs_service	-1	全景售后标定		Панорамная послепродажная калибровка
+com.wt.emode:string/export_screen_log_sleep	-1	正在请求屏幕日志，请稍等几秒		Запрашиваю журналы экрана. Подождите несколько секунд.
+com.wt.emode:string/exposed_dropdown_menu_content_description	-1	显示下拉菜单		Показать список
+com.wt.emode:string/file_copying_completed	-1	文件拷贝结束...		Копирование файла завершено...
+com.wt.emode:string/fm_search	-1	搜台		Поиск в Тайване
+com.wt.emode:string/folder_copy_exception	-1	文件夹拷贝异常...		Исключение копирования папки...
+com.wt.emode:string/folder_copy_failed	-1	文件夹拷贝失败...		Не удалось скопировать папку...
+com.wt.emode:string/front_left	-1	前左		передний левый
+com.wt.emode:string/front_right	-1	前右		передний правый
+com.wt.emode:string/funcid	-1	功能ID		ID функции
+com.wt.emode:string/function_is_only_test_used_for_developers	-1	仅供开发人员测试使用		Используйте только для тестирования разработчиков.
+com.wt.emode:string/function_is_only_used_for_developers	-1	该功能仅供研发调试使用		Эта функция предназначена только для целей исследований и разработок и отладки.
+com.wt.emode:string/get_to_failed	-1	获取失败，请重新获取		Не удалось получить, пожалуйста, получите еще раз
+com.wt.emode:string/get_token	-1	获取Token		Получить токен
+com.wt.emode:string/get_token_fail	-1	获取Token失败		Не удалось получить токен
+com.wt.emode:string/get_verification_code	-1	获取验证码		Получить код подтверждения
+com.wt.emode:string/getinfo	-1	启动查询		Начать запрос
+com.wt.emode:string/gyroscope_calibration	-1	陀螺仪校准		Калибровка гироскопа
+com.wt.emode:string/gyroscope_status	-1	陀螺仪状态		Статус гироскопа
+com.wt.emode:string/hello_blank_fragment	-1	打开OTA工程模式		Открыть инженерный режим OTA
+com.wt.emode:string/hide_super_power_saving_switch	-1	隐藏超级省电开关		Скрытый сверхэнергосберегающий переключатель
+com.wt.emode:string/hint	-1	提示		намекать
+com.wt.emode:string/horn_test_of_low_car_level	-1	低配车型喇叭测试		Тест динамиков для бюджетных моделей
+com.wt.emode:string/icon_content_description	-1	对话框图标		Значок
+com.wt.emode:string/illegal_data	-1	数据不合法		Данные незаконны
+com.wt.emode:string/illegal_export_status_activated	-1	已激活		Активировано
+com.wt.emode:string/illegal_export_status_deactivated	-1	未激活		Не активировано
+com.wt.emode:string/illegal_export_status_text	-1	当前非法出口激活状态：%1$s 当前限制里程：%2$s		Текущий статус активации незаконного экспорта: [0] Текущий ограниченный пробег: [1]
+com.wt.emode:string/illegal_export_text	-1	当前非法出口激活状态：已激活 当前限制里程：120km		Текущий статус активации незаконного выезда: активирован. Текущий ограниченный пробег: 120 км.
+com.wt.emode:string/imu_data_switch	-1	惯导数据开关		Переключатель инерциальных навигационных данных
+com.wt.emode:string/install_dsp	-1	DSP安装		Установка ЦСП
+com.wt.emode:string/instruction_data	-1	指令数据:		Данные команды:
+com.wt.emode:string/ip_version	-1	仪表版本		версия инструмента
+com.wt.emode:string/item_audio_test	-1	音频测试		аудио тест
+com.wt.emode:string/item_can_trans	-1	CAN通信		CAN-связь
+com.wt.emode:string/item_certificate_copy	-1	证书拷贝		Копия сертификата
+com.wt.emode:string/item_clean_fota	-1	初始化fota		Инициализировать фоту
+com.wt.emode:string/item_cpu_info	-1	CPU信息		Информация о процессоре
+com.wt.emode:string/item_ddr_flash_test	-1	DDR/Flash测试		Тест DDR/Flash
+com.wt.emode:string/item_debug_tool	-1	调试工具		Инструменты отладки
+com.wt.emode:string/item_dv_test	-1	DV测试		ДВ-тест
+com.wt.emode:string/item_eeprom_read_write	-1	EEPROM读写测试		Тест чтения и записи EEPROM
+com.wt.emode:string/item_emmc_read_write_check	-1	查看EMMC读写测试状态		Проверьте состояние теста чтения и записи EMMC
+com.wt.emode:string/item_emmc_read_write_start	-1	开始EMMC读写测试		Запустите тест чтения и записи EMMC
+com.wt.emode:string/item_emmc_read_write_stop	-1	停止EMMC读写测试		Остановить тест чтения и записи EMMC
+com.wt.emode:string/item_encrypt_chen	-1	为辰加密		Зашифровано для Чена
+com.wt.emode:string/item_gain_adjust	-1	增益调节		Регулировка усиления
+com.wt.emode:string/item_gps_test	-1	GPS测试		GPS-тест
+com.wt.emode:string/item_init_fota	-1	初始化fota		Инициализировать фоту
+com.wt.emode:string/item_log_out	-1	日志导出		Экспорт журнала
+com.wt.emode:string/item_netWork	-1	车联网		Интернет транспортных средств
+com.wt.emode:string/item_offline_line	-1	下线配置		Автономная конфигурация
+com.wt.emode:string/item_origin_setting	-1	打开原始设置		Открыть исходные настройки
+com.wt.emode:string/item_ota_emode	-1	OTA工程模式		ОТА инженерный режим
+com.wt.emode:string/item_other_test	-1	其他测试		Другие тесты
+com.wt.emode:string/item_partition_info	-1	分区信息		Информация о разделе
+com.wt.emode:string/item_ping_test	-1	ping测试		пинг-тест
+com.wt.emode:string/item_qr_code	-1	二维码信息		Информация о QR-коде
+com.wt.emode:string/item_res_update	-1	资源更新		Обновления ресурса
+com.wt.emode:string/item_screen_test	-1	屏幕测试		экранный тест
+com.wt.emode:string/item_sda	-1	读取到sda/sdb		Чтение в SDA/SDB
+com.wt.emode:string/item_tbox_register	-1	车机备案		Регистрация транспортных средств и техники
+com.wt.emode:string/item_tbox_test	-1	Tbox测试		Тбокс тест
+com.wt.emode:string/item_version_info	-1	版本信息		Информация о версии
+com.wt.emode:string/item_view_role_description	-1	标签页		Вкладка
+com.wt.emode:string/keep_on_record	-1	一键备案		Подача документов в один клик
+com.wt.emode:string/language_set	-1	设置/SET		НАБОР
+com.wt.emode:string/language_set_title	-1	语言设置（Language Set）		Языковой набор
+com.wt.emode:string/language_set_zh	-1	中文		китайский
+com.wt.emode:string/limit_distance	-1	限制里程:		Лимит пробега:
+com.wt.emode:string/local_secret_key_exist_state	-1	本地密钥存在状态		Статус существования локального ключа
+com.wt.emode:string/log_cluster	-1	导出仪表日志到U盘		Экспорт журналов прибора на USB-накопитель
+com.wt.emode:string/log_copying_data	-1	正在拷贝,请勿对车机进行操作!!!		Выполняется копирование, пожалуйста, не пользуйтесь аппаратом!!!
+com.wt.emode:string/log_file_size	-1	日志文件大小(单位M)		Размер файла журнала (единица М)
+com.wt.emode:string/log_in	-1	登陆		Авторизоваться
+com.wt.emode:string/log_level	-1	设置日志等级		Установить уровень журнала
+com.wt.emode:string/log_screen	-1	导出屏幕日志到U盘		Экспорт журналов экрана на USB-накопитель
+com.wt.emode:string/log_transmission_4g	-1	4G日志传输		Передача журналов 4G
+com.wt.emode:string/log_usb	-1	导出LOG到U盘		Экспорт журнала на U-диск
+com.wt.emode:string/log_usb_info	-1	从车机中拷贝log到USB中.\n警告:\n 1. 在Log拷贝结束之后,请勿立即拔出U盘,文件的写入有个Buffer 到Disk的过程,建议等到10S左右再拔出U盘.避免出现导出LOG为空的现象!\n 2. 在Log导出的过程中,IO操作会占用大量CPU. 因此务必不要进行其他任何操作,直至文件拷贝完成.如果进行其他操作会导致系统出现非常卡顿的现象.		Скопируйте журнал из автомобиля на USB-накопитель.\nВнимание:\n 1. После завершения копирования журнала не извлекайте U-диск сразу. Идет процесс записи файла из буфера на диск. Рекомендуется подождать около 10 секунд, прежде чем вынимать U-диск. Чтобы избежать ситуации, когда экспортируемый журнал пуст!\n 2. В процессе экспорта журнала операции ввода-вывода будут занимать много ресурсов ЦП. Поэтому не выполняйте никаких других операций до завершения копирования файла. Если будут выполнены другие операции, система будет сильно зависать.
+com.wt.emode:string/lost_data	-1	丢失数据=		Потерянные данные =
+com.wt.emode:string/magic_carpet_suspension	-1	魔毯悬架		подвеска волшебного ковра
+com.wt.emode:string/manually_delete_log	-1	请手动删除日志记录		Пожалуйста, удалите записи журнала вручную
+com.wt.emode:string/material_timepicker_am	-1	上午		Утро
+com.wt.emode:string/material_timepicker_hour	-1	小时		Час
+com.wt.emode:string/material_timepicker_minute	-1	分钟		минута
+com.wt.emode:string/material_timepicker_pm	-1	下午		День
+com.wt.emode:string/material_timepicker_select_time	-1	选择时间		Выберите время
+com.wt.emode:string/mcu_pn	-1	MCU件号		Номер детали микроконтроллера
+com.wt.emode:string/memorize_adb	-1	ADB记忆		АБР-память
+com.wt.emode:string/method_two_of_copy	-1	拷贝方式二：已废弃，请采用拷贝方式一		Второй метод копирования: Заброшено, используйте первый метод копирования.
+com.wt.emode:string/mic_gain	-1	麦克风增益: 调节范围为0~20		Усиление микрофона: диапазон регулировки: 0–20.
+com.wt.emode:string/mount_info	-1	获取存储挂载信息		Получить информацию о монтировании хранилища
+com.wt.emode:string/mtrl_picker_save	-1	保存		сохранять
+com.wt.emode:string/mtrl_picker_text_input_day_abbr	-1	日		Вс
+com.wt.emode:string/mtrl_picker_text_input_month_abbr	-1	月		луна
+com.wt.emode:string/mtrl_picker_text_input_year_abbr	-1	年		Год
+com.wt.emode:string/mx_navi_map	-1	美行地图:		Карта Мэйсина:
+com.wt.emode:string/navi_tts_test	-1	导航TTS测试		Навигационный тест TTS
+com.wt.emode:string/navi_version	-1	导航版本		Навигационная версия
+com.wt.emode:string/network_detect	-1	网络检测		Обнаружение сети
+com.wt.emode:string/network_diagnosis	-1	点击开始网络诊断		Нажмите, чтобы начать диагностику сети
+com.wt.emode:string/network_diagnosis_stat	-1	诊断状态:		Диагностический статус:
+com.wt.emode:string/network_environment_of_4g	-1	4G网络环境:		Сетевая среда 4G:
+com.wt.emode:string/network_not	-1	网络未连接		Сеть не подключена
+com.wt.emode:string/next	-1	下一台		Следующий
+com.wt.emode:string/nocheck_explain	-1	拷贝文件夹，将u盘/TUID/本机tuid 目录拷贝到车机，不检验/TUID/本机tuid 目录下文件内容及大小		Скопируйте папку, скопируйте каталог /TUID/local tuid USB-накопителя на автомобильный компьютер и не проверяйте содержимое и размер файла в каталоге /TUID/local tuid.
+com.wt.emode:string/non_encrypted	-1	非加密		незашифрованный
+com.wt.emode:string/not_authorized_yet_spm	-1	暂未授权，请前往云端SPM授权！		Он еще не авторизован, перейдите в Cloud SPM для авторизации!
+com.wt.emode:string/not_check_usb	-1	未检测到U盘		USB-диск не обнаружен
+com.wt.emode:string/offline_setup_failed	-1	下线设置失败		Не удалось настроить офлайн-режим.
+com.wt.emode:string/old_copy_solution_txt	-1	这个是老的拷贝方案，存在路径未适配导致拷贝失败或拷贝后地图无法使用等风险		Это старая схема копирования, и существуют такие риски, как несовпадающие пути, которые могут привести к сбою копирования или к тому, что карта станет непригодной для использования после копирования.
+com.wt.emode:string/open_adb	-1	打开ADB		Открыть АБР
+com.wt.emode:string/open_aiservice	-1	AIService 工程模式		Инженерный режим AIService
+com.wt.emode:string/open_all	-1	打开全景		Открыть панораму
+com.wt.emode:string/open_avm_calib	-1	打开全景标定		Включите панорамную калибровку
+com.wt.emode:string/open_bluetooth_log	-1	打开蓝牙日志		Открыть журнал Bluetooth
+com.wt.emode:string/open_dvr	-1	打开倒车影像		Включите реверсивное изображение
+com.wt.emode:string/open_fota	-1	打开fota工程模式		Открыть режим проекта fota
+com.wt.emode:string/open_log_record	-1	打开日志记录		Включить ведение журнала
+com.wt.emode:string/open_mcu_log	-1	打开MCU LOG存储		Открыть хранилище журналов MCU
+com.wt.emode:string/open_neusoft_emode	-1	东软工程模式		Инженерная модель Neusoft
+com.wt.emode:string/open_soc_power	-1	打开上电超时复位功能的心跳		Включите тактовую функцию сброса тайм-аута при включении.
+com.wt.emode:string/open_usb	-1	打开USB		Открыть USB
+com.wt.emode:string/open_voice_log	-1	打开语音日志界面		Откройте интерфейс голосового журнала
+com.wt.emode:string/os_software_pn	-1	OS软件件号		Номер программного обеспечения ОС
+com.wt.emode:string/partion_info	-1	分区信息		Информация о разделе
+com.wt.emode:string/password_toggle_content_description	-1	显示密码		Показать пароль
+com.wt.emode:string/pause	-1	暂停		пауза
+com.wt.emode:string/pc_ip_address	-1	PC ip地址:		IP-адрес ПК:
+com.wt.emode:string/pelease_input_tuid	-1	请输入TUID(32位长度)		Пожалуйста, введите TUID (32-битная длина)
+com.wt.emode:string/pelease_intput_vin	-1	请输入vin(17位长度数字或字母)		Пожалуйста, введите vin (17 цифр или букв)
+com.wt.emode:string/phone_no_permission	-1	手机号无权限，请注册授权手机号以后重试！		У номера мобильного телефона нет разрешения. Зарегистрируйте авторизованный номер мобильного телефона и повторите попытку позже!
+com.wt.emode:string/phone_num	-1	请输入手机号		Пожалуйста, введите номер мобильного телефона
+com.wt.emode:string/ping_result	-1	ping测试结果:		Результаты пинг-теста:
+com.wt.emode:string/ping_test_no_pass	-1	ping测试没有通过		пинг-тест не пройден
+com.wt.emode:string/play	-1	播放		играть
+com.wt.emode:string/please_enter_the_correct_phone_number	-1	请输入正确电话号码		Пожалуйста, введите правильный номер телефона
+com.wt.emode:string/please_enter_the_verification_code	-1	请输入验证码		Пожалуйста, введите проверочный код
+com.wt.emode:string/point_test	-1	指针测试		тест указателя
+com.wt.emode:string/pre_production_environment	-1	预生产环境		Предпроизводственная среда
+com.wt.emode:string/prev	-1	上一台		Предыдущий
+com.wt.emode:string/preview_dms_ems	-1	预览DMS/IMS		Предварительный просмотр DMS/IMS
+com.wt.emode:string/production_environment	-1	正式环境		формальная среда
+com.wt.emode:string/project	-1	当前项目		Текущий проект
+com.wt.emode:string/project_switching	-1	项目切换:		Переключение проекта:
+com.wt.emode:string/prompt_for_copying_completion	-1	请勿立即拔出U盘,等待几秒以便Buffer写入后,自动消失		Не вынимайте USB-накопитель сразу. Подождите несколько секунд, пока буфер будет записан, а затем автоматически исчезнет.
+com.wt.emode:string/query_authentication	-1	认证查询		Сертификационный запрос
+com.wt.emode:string/radio_test	-1	收音机测试		радиотест
+com.wt.emode:string/read_fail_count	-1	读取失败次数		Количество неудачных чтений
+com.wt.emode:string/read_succ_rate	-1	写入成功率		Напишите процент успеха
+com.wt.emode:string/read_success_count	-1	读取成功次数		Количество успешных чтений
+com.wt.emode:string/rear_left	-1	后左		задний левый
+com.wt.emode:string/rear_right	-1	后右		задний правый
+com.wt.emode:string/reboot	-1	确定设置为如下车型后，设备将于4S后重启		После подтверждения правильности настроек устройство перезагрузится через 4 секунды.
+com.wt.emode:string/regist_fail	-1	注册失败		Регистрация не удалась
+com.wt.emode:string/regist_result	-1	结果:		результат:
+com.wt.emode:string/regist_serch	-1	查询备案信息		Запросить информацию о подаче запроса
+com.wt.emode:string/regist_success	-1	注册成功		Регистрация прошла успешно
+com.wt.emode:string/register	-1	点击开始备案		Нажмите, чтобы начать подачу заявки
+com.wt.emode:string/registercheck_fail	-1	备案失败		Не удалось зарегистрироваться
+com.wt.emode:string/registercheck_success	-1	备案成功		Подача заявки успешно
+com.wt.emode:string/registering	-1	启动注册		Начать регистрацию
+com.wt.emode:string/remote_speed_limit_unlock_code	-1	请输入8位限速解锁码		Пожалуйста, введите 8-значный код разблокировки ограничения скорости.
+com.wt.emode:string/required_parameter	-1	请求参数:		Параметры запроса:
+com.wt.emode:string/required_result	-1	请求结果:		Результат запроса:
+com.wt.emode:string/reset_effective	-1	请点击设置重启后生效		Нажмите «Настройки», чтобы изменения вступили в силу после перезапуска.
+com.wt.emode:string/screen_hw_version	-1	显示屏固件版本		Отображение версии прошивки
+com.wt.emode:string/screen_log_cp	-1	屏幕日志拷贝中: %1$s	Копирование журнала экрана: [0]	Копирование журналов экрана: %1$s
+com.wt.emode:string/screen_log_export_success	-1	拷贝屏幕日志成功，请5秒后拔出U盘		Копирование журнала экрана выполнено успешно. Извлеките USB-накопитель через 5 секунд.
+com.wt.emode:string/screen_sw_version	-1	显示屏软件版本		Отображение версии программного обеспечения
+com.wt.emode:string/sda_state	-1	SDA/SDB存在状态:		Статус существования SDA/SDB:
+com.wt.emode:string/search	-1	开始查询		Начать запрос
+com.wt.emode:string/search_menu_title	-1	搜索		Поиск
+com.wt.emode:string/secret_key_canning	-1	密钥罐装		консервирование ключей
+com.wt.emode:string/select_car_model_first	-1	请先选择车型.		Пожалуйста, сначала выберите модель вашего автомобиля.
+com.wt.emode:string/select_the_logs_to_export	-1	请选择需要导出的日志		Пожалуйста, выберите журналы, которые вы хотите экспортировать.
+com.wt.emode:string/selfcheck_cloud_service	-1	云服务自检		Самотестирование облачного сервиса
+com.wt.emode:string/selfcheck_net_service	-1	4G自检		Самотестирование 4G
+com.wt.emode:string/set_dark_current	-1	低功耗暗电流测试		Тест темнового тока малой мощности
+com.wt.emode:string/set_data	-1	设置		настраивать
+com.wt.emode:string/start_audio_dump	-1	开始音频录制		Начать запись звука
+com.wt.emode:string/start_can	-1	开始(CAN信号)		Пуск (сигнал CAN)
+com.wt.emode:string/start_ddr_flash	-1	开始(DDR/FLASH)		Старт (DDR/FLASH)
+com.wt.emode:string/start_eeprom	-1	开始(EEPRom)		Запуск (EEPRom)
+com.wt.emode:string/start_emmc	-1	开始(EMMC)		Старт(ЕММС)
+com.wt.emode:string/start_native_setting	-1	启动原生设置		Запустить встроенную настройку
+com.wt.emode:string/start_ping	-1	开始(ping)		начать (пинг)
+com.wt.emode:string/start_roller_bench	-1	启动测功机测试		Начать динамометрическую проверку
+com.wt.emode:string/start_state_page	-1	启动安装页		Запустите страницу установки
+com.wt.emode:string/start_test	-1	开始测试		Начать тестирование
+com.wt.emode:string/start_up	-1	启动方式：		Метод запуска:
+com.wt.emode:string/stop_audio_dump	-1	停止音频录制		Остановить запись звука
+com.wt.emode:string/success_check_phone	-1	获取成功，请手机上查看		Получено успешно, пожалуйста, проверьте на своем мобильном телефоне
+com.wt.emode:string/sync	-1	同步		синхронный
+com.wt.emode:string/tbox_4g_big_data_log	-1	4G大数据日志导出		Экспорт журналов больших данных 4G
+com.wt.emode:string/tbox_signal_title	-1	信号浮窗		Плавающее окно сигнала
+com.wt.emode:string/tbox_test	-1	开始测试		Начать тестирование
+com.wt.emode:string/tbox_test_title	-1	Tbox连网测试		Тест сети Tbox
+com.wt.emode:string/tencent_map	-1	腾讯地图:		Карта Тенсента:
+com.wt.emode:string/test_count	-1	测试次数		Количество тестов
+com.wt.emode:string/test_environment	-1	测试环境		тестовая среда
+com.wt.emode:string/test_machine_note	-1	测试机模式开启后，ABS、TCS、ESP功能关闭，仪表故障灯常亮，非专业人士请勿开启此功能		После включения режима тестовой машины функции ABS, TCS и ESP отключаются, а индикатор неисправности прибора горит постоянно. Непрофессионалам не следует включать эту функцию.
+com.wt.emode:string/test_progress	-1	测试进度		Ход тестирования
+com.wt.emode:string/text_copy	-1	拷贝证书(校验)		Копия сертификата (проверка)
+com.wt.emode:string/text_copy_no	-1	点击拷贝证书(非加密)		Нажмите, чтобы скопировать сертификат (не зашифрованный)
+com.wt.emode:string/text_copy_nocheck	-1	拷贝证书(不校验)		Скопируйте сертификат (без проверки)
+com.wt.emode:string/thu_pn	-1	零件件号		Номер детали
+com.wt.emode:string/tire_hub_optional	-1	轮胎轮毂		Шиномонтажный узел
+com.wt.emode:string/tire_pattern	-1	轮胎花纹		Рисунок шины
+com.wt.emode:string/tire_pattern_one	-1	高档品牌公路胎255/55 R20		Высококачественная брендовая дорожная шина 255/55 R20.
+com.wt.emode:string/tire_pattern_three	-1	品牌AT胎265/60R18轮胎+轮毂		Марка АТ шина 265/60R18 шина + диск
+com.wt.emode:string/tire_pattern_two	-1	高档品牌AT胎265/60 R18		Высококачественная брендовая АТ шина 265/60 R18.
+com.wt.emode:string/toast_illegal_export_sync_success	-1	非法出口参数同步成功		Недопустимые параметры экспорта успешно синхронизированы
+com.wt.emode:string/toast_input_limit_distance	-1	请输入限制里程		Пожалуйста, введите ограниченный пробег
+com.wt.emode:string/toast_limit_distance_invalid	-1	限制里程必须大于0		Ограничение пробега должно быть больше 0.
+com.wt.emode:string/tool_gps_location	-1	当前位置:		Текущее местоположение:
+com.wt.emode:string/tool_gps_sats	-1	卫星数量:		Количество спутников:
+com.wt.emode:string/tool_gps_time	-1	GPS时间:		Время по GPS:
+com.wt.emode:string/touch_test	-1	触摸测试		сенсорный тест
+com.wt.emode:string/tuid_qrcode	-1	TUID二维码:		QR-код ТУИД:
+com.wt.emode:string/tv_tbox_net	-1	TBox网络状况:		Статус сети TBox:
+com.wt.emode:string/txt_pull_log	-1	启动TBox配置页面		Запустите страницу конфигурации TBox
+com.wt.emode:string/ufs_info	-1	UFS信息		Информация УФС
+com.wt.emode:string/unknown_config	-1	未知车型		Неизвестная модель
+com.wt.emode:string/unknown_config_err	-1	不允许切换到未知车型		Переход на неизвестные модели автомобилей не допускается.
+com.wt.emode:string/unlock_failed	-1	解锁失败		Разблокировать не удалось
+com.wt.emode:string/unlock_success	-1	解除成功		Выпущен успешно
+com.wt.emode:string/update	-1	更新CPU信息		Обновить информацию о процессоре
+com.wt.emode:string/update_mcu_boot	-1	升级MCU boot		Обновить загрузку MCU
+com.wt.emode:string/update_partioninfo	-1	更新分区信息		Обновить информацию о разделах
+com.wt.emode:string/update_res	-1	更新		возобновлять
+com.wt.emode:string/update_res_tuid_btn	-1	更新证书		Обновить сертификат
+com.wt.emode:string/update_res_tuid_tag	-1	证书:		Сертификат:
+com.wt.emode:string/usb_device	-1	USB模式		USB-режим
+com.wt.emode:string/vehicle_end_auth	-1	车端认证		Сертификация автомобильного терминала
+com.wt.emode:string/ver	-1	版本号:		Номер версии:
+com.wt.emode:string/verification_code	-1	请输入验证码		Пожалуйста, введите проверочный код
+com.wt.emode:string/verification_code_acquisition_failed	-1	验证码获取数过多，请明日获取！！		Получено слишком много кодов подтверждения. Получите их завтра! !
+com.wt.emode:string/verification_code_acquisition_in_progress	-1	验证码获取中		Код подтверждения получен
+com.wt.emode:string/verification_error_enter	-1	验证码错误，请重新输入！		Код подтверждения неправильный, пожалуйста, введите его еще раз!
+com.wt.emode:string/voice_data_version	-1	语音数据版本		Версия голосовых данных
+com.wt.emode:string/voice_test	-1	语音模块测试		Тест голосового модуля
+com.wt.emode:string/voice_version	-1	语音版本		Голосовая версия
+com.wt.emode:string/wifi_channel_set_5g	-1	WiFi 信道设置(5G):		Настройки канала WiFi (5G):
+com.wt.emode:string/write_fail_count	-1	写入失败次数		Количество ошибок записи
+com.wt.emode:string/write_succ_rate	-1	写入成功率		Напишите процент успеха
+com.wt.emode:string/write_success_count	-1	写入成功次数		Количество успешных записей

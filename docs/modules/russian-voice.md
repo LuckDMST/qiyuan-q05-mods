@@ -6,7 +6,7 @@
 
 ## Скачать
 
-[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code10/qiyuan-q05-alice-voice-code10.apk)
+[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code14/q05-alice-voice-code14.apk)
 
 ## Что понадобится
 

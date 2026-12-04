@@ -147,3 +147,163 @@ com.wt.tinnovecoreservice:string/tx_bind_status_failed_msg_net	-1	绑定长安�
 com.wt.tinnovecoreservice:string/tx_bind_status_failed_msg_unknown	-1	未知错误		Неизвестная ошибка
 com.wt.tinnovecoreservice:string/tx_bind_status_has_bind	-1	帐号已被其他帐号绑定		Аккаунт уже привязан к другому
 com.wt.tinnovecoreservice:string/tx_bind_third_status_failed	-1	第三方应用绑定失败		Не удалось привязать стороннее приложение
+com.wt.tinnovecoreservice:array/analog_contacts_all	0	孙悟空		Сунь Укун
+com.wt.tinnovecoreservice:array/analog_contacts_all	1	二师兄		Второй старший брат
+com.wt.tinnovecoreservice:array/analog_contacts_all	2	八戒		Баджи
+com.wt.tinnovecoreservice:array/analog_contacts_all	3	美人鱼		русалка
+com.wt.tinnovecoreservice:array/analog_contacts_all	4	可乐		Кола
+com.wt.tinnovecoreservice:array/analog_contacts_all	5	咖啡		кофе
+com.wt.tinnovecoreservice:array/analog_contacts_all	6	清凉油		охлаждающее масло
+com.wt.tinnovecoreservice:array/analog_contacts_all	7	风油精		Фэнюцзин
+com.wt.tinnovecoreservice:array/analog_contacts_all	8	薄荷糖		мятные конфеты
+com.wt.tinnovecoreservice:array/driver_frequently_play_phone	0	注意前方，有什么急事要处理吗？车停下来再说		Обратите внимание вперед. Есть ли что-то срочное, с чем вам нужно разобраться? Давай поговорим после того, как машина остановится
+com.wt.tinnovecoreservice:array/driver_frequently_play_phone	1	不要再看手机了，看看前方，不然很危险		Перестаньте смотреть в телефон и смотрите вперед, иначе это опасно
+com.wt.tinnovecoreservice:array/driver_frequently_play_phone	2	请专注！开车不要玩手机		Пожалуйста, сосредоточьтесь! Не пользуйтесь мобильным телефоном во время вождения
+com.wt.tinnovecoreservice:array/driver_longtime_play_phone	0	是不是在玩手机？这样很危险，要集中精神		Ты играешь на своем телефоне? Это очень опасно, нужно сосредоточиться
+com.wt.tinnovecoreservice:array/driver_longtime_play_phone	1	是不是分心啦，要注意前方啊		Вы отвлечены? Обратите внимание на перед.
+com.wt.tinnovecoreservice:array/driver_longtime_play_phone	2	在玩手机么？不要分心，专注驾驶！		Ты играешь на своем телефоне? Не отвлекайтесь и сосредоточьтесь на вождении!
+com.wt.tinnovecoreservice:string/abc_action_bar_up_description	-1	转到上一层级		Перейти на предыдущий уровень
+com.wt.tinnovecoreservice:string/abc_action_mode_done	-1	完成		Заканчивать
+com.wt.tinnovecoreservice:string/abc_activity_chooser_view_see_all	-1	查看全部		Посмотреть все
+com.wt.tinnovecoreservice:string/abc_activitychooserview_choose_application	-1	选择应用		Выберите приложение
+com.wt.tinnovecoreservice:string/abc_capital_off	-1	关闭		закрытие
+com.wt.tinnovecoreservice:string/abc_capital_on	-1	开启		включать
+com.wt.tinnovecoreservice:string/abc_search_hint	-1	搜索…		поиск…
+com.wt.tinnovecoreservice:string/abc_searchview_description_search	-1	搜索		Поиск
+com.wt.tinnovecoreservice:string/abc_toolbar_collapse_description	-1	收起		закрывать
+com.wt.tinnovecoreservice:string/accessibility_service_description	-1	自定义无障碍服务，用于监听方控自定义按键		Служба настраиваемой доступности, используемая для мониторинга пользовательских кнопок управления вечеринкой.
+com.wt.tinnovecoreservice:string/aisp_notification_content_title_fail	-1	生成失败	Сборка не удалась	Не удалось создать
+com.wt.tinnovecoreservice:string/aisp_notification_content_title_generating	-1	生成中	Создание	Создание…
+com.wt.tinnovecoreservice:string/aisp_notification_content_title_install_fail	-1	应用失败	Приложение не удалось	Не удалось применить
+com.wt.tinnovecoreservice:string/aisp_notification_content_title_install_success	-1	应用成功	Заявка успешно принята	Оформление применено
+com.wt.tinnovecoreservice:string/aisp_notification_content_title_installing	-1	应用中	В приложении	Применение…
+com.wt.tinnovecoreservice:string/aisp_notification_content_title_set_fail	-1	设置失败		Установка не удалась
+com.wt.tinnovecoreservice:string/aisp_notification_content_title_success	-1	生成成功	Сгенерировано успешно	Оформление готово
+com.wt.tinnovecoreservice:string/aisp_speech_input_message	-1	好的，正在为您努力生成中，请在桌面上方关注生成状态		Хорошо, мы прилагаем все усилия, чтобы создать его для вас. Пожалуйста, обратите внимание на статус генерации над рабочим столом.
+com.wt.tinnovecoreservice:string/aisp_vpa_content	-1	已生成，可以在创客桌面体验HMI随心变		Уже созданные, вы можете вносить изменения в HMI по своему усмотрению на рабочем столе создателя.
+com.wt.tinnovecoreservice:string/aisp_vpa_source_Title	-1	智能推荐	Интеллектуальные рекомендации	Умные рекомендации
+com.wt.tinnovecoreservice:string/aisp_vpa_title	-1	布局随心变	Планировка меняется по вашему желанию	Оформление экрана
+com.wt.tinnovecoreservice:string/areaid	-1	域		Зона
+com.wt.tinnovecoreservice:string/bottomsheet_action_expand_halfway	-1	展开到一半高度		Развернуть наполовину
+com.wt.tinnovecoreservice:string/character_counter_content_description	-1	输入了 %1$d 个字符（上限为 %2$d 个）		Введено %1$d из %2$d
+com.wt.tinnovecoreservice:string/character_counter_overflowed_content_description	-1	超出字符数限制（共 %1$d 个，上限为 %2$d 个）		Лимит символов: %1$d из %2$d
+com.wt.tinnovecoreservice:string/clear_text_end_icon_content_description	-1	清除文字		Очистить текст
+com.wt.tinnovecoreservice:string/custom_key_tip_low_electric_quantity	-1	动力电池电量低，无法开启哨兵模式		Батарея разряжена, и режим охраны невозможно включить.
+com.wt.tinnovecoreservice:string/custom_key_tip_low_speed_sounds_off	-1	关闭车外低速提示音		Выключите низкоскоростной звуковой сигнал возле автомобиля
+com.wt.tinnovecoreservice:string/custom_key_tip_low_speed_sounds_on	-1	开启车外低速提示音		Включите низкоскоростной звуковой сигнал возле автомобиля
+com.wt.tinnovecoreservice:string/custom_key_tip_sentinel_mode_off	-1	哨兵模式已关闭		Режим охраны выключен
+com.wt.tinnovecoreservice:string/custom_key_tip_sentinel_mode_on	-1	哨兵模式已开启，锁车开始监控		Включен режим охраны, заприте машину и начните наблюдение.
+com.wt.tinnovecoreservice:string/deviation_reminder	-1	Please pay attention to the road conditions and drive attentively		Следите за дорогой.
+com.wt.tinnovecoreservice:string/deviation_reminder	-1	Обратите внимание на дорожные условия, сконцентрируйтесь на вождении.		Следите за дорогой.
+com.wt.tinnovecoreservice:string/deviation_reminder	-1	请注意路况，专心驾驶	Пожалуйста, обратите внимание на дорожные условия и сосредоточьтесь на вождении.	Следите за дорогой.
+com.wt.tinnovecoreservice:string/electronic_direction_throwext	-1	请求出错:		Ошибка запроса:
+com.wt.tinnovecoreservice:string/electronic_direction_throwext_network_exception	-1	网络连接失败		Не удалось подключиться к сети
+com.wt.tinnovecoreservice:string/electronic_direction_throwext_network_time_out_exception	-1	网络连接超时		Время подключения к сети истекло
+com.wt.tinnovecoreservice:string/electronic_direction_throwext_network_unknowhost_exception	-1	网络连接不可用		Сетевое соединение недоступно
+com.wt.tinnovecoreservice:string/electronic_direction_throwext_no_network_exception	-1	无网络连接，请检查网络设置		Нет подключения к сети, проверьте настройки сети
+com.wt.tinnovecoreservice:string/electronic_direction_throwext_parse_exception	-1	结果解析异常		Исключение анализа результата
+com.wt.tinnovecoreservice:string/electronic_direction_throwext_ssl_exception	-1	证书验证失败		Проверка сертификата не удалась
+com.wt.tinnovecoreservice:string/electronic_direction_throwext_unknow_exception	-1	未知错误		неизвестная ошибка
+com.wt.tinnovecoreservice:string/electronic_direction_viewmodel_data_no_change	-1	数据未改变，无需保存		Данные не изменились и их не нужно сохранять.
+com.wt.tinnovecoreservice:string/electronic_direction_viewmodel_msg_excetion	-1	token出现异常		Исключение произошло в токене
+com.wt.tinnovecoreservice:string/error_icon_content_description	-1	错误		Ошибка
+com.wt.tinnovecoreservice:string/exposed_dropdown_menu_content_description	-1	显示下拉菜单		Показать список
+com.wt.tinnovecoreservice:string/fatigue_deviation_reminder	-1	For your safety, please drive carefully!		Ведите осторожно.
+com.wt.tinnovecoreservice:string/fatigue_deviation_reminder	-1	Для вашей безопасности, пожалуйста, ведите осторожно		Ведите осторожно.
+com.wt.tinnovecoreservice:string/fatigue_deviation_reminder	-1	为了您的安全，请谨慎驾驶	В целях вашей безопасности, пожалуйста, водите осторожно	Ведите осторожно.
+com.wt.tinnovecoreservice:string/fatigue_fressness_complete_voice	-1	即将为您关闭提神模式		Режим обновления скоро будет отключен для вас.
+com.wt.tinnovecoreservice:string/fatigue_fressness_window_relieve	-1	提神车窗已解除		Окно напоминания было поднято.
+com.wt.tinnovecoreservice:string/fatigue_reminder	-1	Fatigue driving is detected. Please stop at a suitable parking spot to rest.		Обнаружена усталость. Остановитесь в безопасном месте и отдохните.
+com.wt.tinnovecoreservice:string/fatigue_reminder	-1	Если вы устали от вождения, остановитесь и отдохните на подходящей парковке		Обнаружена усталость. Остановитесь в безопасном месте и отдохните.
+com.wt.tinnovecoreservice:string/fatigue_reminder	-1	检测到您已疲劳驾驶，请在合适的停车点停车休息	Обнаружено, что вы едете устало. Пожалуйста, остановитесь и отдохните в подходящем месте для парковки.	Обнаружена усталость. Остановитесь в безопасном месте и отдохните.
+com.wt.tinnovecoreservice:string/funcid	-1	功能ID		ID функции
+com.wt.tinnovecoreservice:string/gesture_company_address_unset	-1	您好像没有设置公司的地址，请设置		Кажется, вы не указали адрес компании, укажите его.
+com.wt.tinnovecoreservice:string/gesture_home_address_unset	-1	您好像没有设置家的地址，请设置		Кажется, вы не указали свой домашний адрес. Пожалуйста, установите его.
+com.wt.tinnovecoreservice:string/gesture_wind_set_max	-1	风量已经最大了		Громкость ветра уже максимальна
+com.wt.tinnovecoreservice:string/gesture_wind_set_min	-1	风量已经最小了		Объем воздуха сведен к минимуму
+com.wt.tinnovecoreservice:string/go_buy	-1	去购买		иди купи
+com.wt.tinnovecoreservice:string/go_buy_ok	-1	去购买,好的		Иди купи, окей
+com.wt.tinnovecoreservice:string/go_buy_or_cancel	-1	你可以“去购买”或“取消”		Вы можете «Перейти к покупке» или «Отменить».
+com.wt.tinnovecoreservice:string/high_way_exit	-1	出口		Выход
+com.wt.tinnovecoreservice:string/icon_content_description	-1	对话框图标		Значок
+com.wt.tinnovecoreservice:string/ir_blurred	-1	驾驶员摄像头模糊		Камера водителя размыта
+com.wt.tinnovecoreservice:string/ir_covered	-1	驾驶员摄像头遮挡		Камера водителя заблокирована
+com.wt.tinnovecoreservice:string/item_view_role_description	-1	标签页		Вкладка
+com.wt.tinnovecoreservice:string/material_timepicker_am	-1	上午		Утро
+com.wt.tinnovecoreservice:string/material_timepicker_hour	-1	小时		Час
+com.wt.tinnovecoreservice:string/material_timepicker_minute	-1	分钟		минута
+com.wt.tinnovecoreservice:string/material_timepicker_pm	-1	下午		День
+com.wt.tinnovecoreservice:string/material_timepicker_select_time	-1	选择时间		Выберите время
+com.wt.tinnovecoreservice:string/mtrl_picker_save	-1	保存		сохранять
+com.wt.tinnovecoreservice:string/mtrl_picker_text_input_day_abbr	-1	日		Вс
+com.wt.tinnovecoreservice:string/mtrl_picker_text_input_month_abbr	-1	月		луна
+com.wt.tinnovecoreservice:string/mtrl_picker_text_input_year_abbr	-1	年		Год
+com.wt.tinnovecoreservice:string/one_day	-1	1天		1 день
+com.wt.tinnovecoreservice:string/password_toggle_content_description	-1	显示密码		Показать пароль
+com.wt.tinnovecoreservice:string/policy_close_smoke_and_fatigue	-1	即将为您关闭提神模式和主驾抽烟模式		Режим освежения и режим курения водителя скоро будут для вас отключены.
+com.wt.tinnovecoreservice:string/policy_relieve_while_rain	-1	雨有点大，记得关窗哦		Дождь немного сильный, не забудьте закрыть окна.
+com.wt.tinnovecoreservice:string/remaining_traffic	-1	流量剩余	流量剩余	Остаток трафика
+com.wt.tinnovecoreservice:string/remaining_until_product_expiration	-1	距离产品到期剩余	Оставшаяся сумма до истечения срока действия продукта	До окончания срока действия
+com.wt.tinnovecoreservice:string/rgb_blurred	-1	驾驶员右上摄像头模糊		Верхняя правая камера водителя размыта.
+com.wt.tinnovecoreservice:string/rgb_covered	-1	驾驶员右上摄像头遮挡		Верхняя правая камера водителя заблокирована
+com.wt.tinnovecoreservice:string/scene_vehicle_dont_look_phone	-1	别看手机		Не смотри на свой телефон
+com.wt.tinnovecoreservice:string/scene_vehicle_im_here	-1	我在这里		Я здесь
+com.wt.tinnovecoreservice:string/scene_vehicle_need_refuel	-1	我要加油		Я хочу работать усерднее
+com.wt.tinnovecoreservice:string/scene_vehicle_real_time_shout	-1	实时喊话		Крики в реальном времени
+com.wt.tinnovecoreservice:string/scene_vehicle_yield_pedestrians	-1	礼让行人		Доходность для составления бюджета
+com.wt.tinnovecoreservice:string/search_menu_title	-1	搜索		Поиск
+com.wt.tinnovecoreservice:string/service_area_tts_1	-1	您已疲劳驾驶，在前方		Вы едете устало и впереди
+com.wt.tinnovecoreservice:string/service_area_tts_2	-1	的		из
+com.wt.tinnovecoreservice:string/service_area_tts_3	-1	休息一下吧		отдохнуть
+com.wt.tinnovecoreservice:string/service_area_tts_4	-1	服务区休息一下吧，到达服务区后，可唤醒小安为您开启休憩模式。		Отдохните в зоне обслуживания. Прибыв в зону обслуживания, вы можете разбудить Сяо Аня и включить для вас режим отдыха.
+com.wt.tinnovecoreservice:string/smart_sound_effect_inspect	-1	查看		Проверять
+com.wt.tinnovecoreservice:string/smart_sound_effect_semantic_forward	-1	查看,详情,查看详情,打开,好的		просмотреть, подробности, просмотреть подробности, открыть, окей
+com.wt.tinnovecoreservice:string/smart_sound_effect_semantic_reverse	-1	取消,不用了,不需要,关闭,忽略		Отменить, больше не нужно, не нужно, закрыть, игнорировать
+com.wt.tinnovecoreservice:string/smart_sound_effect_update	-1	个性化声效上新		Новые персонализированные звуковые эффекты
+com.wt.tinnovecoreservice:string/smart_sound_effect_update_behind	-1	个啦,你可以说查看或取消		Да, вы можете сказать «Просмотреть» или «Отменить».
+com.wt.tinnovecoreservice:string/smart_sound_get_media_volume	-1	获取媒体播放音量		Получить громкость воспроизведения мультимедиа
+com.wt.tinnovecoreservice:string/smart_sound_get_sound_effect	-1	获取媒体音效		Получите мультимедийные звуковые эффекты
+com.wt.tinnovecoreservice:string/smart_sound_get_welcome_sound	-1	获取上车问候音音效		Получите звуковой эффект приветствия при посадке
+com.wt.tinnovecoreservice:string/smart_sound_set_farewell_sound_2	-1	设置下车问候音为机械		Установите механический сигнал приветствия при выходе
+com.wt.tinnovecoreservice:string/smart_sound_set_sound_hifi	-1	设置媒体音效为HiFi原声		Установите звуковой эффект мультимедиа на оригинальный звук HiFi.
+com.wt.tinnovecoreservice:string/smart_sound_set_welcome_sound_2	-1	设置上车问候音为机械		Установите механический тон приветствия при посадке.
+com.wt.tinnovecoreservice:string/smart_sound_setting_effect_manager_default_classics	-1	经典	классический	Классическая
+com.wt.tinnovecoreservice:string/smart_sound_setting_effect_manager_default_concise	-1	简洁	краткий	Минималистичная
+com.wt.tinnovecoreservice:string/smart_sound_setting_effect_manager_default_media_hifi	-1	HiFi原声	HiFi оригинальный звук	Оригинальное звучание Hi-Fi
+com.wt.tinnovecoreservice:string/smart_sound_setting_effect_manager_default_sky	-1	天空之瀚	Небо огромное	Безграничное небо
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_bass	-1	超重低音	дополнительный бас	Усиленный бас
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_bass_describe	-1	加重低音，带来深厚听音体验	Подчеркнутый бас для глубокого прослушивания	Усиливает низкие частоты для насыщенного звучания.
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_concert_hal	-1	音乐厅	концертный зал	Концертный зал
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_concert_hal_describe	-1	声场更加宽阔，乐器和人声细节丰满	Звуковое поле шире, а детали инструментов и вокала полны.	Расширяет звуковую сцену, раскрывает детали инструментов и вокала.
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_film	-1	影院	кино	Кинотеатр
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_film_describe	-1	影院级音响效果模拟	Имитация звуковых эффектов кинематографического уровня	Воссоздаёт звучание кинотеатра.
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_hifi	-1	HiFi原声	HiFi оригинальный звук	Оригинальное звучание Hi-Fi
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_hifi_describe	-1	声音具有空间感，有深度，有层次	Звук имеет ощущение пространства, глубины и слоев.	Объёмный, глубокий и многослойный звук.
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_immersion	-1	沉浸式环绕	Захватывающее объемное звучание	Объёмное звучание
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_immersion_describe	-1	3D声场全景沉浸式体验	Панорамное погружение в 3D-звуковое поле	Полное погружение в трёхмерную звуковую сцену.
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_live_house_describe	-1	置身于聚光灯下的小型音乐会	Небольшой концерт в центре внимания	Атмосфера небольшого концерта в свете прожекторов.
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_none	-1	关闭	закрытие	Выключить
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_none_describe	-1	无音效处理	Нет обработки звуковых эффектов	Без обработки звука
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_surge	-1	澎湃音效	Звуковые эффекты	Мощное звучание
+com.wt.tinnovecoreservice:string/smart_sound_sound_effect_media_surge_describe	-1	低音下潜，带来深厚、震撼的听音体验	Глубокие басы обеспечивают глубокое и шокирующее впечатление от прослушивания.	Глубокий бас для насыщенного и впечатляющего звучания.
+com.wt.tinnovecoreservice:string/smart_sound_vpa_push_ten_sound	-1	通过VPA推送10个新音效		Загрузите 10 новых звуковых эффектов через VPA.
+com.wt.tinnovecoreservice:string/tip_toast_seat_apply_prohibit	-1	车辆未处于P挡，位置调用失败	Автомобиль не находится на передаче P, и вызов местоположения не удался.	Для вызова положения сиденья включите режим P.
+com.wt.tinnovecoreservice:string/traffic_expiration_reminder	-1	流量到期提醒	Напоминание об истечении трафика	Срок действия пакета трафика
+com.wt.tinnovecoreservice:string/traffic_expiration_reminder_info	-1	请及时购买流量或连接热点	Пожалуйста, приобретайте трафик или вовремя подключайтесь к точке доступа.	Купите пакет трафика или подключитесь к точке доступа.
+com.wt.tinnovecoreservice:string/traffic_expiration_reminder_not_enough_d	-1	当月流量仅剩%1$s天		В текущем месяце осталось всего [0] дней
+com.wt.tinnovecoreservice:string/traffic_expiration_reminder_not_enough_m	-1	流量不足%1$sM		Недостаточная скорость потока%1$sM
+com.wt.tinnovecoreservice:string/traffic_reminder	-1	流量提醒	Напоминание о пробках	Остаток интернет-трафика
+com.wt.tinnovecoreservice:string/traffic_voice	-1	语音		голос
+com.wt.tinnovecoreservice:string/two_day	-1	2天		2 дня
+com.wt.tinnovecoreservice:string/tx_bind_status_failed_msg_net	-1	绑定长安开放开台 失败!!	Привязка открытой платформы Changan не удалась!!	Не удалось выполнить привязку к платформе Changan
+com.wt.tinnovecoreservice:string/tx_bind_status_failed_msg_unknown	-1	未知错误	неизвестная ошибка	Неизвестная ошибка
+com.wt.tinnovecoreservice:string/tx_bind_status_has_bind	-1	帐号已被其他帐号绑定	Аккаунт привязан к другому аккаунту	Аккаунт уже привязан к другому
+com.wt.tinnovecoreservice:string/tx_bind_third_status_failed	-1	第三方应用绑定失败	Не удалось привязать стороннее приложение	Не удалось привязать стороннее приложение
+com.wt.tinnovecoreservice:string/unit_mb	-1	MB		 МБ
+com.wt.tinnovecoreservice:string/vehicle_driver_close	-1	即将为您关闭主驾抽烟模式		Основной режим курения водителя скоро будет для вас отключен.
+com.wt.tinnovecoreservice:string/vehicle_open_air_cleaner	-1	已为你开启空调空气净化		Для вас включена очистка воздуха кондиционером
+com.wt.tinnovecoreservice:string/vehicle_smoke_mode_airclean_cancel	-1	抽烟模式净化已解除		Выпущена очистка режима курения
+com.wt.tinnovecoreservice:string/vehicle_smoke_mode_window_cancel	-1	抽烟模式车窗控制已解除		Добавлено управление окном режима курения
+com.wt.tinnovecoreservice:view/severe_fatigue_confirm	-1	添加		Добавить
+com.wt.tinnovecoreservice:view/severe_fatigue_content	-1	添加服务区为途经点		Добавить зону отдыха в маршрут?
+com.wt.tinnovecoreservice:view/severe_fatigue_title	-1	服务区提醒		Зона отдыха впереди

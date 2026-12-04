@@ -390,8 +390,8 @@ com.tinnove.visualizationservice:string/tile_one_key_power_off_acc_tips	-1	请�
 com.tinnove.visualizationservice:string/tile_one_key_power_off_cancel	-1	取消（%ds）		Отмена (%d с)
 com.tinnove.visualizationservice:string/tile_one_key_power_off_exhibition_mode_tips	-1	展车模式下该功能不可用，您可试驾体验		В выставочном режиме эта функция недоступна. Попробуйте её во время тест-драйва.
 com.tinnove.visualizationservice:string/tile_one_key_power_off_gear_p_tips	-1	请切换至P挡后操作		Перед выполнением переведите селектор в положение P.
-com.tinnove.visualizationservice:string/tile_one_key_power_off_tips	-1	确定要一键下电吗？		Вы уверены, что хотите выключить питание?
-com.tinnove.visualizationservice:string/tile_one_key_power_off_trailer_mode_tips	-1	请关闭拖车模式后操作		Перед выключением питания отключите режим прицепа.
+com.tinnove.visualizationservice:string/tile_one_key_power_off_tips	-1	确定要一键下电吗？		Выключить питание автомобиля?
+com.tinnove.visualizationservice:string/tile_one_key_power_off_trailer_mode_tips	-1	请关闭拖车模式后操作		Сначала отключите режим транспортировки.
 com.tinnove.visualizationservice:string/tile_out_rearview_mirror	-1	后视镜调节		Настройка зеркал
 com.tinnove.visualizationservice:string/tile_rear_fog_lamp	-1	雾灯		Противотуманки
 com.tinnove.visualizationservice:string/tile_rear_seat_belts	-1	后排安全带		Ремни задних сидений
@@ -421,8 +421,8 @@ com.tinnove.visualizationservice:string/virtual_number	-1	本机号码		Номе
 com.tinnove.visualizationservice:string/vision	-1	视觉		Изображение
 com.tinnove.visualizationservice:string/voice	-1	语音来电播报		Голосовое уведомление о вызове
 com.tinnove.visualizationservice:string/wireless_charge_status	-1	无线充电工作状态		Состояние беспроводной зарядки
-com.tinnove.visualizationservice:string/wireless_charge_status_seven	-1	无线充电器温度过高，请移开手机稍后再试		Беспроводная зарядка перегрелась. Уберите телефон и повторите попытку позже.
-com.tinnove.visualizationservice:string/wireless_charge_status_three	-1	请确保充电区域无金属异物，并将手机置于核心充电区域		Убедитесь, что в зоне зарядки нет металлических предметов, и поместите телефон в центр площадки.
+com.tinnove.visualizationservice:string/wireless_charge_status_seven	-1	无线充电器温度过高，请移开手机稍后再试		Площадка перегрелась. Уберите телефон и повторите попытку позже.
+com.tinnove.visualizationservice:string/wireless_charge_status_three	-1	请确保充电区域无金属异物，并将手机置于核心充电区域		Уберите металлические предметы с площадки и положите телефон по центру.
 com.tinnove.visualizationservice:string/wt_date_picker_friday	-1	五		Пт
 com.tinnove.visualizationservice:string/wt_date_picker_monday	-1	一		Пн
 com.tinnove.visualizationservice:string/wt_date_picker_saturday	-1	六		Сб
@@ -439,3 +439,1106 @@ com.tinnove.visualizationservice:string/wtcapsule_item_default_name	-1	自定义
 com.tinnove.visualizationservice:string/wtinput_text_hint	-1	请输入		Введите текст
 com.tinnove.visualizationservice:string/wtsearch_text_hint	-1	请输入		Введите запрос
 com.tinnove.visualizationservice:string/zero_g_model	-1	零重力模式		Режим невесомости
+com.tinnove.visualizationservice:array/accelerated_mode_array	0	轻柔		нежный
+com.tinnove.visualizationservice:array/accelerated_mode_array	1	标准	标准	Стандартный
+com.tinnove.visualizationservice:array/accelerated_mode_array	2	强劲	сильный	Мощный
+com.tinnove.visualizationservice:array/accelerated_mode_desc_array	0	动力风格柔和	Мягкий динамичный стиль	Плавная подача мощности
+com.tinnove.visualizationservice:array/accelerated_mode_desc_array	1	动力风格强劲	Мощный стиль	Мощная подача мощности
+com.tinnove.visualizationservice:array/accelerated_mode_desc_array	2	动力风格强劲	Мощный стиль	Мощная подача мощности
+com.tinnove.visualizationservice:array/array_steering_wheel	0	自定义按键1	Пользовательская кнопка 1	Левая
+com.tinnove.visualizationservice:array/array_steering_wheel	1	自定义按键2	Пользовательская кнопка 2	Правая
+com.tinnove.visualizationservice:array/rearview_mirror_adjust_array	0	左后视镜		левое зеркало заднего вида
+com.tinnove.visualizationservice:array/rearview_mirror_adjust_array	1	右后视镜		правое зеркало заднего вида
+com.tinnove.visualizationservice:array/rearview_mirror_fold_array	0	折叠	складывать	Сложить
+com.tinnove.visualizationservice:array/rearview_mirror_fold_array	1	展开	Расширять	Разложить
+com.tinnove.visualizationservice:array/seat_rearview_mirror_array	0	主驾座椅		Водительское сиденье
+com.tinnove.visualizationservice:array/seat_rearview_mirror_array	1	后视镜		зеркало заднего вида
+com.tinnove.visualizationservice:array/tai_app_names	0	腾讯地图	腾讯地图	Tencent Maps
+com.tinnove.visualizationservice:array/tai_app_names	1	腾讯语音		Тенсент Голос
+com.tinnove.visualizationservice:string/abc_action_bar_up_description	-1	转到上一层级		Перейти на предыдущий уровень
+com.tinnove.visualizationservice:string/abc_action_mode_done	-1	完成		Заканчивать
+com.tinnove.visualizationservice:string/abc_activity_chooser_view_see_all	-1	查看全部		Посмотреть все
+com.tinnove.visualizationservice:string/abc_activitychooserview_choose_application	-1	选择应用		Выберите приложение
+com.tinnove.visualizationservice:string/abc_capital_off	-1	关闭	закрытие	Выключено
+com.tinnove.visualizationservice:string/abc_capital_off	-1	關閉	ВЫКЛ	ВЫКЛ
+com.tinnove.visualizationservice:string/abc_capital_on	-1	开启	включать	Включено
+com.tinnove.visualizationservice:string/abc_capital_on	-1	開啟	ВКЛ	ВКЛ
+com.tinnove.visualizationservice:string/abc_search_hint	-1	搜索…		поиск…
+com.tinnove.visualizationservice:string/abc_searchview_description_search	-1	搜索		Поиск
+com.tinnove.visualizationservice:string/abc_toolbar_collapse_description	-1	收起		закрывать
+com.tinnove.visualizationservice:string/ac_charging_electronic_lock_fault_prompt__not_lock	-1	充电电子锁未锁止，充电时间延长		Электронный замок зарядки не блокируется, и время зарядки увеличивается.
+com.tinnove.visualizationservice:string/accelerated_mode	-1	动力类型		Тип мощности
+com.tinnove.visualizationservice:string/accelerated_normal	-1	标准	标准	Стандартный
+com.tinnove.visualizationservice:string/accelerated_normal_desc	-1	动力风格平稳	Стабильный силовой стиль	Ровный отклик на акселератор.
+com.tinnove.visualizationservice:string/accelerated_slow	-1	轻柔		нежный
+com.tinnove.visualizationservice:string/accelerated_slow_desc	-1	动力风格柔和	Мягкий динамичный стиль	Мягкий отклик на акселератор.
+com.tinnove.visualizationservice:string/accelerated_strong	-1	强劲	сильный	Динамичный
+com.tinnove.visualizationservice:string/accelerated_strong_desc	-1	动力风格强劲	Мощный стиль	Более резкий отклик на акселератор.
+com.tinnove.visualizationservice:string/accessibility_service_description	-1	自定义无障碍服务，用于监听方控自定义按键		Служба настраиваемой доступности, используемая для мониторинга пользовательских кнопок управления вечеринкой.
+com.tinnove.visualizationservice:string/active_grille_shutter_fault	-1	主动进气格栅故障，请检查维修		Активная решетка воздухозаборника неисправна, проверьте и отремонтируйте ее.
+com.tinnove.visualizationservice:string/active_heating_while_traveling_prompt	-1	已开启智能电池行驶加热，助您体验低温畅快驾享		Включен интеллектуальный подогрев аккумуляторной батареи, чтобы помочь вам получить удовольствие от вождения при низкой температуре.
+com.tinnove.visualizationservice:string/add_card_notice	-1	请先在左侧卡片添加暴打嘟嘟后再试		Пожалуйста, сначала добавьте Баодадуду на карточку слева, а затем повторите попытку.
+com.tinnove.visualizationservice:string/again_input	-1	再次输入		Введите еще раз
+com.tinnove.visualizationservice:string/alcohol_lock_not_unlocked	-1	酒精锁未解锁，车辆不可行驶		Алкогольный замок не разблокирован, и автомобиль не может управляться.
+com.tinnove.visualizationservice:string/ambient_light_sensor_fault	-1	环境光传感器故障，请检查维修		Датчик внешней освещенности неисправен, проверьте и отремонтируйте его.
+com.tinnove.visualizationservice:string/areaid	-1	域		Зона
+com.tinnove.visualizationservice:string/assistant	-1	辅助	Вспомогательный	Ассистенты
+com.tinnove.visualizationservice:string/auth	-1	授权		Авторизовать
+com.tinnove.visualizationservice:string/auth_again	-1	请您重新授权		Пожалуйста, повторите авторизацию
+com.tinnove.visualizationservice:string/auth_body	-1	如需访问该应用，需要授权获取您的昵称和头像		Для доступа к этому приложению вам необходима авторизация для получения вашего ника и аватара.
+com.tinnove.visualizationservice:string/auth_fail_title	-1	授权失败		Авторизация не удалась
+com.tinnove.visualizationservice:string/auth_going	-1	授权中...		Авторизация...
+com.tinnove.visualizationservice:string/auth_no_network	-1	网络断开，请检查网络后重新授权		Сеть отключена, проверьте сеть и повторите авторизацию
+com.tinnove.visualizationservice:string/auth_retry_title	-1	请您重新授权		Пожалуйста, повторите авторизацию
+com.tinnove.visualizationservice:string/auth_success_msg	-1	登陆授权成功		Авторизация входа прошла успешно
+com.tinnove.visualizationservice:string/auth_title	-1	登录授权		Авторизация входа
+com.tinnove.visualizationservice:string/battery_low_charge	-1	电池电量不足，请充电		Батарея разряжена, пожалуйста, зарядите
+com.tinnove.visualizationservice:string/battery_low_start_engine	-1	动力电池电量低，请起动发动机补能		Батарея разряжена, запустите двигатель для подзарядки.
+com.tinnove.visualizationservice:string/battery_low_start_vehicle	-1	动力电池电量低，请启动车辆		Батарея разряжена, заведите автомобиль.
+com.tinnove.visualizationservice:string/battery_temperature_low	-1	动力电池温度低，启动条件不满足		Температура аккумуляторной батареи низкая, и условия запуска не соблюдены.
+com.tinnove.visualizationservice:string/bind_close	-1	关闭		закрытие
+com.tinnove.visualizationservice:string/bind_continue	-1	继续绑定		продолжить связывание
+com.tinnove.visualizationservice:string/bind_quit_body	-1	绑定后可使用全部腾讯生态应用服务，是否继续？		После привязки вы сможете использовать все сервисы экологических приложений Tencent. Хотите продолжить?
+com.tinnove.visualizationservice:string/bitmap_download_error	-1	图片下载失败		Загрузка изображения не удалась
+com.tinnove.visualizationservice:string/blowout_activated	-1	爆胎稳控已激活		Включена система стабилизации прокола шины.
+com.tinnove.visualizationservice:string/blowout_activated_tip	-1	请勿急刹或猛打方向，请放心驾驶并安全靠边		Пожалуйста, не тормозите резко и не поворачивайте резко. Пожалуйста, водите машину уверенно и безопасно останавливайтесь на обочине.
+com.tinnove.visualizationservice:string/bluetooth	-1	蓝牙	Bluetooth	Bluetooth
+com.tinnove.visualizationservice:string/bluetooth_connect_err_tips	-1	连接失败，请确定%s在通信范围内	Не удалось установить соединение. Убедитесь, что [0] находится в зоне действия связи.	Не удалось подключиться. Убедитесь, что %s находится в зоне связи.
+com.tinnove.visualizationservice:string/bluetooth_connect_success	-1	蓝牙连接成功		Bluetooth-соединение успешно выполнено
+com.tinnove.visualizationservice:string/bluetooth_had_connected	-1	蓝牙已连接	蓝牙已连接	Bluetooth подключён
+com.tinnove.visualizationservice:string/bluetooth_had_disconnected	-1	蓝牙已断开	蓝牙已断开	Bluetooth отключён
+com.tinnove.visualizationservice:string/bluetooth_key_near_armrest_box	-1	请将手机蓝牙钥匙置于扶手箱附近		Пожалуйста, поместите Bluetooth-ключ вашего мобильного телефона рядом с ящиком в подлокотнике.
+com.tinnove.visualizationservice:string/bluetooth_key_no_start_permission	-1	此蓝牙钥匙无启动权限		Этот ключ Bluetooth не имеет разрешения на активацию.
+com.tinnove.visualizationservice:string/bluetooth_pair_err_tips	-1	蓝牙配对失败，请重新配对		Не удалось выполнить сопряжение по Bluetooth. Повторите сопряжение.
+com.tinnove.visualizationservice:string/bluetooth_pair_max_tips	-1	最多保存7个设备，请删除后再试		Можно сохранить максимум 7 устройств. Удалите и повторите попытку.
+com.tinnove.visualizationservice:string/bluetooth_turned_off	-1	蓝牙未开启	Bluetooth не включен	Bluetooth выключен
+com.tinnove.visualizationservice:string/body	-1	车身	тело	Кузов
+com.tinnove.visualizationservice:string/bottomsheet_action_expand_halfway	-1	展开到一半高度		Развернуть наполовину
+com.tinnove.visualizationservice:string/brake_assist_mode	-1	制动模式		Режим торможения
+com.tinnove.visualizationservice:string/brake_assist_mode_normal	-1	标准	标准	Стандартный
+com.tinnove.visualizationservice:string/brake_assist_mode_sport	-1	运动	运动	Спортивный
+com.tinnove.visualizationservice:string/brake_disc_temperature_high	-1	制动盘温度过高，请谨慎驾驶!		Температура тормозного диска слишком высокая, ездите осторожно!
+com.tinnove.visualizationservice:string/brake_fluid_level_low	-1	制动液位低，请检查维修!		Низкий уровень тормозной жидкости, проверьте и отремонтируйте!
+com.tinnove.visualizationservice:string/brake_light_malfunction_status	-1	拖挂车制动灯故障		Неисправность стоп-сигнала прицепа
+com.tinnove.visualizationservice:string/brightness	-1	亮度	яркость	Яркость
+com.tinnove.visualizationservice:string/broadcast_disconnected	-1	WiFi已断开	Wi-Fi отключен	Wi-Fi отключён
+com.tinnove.visualizationservice:string/button_end_tip_str	-1	提示	намекать	Уведомление
+com.tinnove.visualizationservice:string/call_answer	-1	接听	接听	Ответить
+com.tinnove.visualizationservice:string/call_ended_or_answer	-1	结束&接听	Конец&Ответ	Завершить и ответить
+com.tinnove.visualizationservice:string/call_hangup	-1	挂断	挂断	Завершить
+com.tinnove.visualizationservice:string/call_hold_or_answer	-1	保留&接听	Удерживать и отвечать	Удержать и ответить
+com.tinnove.visualizationservice:string/call_mute	-1	静音	Без звука	Без звука
+com.tinnove.visualizationservice:string/call_mute	-1	静音	немой	Без звука
+com.tinnove.visualizationservice:string/call_name_network_caller	-1	网络通话	интернет-звонок	Интернет-звонок
+com.tinnove.visualizationservice:string/call_notification_answer_action	-1	接听	接听	Ответить
+com.tinnove.visualizationservice:string/call_notification_answer_video_action	-1	视频通话		видеозвонок
+com.tinnove.visualizationservice:string/call_notification_decline_action	-1	拒接		отклонять
+com.tinnove.visualizationservice:string/call_notification_hang_up_action	-1	挂断	挂断	Завершить
+com.tinnove.visualizationservice:string/call_notification_incoming_text	-1	来电		входящий звонок
+com.tinnove.visualizationservice:string/call_notification_ongoing_text	-1	正在通话		Говоря
+com.tinnove.visualizationservice:string/call_notification_screening_text	-1	正在过滤来电		Фильтрация звонков
+com.tinnove.visualizationservice:string/call_phone	-1	拨号	набирать номер	Набор
+com.tinnove.visualizationservice:string/call_ringer	-1	铃声	Мелодия вызова	Мелодия вызова
+com.tinnove.visualizationservice:string/call_ringer	-1	铃声	铃声	Мелодия вызова
+com.tinnove.visualizationservice:string/call_state_by_phone_answer	-1	手机接听	Ответить на мобильный телефон	Ответить на телефоне
+com.tinnove.visualizationservice:string/call_state_by_phone_answer	-1	手机接听	Ответить на телефоне	Ответить на телефоне
+com.tinnove.visualizationservice:string/call_state_call_ended	-1	通话结束	通话结束	Разговор завершён
+com.tinnove.visualizationservice:string/call_state_hold	-1	挂起中	В ожидании	На удержании
+com.tinnove.visualizationservice:string/call_toast_network_caller_tip	-1	已切换到手机端，网络通话请在手机端操作	已切换到手机端，网络通话请在手机端操作	Переключено на телефон. Управляйте интернет-звонком на телефоне.
+com.tinnove.visualizationservice:string/call_window_text_press	-1	按	в соответствии с	Нажмите
+com.tinnove.visualizationservice:string/call_zoom_out_window	-1	缩小大弹窗	Уменьшите большие всплывающие окна	Свернуть большое окно
+com.tinnove.visualizationservice:string/calling_hint	-1	通话中	通话中	Идёт разговор
+com.tinnove.visualizationservice:string/camera_and_else	-1	摄像头&其他		Камера и другое
+com.tinnove.visualizationservice:string/camping_lights_prompt_after_high_light	-1	辅助照明系统需在远光灯开启后方可使用		Систему дополнительного освещения можно использовать только после включения дальнего света.
+com.tinnove.visualizationservice:string/camping_lights_prompt_close	-1	车顶远光灯关闭		Дальний свет на крыше выключен
+com.tinnove.visualizationservice:string/camping_lights_prompt_open	-1	车顶远光灯开启		Дальний свет на крыше включен
+com.tinnove.visualizationservice:string/cancel	-1	Cancel		Отмена
+com.tinnove.visualizationservice:string/cancel	-1	取消		Отмена
+com.tinnove.visualizationservice:string/cancel_goto_bluetooth_setting	-1	取消(%d s)	Отмена(%dс)	Отмена (%d с)
+com.tinnove.visualizationservice:string/capsule_close	-1	关闭		закрытие
+com.tinnove.visualizationservice:string/capsule_open	-1	打开		Открыть
+com.tinnove.visualizationservice:string/car_out_side_shout_title	-1	选择车外喊话内容	Выберите содержание сообщения вне автомобиля	Выберите сообщение для наружного громкоговорителя
+com.tinnove.visualizationservice:string/car_out_side_shout_title_hot_word	-1	选择车外喊话内容		Выберите содержание сообщения вне автомобиля
+com.tinnove.visualizationservice:string/car_out_take_photo	-1	车外拍照	Фотосъемка вне машины	Фото снаружи
+com.tinnove.visualizationservice:string/car_outside_shouting	-1	车外喊话	кричать возле машины	Наружный громкоговоритель
+com.tinnove.visualizationservice:string/car_product_serial_changan	-1	长安汽车	Чанган Автомобильный	Changan
+com.tinnove.visualizationservice:string/car_product_serial_deepal	-1	深蓝	темно-синий	Deepal
+com.tinnove.visualizationservice:string/car_product_serial_ioi	-1	启源	Циюань	Qiyuan
+com.tinnove.visualizationservice:string/car_product_serial_mazda	-1	马自达	Мазда	Mazda
+com.tinnove.visualizationservice:string/car_product_serial_uni	-1	引力域	гравитационное поле	UNI
+com.tinnove.visualizationservice:string/car_ui_alert_dialog_default_button	-1	关闭		закрытие
+com.tinnove.visualizationservice:string/car_ui_preference_switch_off	-1	关闭	закрытие	Выключено
+com.tinnove.visualizationservice:string/car_ui_preference_switch_off	-1	已關閉		Выключено
+com.tinnove.visualizationservice:string/car_ui_preference_switch_off	-1	關閉		Выключено
+com.tinnove.visualizationservice:string/car_ui_preference_switch_on	-1	已開啟		Включено
+com.tinnove.visualizationservice:string/car_ui_preference_switch_on	-1	开启	включать	Включено
+com.tinnove.visualizationservice:string/car_ui_preference_switch_on	-1	開啟		Включено
+com.tinnove.visualizationservice:string/car_ui_restricted_while_driving	-1	驾车时无法使用此功能		Эта функция недоступна во время вождения.
+com.tinnove.visualizationservice:string/car_ui_scrollbar_page_down_button	-1	向下滚动		прокрутите вниз
+com.tinnove.visualizationservice:string/car_ui_scrollbar_page_up_button	-1	向上滚动		прокрутить вверх
+com.tinnove.visualizationservice:string/car_ui_scrolling_limited_message	-1	驾车时滚动操作受限		Ограниченная прокрутка во время вождения
+com.tinnove.visualizationservice:string/car_ui_toolbar_default_search_hint	-1	搜索…		поиск…
+com.tinnove.visualizationservice:string/car_ui_toolbar_menu_item_overflow_title	-1	溢出菜单		дополнительное меню
+com.tinnove.visualizationservice:string/car_ui_toolbar_menu_item_search_title	-1	搜索		Поиск
+com.tinnove.visualizationservice:string/car_ui_toolbar_menu_item_settings_title	-1	设置		настраивать
+com.tinnove.visualizationservice:string/car_ui_toolbar_nav_icon_content_description	-1	返回		Назад
+com.tinnove.visualizationservice:string/car_voice_switch	-1	音源切换	Переключение источника звука	Переключение источника звука
+com.tinnove.visualizationservice:string/card_show_notice	-1	请先展开左侧桌面卡片后再试试吧		Сначала разверните карточку рабочего стола слева и повторите попытку.
+com.tinnove.visualizationservice:string/char_high_pressure_tank_fueling_prompt_01	-1	请熄火后进行加油		Пожалуйста, выключите пламя перед заправкой
+com.tinnove.visualizationservice:string/char_high_pressure_tank_fueling_prompt_02	-1	请将车辆静止后进行加油		Пожалуйста, остановите автомобиль перед заправкой
+com.tinnove.visualizationservice:string/char_high_pressure_tank_fueling_prompt_03	-1	请切换至P挡后使用本功能		Пожалуйста, переключитесь в положение P перед использованием этой функции.
+com.tinnove.visualizationservice:string/char_high_pressure_tank_fueling_prompt_04	-1	油箱门解锁失败，请缓慢拧开油箱盖后加油		Не удалось разблокировать лючок топливного бака. Пожалуйста, медленно откройте крышку топливного бака и заправьте его.
+com.tinnove.visualizationservice:string/char_power_system_sub_component_fault_01	-1	系统故障灯点亮，请检查电池管理系统BMS		Горит индикатор неисправности системы, проверьте систему управления аккумулятором BMS.
+com.tinnove.visualizationservice:string/char_power_system_sub_component_fault_02	-1	系统故障灯点亮，请检查充电机系统OBC		Горит индикатор неисправности системы. Проверьте систему зарядного устройства OBC.
+com.tinnove.visualizationservice:string/char_power_system_sub_component_fault_03	-1	系统故障灯点亮，请检查TM1电机系统		Горит индикатор неисправности системы, проверьте систему двигателя TM1.
+com.tinnove.visualizationservice:string/char_power_system_sub_component_fault_04	-1	系统故障灯点亮，请检查TM2电机系统		Горит индикатор неисправности системы, проверьте систему двигателя TM2.
+com.tinnove.visualizationservice:string/char_power_system_sub_component_fault_05	-1	系统故障灯点亮，请检查GM电机系统		Горит индикатор неисправности системы, проверьте систему двигателя GM.
+com.tinnove.visualizationservice:string/char_power_system_sub_component_fault_06	-1	系统故障灯点亮，请检查升压件Boost		Горит индикатор неисправности системы. Проверьте компонент усилителя Boost.
+com.tinnove.visualizationservice:string/char_power_system_sub_component_fault_07	-1	系统故障灯点亮，请检查高压转低压件DCDC		Горит индикатор неисправности системы, проверьте части с высоким и низким напряжением DCDC
+com.tinnove.visualizationservice:string/char_power_system_sub_component_fault_08	-1	系统故障灯点亮，请检查混动控制系统PCU/PDCU		Горит индикатор неисправности системы, проверьте PCU/PDCU гибридной системы управления.
+com.tinnove.visualizationservice:string/char_power_system_sub_component_fault_09	-1	系统故障灯点亮，请检查发动机管理系统EMS		Горит индикатор неисправности системы, проверьте систему управления двигателем EMS.
+com.tinnove.visualizationservice:string/char_power_system_sub_component_fault_10	-1	OBD故障指示灯点亮，请检查CAN网络		Горит индикатор неисправности OBD, проверьте сеть CAN.
+com.tinnove.visualizationservice:string/character_counter_content_description	-1	输入了 %1$d 个字符（上限为 %2$d 个）		Введено %1$d из %2$d
+com.tinnove.visualizationservice:string/character_counter_overflowed_content_description	-1	超出字符数限制（共 %1$d 个，上限为 %2$d 个）		Лимит символов: %1$d из %2$d
+com.tinnove.visualizationservice:string/charge_end	-1	充电结束，可返回能量界面查看详情		После завершения зарядки вы можете вернуться к интерфейсу энергопотребления для просмотра подробностей.
+com.tinnove.visualizationservice:string/charge_error_info_message_d	-1	已达到直流充电桩设定充电限值，桩端主动中止充电	Достигнут предел зарядки, установленный блоком зарядки постоянным током, и конец блока активно прекращает зарядку.	Зарядная станция остановила зарядку: достигнут заданный на ней предел.
+com.tinnove.visualizationservice:string/charge_error_message	-1	可能存在充电桩异常或充电枪连接异常，\n请检查充电枪连接是否完好或更换充电桩重试。		Возможно, возникла неисправность в зарядном блоке или соединении зарядного пистолета.\nПроверьте, исправно ли соединение зарядного пистолета, или замените зарядный блок и повторите попытку.
+com.tinnove.visualizationservice:string/charge_stop	-1	充电中止，可返回能量界面查看详情		Зарядка приостановлена. Вы можете вернуться к интерфейсу энергии, чтобы просмотреть подробности.
+com.tinnove.visualizationservice:string/check_all	-1	Check all		Все
+com.tinnove.visualizationservice:string/check_all	-1	全选	Выбрать все	Все
+com.tinnove.visualizationservice:string/classic_theme	-1	经典主题	классическая тема	Классика
+com.tinnove.visualizationservice:string/clean_input_content	-1	清空^清除		ясно^ ясно
+com.tinnove.visualizationservice:string/clear_text_end_icon_content_description	-1	清除文字		Очистить текст
+com.tinnove.visualizationservice:string/click_refresh_qr_code	-1	请刷新重新加载		Пожалуйста, обновите и перезагрузите
+com.tinnove.visualizationservice:string/click_too_fast	-1	你的手速太快了	Скорость твоей руки слишком высокая	Слишком частые нажатия.
+com.tinnove.visualizationservice:string/click_too_frequent_operation_remind	-1	操作频率过快，请稍后再试哦	Рабочая частота слишком высокая, повторите попытку позже.	Действия выполняются слишком часто. Попробуйте позже.
+com.tinnove.visualizationservice:string/close	-1	关闭		закрытие
+com.tinnove.visualizationservice:string/close_and_turn_off	-1	关闭^关掉		закрыть^выключить
+com.tinnove.visualizationservice:string/close_doors_before_locking	-1	请关好车门再闭锁		Пожалуйста, закройте дверь и заприте ее.
+com.tinnove.visualizationservice:string/close_hotspot_disconnect_carplay	-1	关闭车机热点将断开Apple CarPlay连接,确定关闭热点吗？		Выключение автомобильной точки доступа приведет к отключению Apple CarPlay. Вы уверены, что хотите отключить точку доступа?
+com.tinnove.visualizationservice:string/close_hotspot_title	-1	关闭车机热点		Отключить точку доступа в машине
+com.tinnove.visualizationservice:string/closed	-1	关闭		закрытие
+com.tinnove.visualizationservice:string/collision_mitigation_braking_active	-1	碰撞缓解制动功能正在工作		Функция торможения для предотвращения столкновений работает
+com.tinnove.visualizationservice:string/confirm	-1	Confirm		Подтвердить
+com.tinnove.visualizationservice:string/confirm	-1	确定	Конечно	Ок
+com.tinnove.visualizationservice:string/confirm_fuel_cap_tight	-1	请确认油箱盖是否拧紧		Пожалуйста, подтвердите, затянута ли крышка топливного бака.
+com.tinnove.visualizationservice:string/confirm_safety	-1	确认安全		Подтвердите безопасность
+com.tinnove.visualizationservice:string/conn_hotspot_password_edit_err_tip	-1	热点密码修改失败	Изменение пароля точки доступа не удалось	Не удалось изменить пароль точки доступа
+com.tinnove.visualizationservice:string/conn_hotspot_password_edit_success_tip	-1	热点密码修改成功	Пароль точки доступа успешно изменен	Пароль точки доступа изменён
+com.tinnove.visualizationservice:string/connect	-1	连接		соединять
+com.tinnove.visualizationservice:string/cont_change_display_mode_on_ai	-1	AI主题暂不支持深浅色模式切换	Темы AI в настоящее время не поддерживают переключение между темным и светлым цветовыми режимами.	Для темы ИИ переключение между светлым и тёмным режимами пока недоступно.
+com.tinnove.visualizationservice:string/control_tile_back_door	-1	背门	черный ход	Багажник
+com.tinnove.visualizationservice:string/control_tile_click_pause	-1	暂停	пауза	Пауза
+com.tinnove.visualizationservice:string/control_tile_closed	-1	全关	Полностью закрыто	Закрыть
+com.tinnove.visualizationservice:string/control_tile_open	-1	全开	Полностью открыт	Открыть
+com.tinnove.visualizationservice:string/control_tile_parking_available	-1	行车中无法操作背门	Задняя дверь не открывается во время движения	Во время движения нельзя управлять багажником
+com.tinnove.visualizationservice:string/control_tile_sun_shade	-1	遮阳帘	зонтики	Шторка
+com.tinnove.visualizationservice:string/control_tile_sun_shade_close	-1	遮阳帘已关闭	Зонтики закрыты	Шторка закрыта
+com.tinnove.visualizationservice:string/control_tile_sun_shade_open	-1	遮阳帘已开启	Зонтики открыты	Шторка открыта
+com.tinnove.visualizationservice:string/control_tile_ventilate	-1	通风	Обдув	Проветр.
+com.tinnove.visualizationservice:string/copilot_seat	-1	副驾座椅	Пассажирское сиденье	Сиденье пассажира
+com.tinnove.visualizationservice:string/copilot_zero_seat	-1	副驾零重力座椅	Пассажирское сиденье в невесомости	Невесомость: пассажир
+com.tinnove.visualizationservice:string/copy	-1	复制		копировать
+com.tinnove.visualizationservice:string/count_down_seconds	-1	(%1$ss)		 (%1$s с)
+com.tinnove.visualizationservice:string/countdown_konw	-1	知道了（%1$sS）		Понятно (%1$sС)
+com.tinnove.visualizationservice:string/curising_conditions_not_met	-1	不满足巡航条件		Несоответствие круизным условиям
+com.tinnove.visualizationservice:string/custom_key_beaten_dudu	-1	暴打嘟嘟	暴打嘟嘟	Игра с Дуду
+com.tinnove.visualizationservice:string/custom_key_contact_empty	-1	无对应联系人	无对应联系人	Контакт не найден
+com.tinnove.visualizationservice:string/custom_key_search_contact	-1	搜索联系人电话	搜索联系人电话	Поиск номера контакта
+com.tinnove.visualizationservice:string/custom_key_search_contact_empty	-1	未搜索到联系人	未搜索到联系人	Контакты не найдены.
+com.tinnove.visualizationservice:string/custom_key_select_contact	-1	请选择联系人	请选择联系人	Контакт
+com.tinnove.visualizationservice:string/custom_key_select_quick_contact	-1	选择快捷联系人	Выберите быстрый контакт	Выберите контакт быстрого вызова.
+com.tinnove.visualizationservice:string/custom_key_set_bluetooth	-1	请连接蓝牙	Пожалуйста, подключите Bluetooth	Нужен Bluetooth
+com.tinnove.visualizationservice:string/custom_key_set_bluetooth_tip	-1	使用该功能，需连接蓝牙并同步通讯录	Чтобы использовать эту функцию, вам необходимо подключиться к Bluetooth и синхронизировать адресную книгу.	Подключите телефон по Bluetooth и синхронизируйте контакты.
+com.tinnove.visualizationservice:string/custom_key_sync_contact	-1	同步通讯录	Синхронизировать контакты	Синхронизировать контакты
+com.tinnove.visualizationservice:string/custom_key_sync_contact_failed	-1	同步通讯录和联系人出现问题		Проблема с синхронизацией адресной книги и контактов.
+com.tinnove.visualizationservice:string/custom_key_sync_contact_ing	-1	正在同步通讯录…		Синхронизация контактов...
+com.tinnove.visualizationservice:string/custom_key_sync_contact_success	-1	已同步手机通讯录		Адресная книга мобильного телефона синхронизирована
+com.tinnove.visualizationservice:string/custom_key_tip_calling	-1	请您在通话结束后拨号	请您在通话结束后拨号	Дождитесь завершения текущего звонка.
+com.tinnove.visualizationservice:string/custom_key_tip_low_electric_quantity	-1	动力电池电量低，无法开启哨兵模式		Батарея разряжена, и режим охраны невозможно включить.
+com.tinnove.visualizationservice:string/custom_key_tip_low_speed_sounds_off	-1	关闭低速提示音		Выключите звуковой сигнал низкой скорости
+com.tinnove.visualizationservice:string/custom_key_tip_low_speed_sounds_on	-1	开启低速提示音		Включите звуковой сигнал на низкой скорости
+com.tinnove.visualizationservice:string/custom_key_tip_not_set_completed	-1	快捷电话未设置完成		Ярлык телефона еще не настроен.
+com.tinnove.visualizationservice:string/custom_key_tip_sentinel_mode_off	-1	哨兵模式已关闭		Режим охраны выключен
+com.tinnove.visualizationservice:string/custom_key_tip_sentinel_mode_on	-1	哨兵模式已开启，锁车开始监控		Включен режим охраны, заприте машину и начните наблюдение.
+com.tinnove.visualizationservice:string/custom_tip	-1	请将电源档位打到 ON 档再试		Пожалуйста, включите выключатель питания и повторите попытку.
+com.tinnove.visualizationservice:string/device_management	-1	互联设备	Подключенные устройства	Подключённые устройства
+com.tinnove.visualizationservice:string/device_negative_cancel	-1	取消（%1$ds）		Отмена (%1$dс)
+com.tinnove.visualizationservice:string/dialing	-1	正在呼叫…	正在呼叫…	Вызов…
+com.tinnove.visualizationservice:string/dialog_bind_title	-1	应用关联		Ассоциация приложений
+com.tinnove.visualizationservice:string/dialog_ble_pair_request	-1	蓝牙配对请求		Запрос на сопряжение Bluetooth
+com.tinnove.visualizationservice:string/dialog_ble_pair_text	-1	配对		пара
+com.tinnove.visualizationservice:string/dialog_ble_pair_tips	-1	%1$s 想与您的 “%2$s” 配对,请在手机上确认此验证码,请勿在任何配件上输入此代码		%1$s Для сопряжения с «%2$s» подтвердите этот проверочный код на своем телефоне. Пожалуйста, не вводите этот код для каких-либо аксессуаров.
+com.tinnove.visualizationservice:string/dialog_bluetooth_image_text	-1	蓝牙未连接XDX		Bluetooth не подключенXDX
+com.tinnove.visualizationservice:string/dialog_cancel	-1	取消	Отмена	Отмена
+com.tinnove.visualizationservice:string/dialog_clear	-1	删除		удалить
+com.tinnove.visualizationservice:string/dialog_confirm	-1	确定	Конечно	ОК
+com.tinnove.visualizationservice:string/dialog_confirm	-1	确定	ОК	ОК
+com.tinnove.visualizationservice:string/dialog_connect_phone_link_message	-1	当前未连接任何手机互联，确定前往连接?	В настоящее время нет подключения к мобильному телефону. Вы уверены, что хотите подключиться?	Телефон не подключён к мультимедийной системе. Перейти к подключению?
+com.tinnove.visualizationservice:string/dialog_connect_phone_link_title	-1	连接手车互联	Подключите ручные тележки к Интернету	Подключение телефона
+com.tinnove.visualizationservice:string/dialog_content_anti_pinch	-1	检测到车窗防夹功能已丢失，请将对应车窗手动调节至最高位并保持2秒以上后松手，即可恢复车窗防夹功能。		Если обнаружено, что функция защиты от защемления окна потеряна, вручную установите соответствующее окно в самое верхнее положение и удерживайте его более 2 секунд, прежде чем отпустить. Функцию защиты от защемления окна можно восстановить.
+com.tinnove.visualizationservice:string/dialog_content_anti_pinch_lost	-1	检测到车窗防夹功能已丢失，请将对应车窗手动调节至最高位并保持2秒以上后松手，即可恢复车窗防夹功能。		Если обнаружено, что функция защиты от защемления окна потеряна, вручную установите соответствующее окно в самое верхнее положение и удерживайте его более 2 секунд, прежде чем отпустить. Функцию защиты от защемления окна можно восстановить.
+com.tinnove.visualizationservice:string/dialog_device_name_modify_success_tip	-1	本机名称修改成功	Имя машины было успешно изменено	Имя устройства изменено
+com.tinnove.visualizationservice:string/dialog_disconnect_bluetooth	-1	断开连接		Отключить
+com.tinnove.visualizationservice:string/dialog_disconnect_bluetooth_info	-1	是否断开“%1$s”的连接？	Отключить "[0]"?	Отключить «%1$s»?
+com.tinnove.visualizationservice:string/dialog_edit_device_name	-1	修改本机名称		Изменить имя этой машины
+com.tinnove.visualizationservice:string/dialog_edit_hotspot_password	-1	修改热点密码	Изменить пароль точки доступа	Изменить пароль точки доступа
+com.tinnove.visualizationservice:string/dialog_forget_wlan	-1	取消保存		Отменить сохранение
+com.tinnove.visualizationservice:string/dialog_forget_wlan_tips	-1	是否不再保存“%1$s”的网络？\n取消保存后，再次连接需要输入密码	Вы хотите больше не сохранять сеть «[0]»? \nПосле отмены сохранения вам потребуется ввести пароль для повторного подключения.	Забыть сеть «%1$s»?\nПри следующем подключении потребуется пароль.
+com.tinnove.visualizationservice:string/dialog_hotspot_pas_dialog_message	-1	为保证使用安全，建议您修改默认密码		Для обеспечения безопасного использования рекомендуется изменить пароль по умолчанию.
+com.tinnove.visualizationservice:string/dialog_hotspot_sure	-1	确认修改		Подтвердить изменения
+com.tinnove.visualizationservice:string/dialog_hotspot_warn_tip	-1	温馨提示		Добрые советы
+com.tinnove.visualizationservice:string/dialog_ignore_bluetooth_device	-1	忽略此设备		Игнорировать это устройство
+com.tinnove.visualizationservice:string/dialog_ignore_bluetooth_info	-1	是否忽略“%1$s”蓝牙设备	Игнорировать ли устройства Bluetooth «[0]»	Забыть устройство Bluetooth «%1$s»?
+com.tinnove.visualizationservice:string/dialog_left_after_window	-1	左后窗		левое заднее стекло
+com.tinnove.visualizationservice:string/dialog_left_front_window	-1	左前窗		левое переднее окно
+com.tinnove.visualizationservice:string/dialog_light_out_nop_change_cancel_button	-1	取消(%1$ss)		Отмена(%1$sс)
+com.tinnove.visualizationservice:string/dialog_light_out_nop_change_confirm_button	-1	确认		подтверждать
+com.tinnove.visualizationservice:string/dialog_light_out_nop_change_message	-1	车辆处于行车中，为了您的安全，请确认是否关闭近光灯？		Транспортное средство едет. В целях вашей безопасности подтвердите, следует ли выключать ближний свет фар?
+com.tinnove.visualizationservice:string/dialog_login_title	-1	登录	登录	Вход
+com.tinnove.visualizationservice:string/dialog_name_spaces_tips	-1	名称不能包含空格	Имя не может содержать пробелы	Имя не должно содержать пробелы
+com.tinnove.visualizationservice:string/dialog_nearby_has_charging_pile_message	-1	附近有长安充电桩，是否建立连接？		Рядом находится зарядная куча Чангана. Соединение установлено?
+com.tinnove.visualizationservice:string/dialog_nearby_has_charging_pile_no	-1	否（%1$ds）		Нет(%1$dс)
+com.tinnove.visualizationservice:string/dialog_nearby_has_charging_pile_title	-1	温馨提示		Добрые советы
+com.tinnove.visualizationservice:string/dialog_nearby_has_charging_pile_yes	-1	是		да
+com.tinnove.visualizationservice:string/dialog_password_tip	-1	8-32个字符，字母、数字和特殊字符中两种类型组合		8-32 символа, два типа комбинаций букв, цифр и специальных символов
+com.tinnove.visualizationservice:string/dialog_pwd_beyond_the_limit	-1	密码过长	Пароль слишком длинный	Слишком длинный пароль
+com.tinnove.visualizationservice:string/dialog_pwd_beyond_the_limit_short	-1	密码过短	Пароль слишком короткий	Слишком короткий пароль
+com.tinnove.visualizationservice:string/dialog_right_after_window	-1	右后窗		правое заднее стекло
+com.tinnove.visualizationservice:string/dialog_right_front_window	-1	右前窗		правое переднее окно
+com.tinnove.visualizationservice:string/dialog_tips_keyless_start	-1	请在计时结束前启动车辆\n超时未启动，需联系车主重新授权或远程锁车		Пожалуйста, запустите автомобиль до истечения таймера.\nЕсли автомобиль не заводится по истечении тайм-аута, вам необходимо обратиться к владельцу для повторной авторизации или заблокировать автомобиль удаленно.
+com.tinnove.visualizationservice:string/dialog_title_anti_pinch	-1	温馨提示		Добрые советы
+com.tinnove.visualizationservice:string/dialog_title_keyless_start	-1	已授权无钥匙驾驶车辆		Разрешено управлять автомобилем без ключа
+com.tinnove.visualizationservice:string/dialog_title_thermal_runaway	-1	动力电池故障，请安全停车后立即远离车辆		В случае выхода из строя аккумуляторной батареи немедленно остановите автомобиль и держитесь подальше от него.
+com.tinnove.visualizationservice:string/dialog_tx_tip	-1	请使用微信扫码登录		Пожалуйста, используйте WeChat для сканирования QR-кода для входа в систему.
+com.tinnove.visualizationservice:string/dialog_update_devices_name	-1	1–32个字符，不能为空		1–32 символа, не может быть пустым
+com.tinnove.visualizationservice:string/dialog_wifi_password_title	-1	密码验证错误		Ошибка проверки пароля
+com.tinnove.visualizationservice:string/dialog_wifi_password_title_info	-1	是否再次尝试输入“%1$s”的密码？	Хотите попробовать ввести пароль «[0]» еще раз?	Ещё раз ввести пароль сети «%1$s»?
+com.tinnove.visualizationservice:string/dialog_wireless_charge_content_card_tv	-1	请将卡⽚移除⽆线充电位置		Пожалуйста, извлеките карту из положения беспроводной зарядки.
+com.tinnove.visualizationservice:string/dialog_wireless_charge_content_tv	-1	⽆线充电中，禁⽌洒⽔/禁⽌NFC卡/禁⽌⾦属	Во время беспроводной зарядки не допускается проливание воды, NFC-карт и металла.	Держите площадку сухой. Уберите карты NFC и металлические предметы.
+com.tinnove.visualizationservice:string/dialog_wireless_charge_metal_tv	-1	勿放金属	Не кладите металлические	Без металла
+com.tinnove.visualizationservice:string/dialog_wireless_charge_nfc_tv	-1	勿放NFC卡	Не кладите карту NFC	Без карт NFC
+com.tinnove.visualizationservice:string/dialog_wireless_charge_sure_button	-1	好的(%1$ss)	ОК(%1$sс)	Ок (%1$s с)
+com.tinnove.visualizationservice:string/dialog_wireless_charge_water_tv	-1	请勿洒水	Не разбрызгивайте воду	Без воды
+com.tinnove.visualizationservice:string/differential_lock_text_prompt_enter_special_terrain_mode	-1	请进入特殊地形模式再锁止差速锁		Пожалуйста, войдите в специальный режим местности, а затем заблокируйте блокировку дифференциала.
+com.tinnove.visualizationservice:string/differential_lock_text_prompt_exit_special_terrain_mode	-1	退出特殊地形模式解锁差速锁		Выйдите из специального режима местности, чтобы разблокировать блокировку дифференциала.
+com.tinnove.visualizationservice:string/differential_lock_text_prompt_over_speed_unlock	-1	超速解锁差速锁		Разблокировка блокировки дифференциала при превышении скорости
+com.tinnove.visualizationservice:string/differential_lock_text_prompt_stop_car	-1	请减速停车再锁止差速锁		Пожалуйста, снизьте скорость, чтобы остановиться, а затем заблокируйте блокировку дифференциала.
+com.tinnove.visualizationservice:string/differential_lock_text_prompt_system_error_exit	-1	差速锁系统故障，功能退出		Неисправность системы блокировки дифференциала, функция выходит из строя
+com.tinnove.visualizationservice:string/differential_lock_text_prompt_system_error_stop_car	-1	差速锁系统故障，请立即减速后靠边停车		Система блокировки дифференциала неисправна. Пожалуйста, немедленно снизьте скорость и остановитесь.
+com.tinnove.visualizationservice:string/differential_lock_text_prompt_system_error_unable	-1	差速锁系统故障，无法进行锁止		Система блокировки дифференциала неисправна и не может быть заблокирована.
+com.tinnove.visualizationservice:string/differential_lock_text_prompt_unlock_fail_retry	-1	锁止失败，请稍后再锁止差速锁		Блокировка не удалась, заблокируйте блокировку дифференциала позже.
+com.tinnove.visualizationservice:string/differential_lock_text_prompt_unlock_fail_stop_car	-1	锁止失败，请减速停车后再次锁止差速锁		Блокировка не удалась, снизьте скорость, чтобы остановиться, и снова заблокируйте блокировку дифференциала.
+com.tinnove.visualizationservice:string/differential_lock_text_prompt_unlock_turn_around	-1	原地掉头解锁差速锁		Развернитесь и разблокируйте блокировку дифференциала.
+com.tinnove.visualizationservice:string/disconnect_phone_link	-1	连接Apple CarPlay需断开当前连接设备，是否要跳转至互联设备页面进行断开？		Чтобы подключиться к Apple CarPlay, необходимо отключить подключенное в данный момент устройство. Хотите перейти на страницу подключенного устройства, чтобы отключиться?
+com.tinnove.visualizationservice:string/disconnect_wlan	-1	断开网络连接	Отключиться от сети	Отключиться от сети
+com.tinnove.visualizationservice:string/disconnect_wlan_confirm	-1	是否断开“%1$s”WLAN连接？	Отключить соединение WLAN "[0]"?	Отключиться от сети Wi-Fi «%1$s»?
+com.tinnove.visualizationservice:string/display	-1	显示	показывать	Изображение
+com.tinnove.visualizationservice:string/display_second_display	-1	显示屏	Отображать	Экран
+com.tinnove.visualizationservice:string/display_second_instrument	-1	仪表	метр	Приборная панель
+com.tinnove.visualizationservice:string/do_not	-1	请勿在		Пожалуйста, не
+com.tinnove.visualizationservice:string/door_and_window	-1	门窗	двери и окна	Двери и окна
+com.tinnove.visualizationservice:string/door_and_window_lock	-1	解闭锁	разблокировать	Запирание и отпирание
+com.tinnove.visualizationservice:string/doors_not_closed	-1	车门未关		Дверь машины не закрыта
+com.tinnove.visualizationservice:string/drive_control_suspension_comfort	-1	悬架舒适度	комфорт подвески	Комфорт подвески
+com.tinnove.visualizationservice:string/drive_control_suspension_comfort_normal	-1	标准	标准	Стандартный
+com.tinnove.visualizationservice:string/drive_control_suspension_comfort_soft	-1	舒适	Комфорт	Комфорт
+com.tinnove.visualizationservice:string/drive_control_suspension_comfort_sport	-1	运动	运动	Спорт
+com.tinnove.visualizationservice:string/drive_control_suspension_height	-1	悬架高度	высота подвески	Высота подвески
+com.tinnove.visualizationservice:string/drive_control_suspension_height_auto	-1	自适应	Адаптивный	Адаптивный
+com.tinnove.visualizationservice:string/drive_control_suspension_height_high	-1	高	высокий	Высокий
+com.tinnove.visualizationservice:string/drive_control_suspension_height_low	-1	低	Низкий	Низкий
+com.tinnove.visualizationservice:string/drive_control_suspension_height_middle	-1	中	середина	Средний
+com.tinnove.visualizationservice:string/driving	-1	行驶期间操作		Эксплуатация во время вождения
+com.tinnove.visualizationservice:string/driving_control	-1	驾驶操控	Управление вождением	Управление автомобилем
+com.tinnove.visualizationservice:string/dynamic_ebrake_active	-1	动态驻车功能已启动		Функция динамической парковки активирована
+com.tinnove.visualizationservice:string/dynamometer_mode_enabled	-1	测功机模式已开启		Режим динамометра включен.
+com.tinnove.visualizationservice:string/ebrake_not_released	-1	电子驻车未释放		Электронная парковка не освобождается
+com.tinnove.visualizationservice:string/electric_boot_fault_alarm	-1	电动尾翼系统故障，请检查维修		Электрическая система хвостового крыла неисправна, проверьте и отремонтируйте ее.
+com.tinnove.visualizationservice:string/electric_park_system_fault	-1	电子驻车制动系统故障，请检查维修		Неисправность электронной системы стояночного тормоза, проверьте и отремонтируйте.
+com.tinnove.visualizationservice:string/electric_trailer_hitch_malfunction	-1	电动拖车钩故障		Неисправность электрического буксировочного крюка
+com.tinnove.visualizationservice:string/electric_trailer_hook_anti_pinch_trigger	-1	电动拖车钩防夹触发		Электрическое сцепное устройство для прицепа с защитой от защемления
+com.tinnove.visualizationservice:string/electric_trailer_hook_locking_fault	-1	电动拖车钩锁止故障		Неисправность электроблокировки прицепного устройства
+com.tinnove.visualizationservice:string/electric_trailer_hook_triggers_ice_breaking	-1	电动拖车钩破冰触发		Электрическое сцепное устройство для ледокольного устройства
+com.tinnove.visualizationservice:string/electronic_gear_shift_at_prompt_01	-1	请踩下制动踏板以切换挡位		Пожалуйста, нажмите педаль тормоза, чтобы переключить передачу.
+com.tinnove.visualizationservice:string/electronic_gear_shift_at_prompt_02	-1	请按下解锁按钮以切换挡位		Пожалуйста, нажмите кнопку разблокировки, чтобы переключить передачу
+com.tinnove.visualizationservice:string/electronic_gear_shift_at_prompt_03	-1	请将车辆停稳后再切换挡位		Пожалуйста, остановите автомобиль перед переключением передач.
+com.tinnove.visualizationservice:string/electronic_gear_shift_at_prompt_04	-1	请将换挡杆拨至右侧		Пожалуйста, переместите рычаг переключения передач вправо
+com.tinnove.visualizationservice:string/electronic_gear_shift_at_prompt_05	-1	请将车辆停稳后再切换至P挡		Пожалуйста, остановите автомобиль перед переключением на передачу P.
+com.tinnove.visualizationservice:string/electronic_gear_shift_at_prompt_06	-1	换挡器故障，请检查维修		Неисправность переключателя передач, проверьте и отремонтируйте.
+com.tinnove.visualizationservice:string/electronic_gear_shift_at_prompt_07	-1	P挡故障，请检查维修		Неисправность P-блока, проверьте и отремонтируйте.
+com.tinnove.visualizationservice:string/electronic_gear_shift_at_prompt_08	-1	整车P挡故障		Неисправность передачи P автомобиля
+com.tinnove.visualizationservice:string/electronic_gear_shift_at_prompt_09	-1	请启动发动机以切换至D/R挡		Пожалуйста, запустите двигатель, чтобы переключиться на передачу D/R.
+com.tinnove.visualizationservice:string/electronic_gear_shift_at_prompt_10	-1	请等待发动机启动完成后切换挡位		Пожалуйста, подождите, пока двигатель запустится, а затем переключите передачу.
+com.tinnove.visualizationservice:string/electronic_shifter_dct_01	-1	请将换挡杆拨到右侧后启动发动机		Пожалуйста, переместите рычаг переключения передач вправо и запустите двигатель.
+com.tinnove.visualizationservice:string/electronic_shifter_dct_05	-1	请将换挡杆拨至右侧		Пожалуйста, переместите рычаг переключения передач вправо
+com.tinnove.visualizationservice:string/electronic_shifter_dct_07	-1	整车P挡故障		Неисправность передачи P автомобиля
+com.tinnove.visualizationservice:string/electronic_shifter_dct_08	-1	请等待发动机启动完成后切换挡位		Пожалуйста, подождите, пока двигатель запустится, а затем переключите передачу.
+com.tinnove.visualizationservice:string/electronic_shifter_hybrid_01	-1	请踩下制动踏板以切换挡位		Пожалуйста, нажмите педаль тормоза, чтобы переключить передачу.
+com.tinnove.visualizationservice:string/electronic_shifter_hybrid_02	-1	请按下解锁按钮以切换挡位		Пожалуйста, нажмите кнопку разблокировки, чтобы переключить передачу
+com.tinnove.visualizationservice:string/electronic_shifter_hybrid_03	-1	请将车辆停稳后再切换挡位		Пожалуйста, остановите автомобиль перед переключением передач.
+com.tinnove.visualizationservice:string/electronic_shifter_hybrid_04	-1	请将车辆停稳后再切换至P挡		Пожалуйста, остановите автомобиль перед переключением на передачу P.
+com.tinnove.visualizationservice:string/electronic_shifter_hybrid_05	-1	换挡器故障，请检查维修		Неисправность переключателя передач, проверьте и отремонтируйте.
+com.tinnove.visualizationservice:string/electronic_shifter_hybrid_06	-1	P挡故障，请检查维修		Неисправность P-блока, проверьте и отремонтируйте.
+com.tinnove.visualizationservice:string/electronic_shifter_hybrid_07	-1	请等待车辆启动完成后切换挡位		Пожалуйста, подождите, пока автомобиль заведется, а затем переключите передачу.
+com.tinnove.visualizationservice:string/electronically_controlled_suspension	-1	电控悬架	Электронно-управляемая подвеска	Электронное управление подвеской
+com.tinnove.visualizationservice:string/else_body_setting	-1	其他部件	Другие части	Другие элементы кузова
+com.tinnove.visualizationservice:string/emergency_recording	-1	紧急录制	экстренная запись	Экстренная запись
+com.tinnove.visualizationservice:string/ems_text_prompt_high_pressure_tank_depressurization_unlock_faild	-1	油箱门解锁失败，请检查维修		Не удалось разблокировать дверцу топливного бака, проверьте техническое обслуживание.
+com.tinnove.visualizationservice:string/ems_text_prompt_high_pressure_tank_depressurization_unlock_success	-1	油箱门解锁完成，请加注燃油		Лючок топливного бака разблокирован, залейте топливо.
+com.tinnove.visualizationservice:string/ems_text_prompt_high_pressure_tank_depressurization_waiting	-1	正在解锁油箱门，请等待		Разблокировка дверцы топливного бака, пожалуйста, подождите
+com.tinnove.visualizationservice:string/energy	-1	能量	энергия	Энергия
+com.tinnove.visualizationservice:string/energy_cost_statistic	-1	能耗统计	Статистика энергопотребления	Статистика расхода энергии
+com.tinnove.visualizationservice:string/energy_discharge_tip	-1	仅在交流放电枪连接完好时，才可开启		Его можно включить только при правильном подключении разрядного пистолета переменного тока.
+com.tinnove.visualizationservice:string/energy_preheat_active_message	-1	已为您开启微核高频脉冲加热功能，\n可在车辆中心-能量界面查看详情	Для вас включена функция высокочастотного импульсного нагрева микроядра.\nПодробности можно просмотреть в интерфейсе Vehicle Center-Energy.	Импульсный прогрев батареи включён.\nПодробности: Настройки → Энергия.
+com.tinnove.visualizationservice:string/energy_preheat_active_title	-1	电池温度低	Температура батареи низкая	Холодная батарея
+com.tinnove.visualizationservice:string/energy_preheat_request_message	-1	可能影响驾驶体验，建议开启“电池脉冲加热”，\n开启前，须将挡位置于P挡并松开制动踏板，\n是否确认开启?\n(若取消，可在车辆中心-能量界面重新开启)	Это может повлиять на впечатления от вождения. Рекомендуется включить «Импульсный обогрев батареи».\nПеред его включением необходимо перевести передачу в положение P и отпустить педаль тормоза.\nПодтверждаете ли вы его включение?\n(В случае отмены его можно включить снова в центре автомобиля — интерфейс энергии)	Рекомендуется импульсный прогрев батареи.\nДля включения выберите P и отпустите педаль тормоза.\nПозже: Настройки → Энергия.
+com.tinnove.visualizationservice:string/energy_recovery	-1	能量回收	рекуперация энергии	Рекуперация
+com.tinnove.visualizationservice:string/energy_recovery_strong	-1	强	мощный	Сильная
+com.tinnove.visualizationservice:string/energy_recovery_weak	-1	弱	слабый	Слабая
+com.tinnove.visualizationservice:string/engine_cannot_start_electric_only_prompt	-1	系统通讯异常，仅纯电行驶		Нарушение связи в системе, только чисто электрическое вождение.
+com.tinnove.visualizationservice:string/engine_hood_open	-1	发动机舱盖打开		капот двигателя открыт
+com.tinnove.visualizationservice:string/engine_hood_open_eu	-1	前舱盖开启		Передний люк открыт
+com.tinnove.visualizationservice:string/engine_not_run_30_days	-1	发动机超过 30 天未运行，建议起发动机行驶 3 分钟		Если двигатель не работал более 30 дней, рекомендуется завести двигатель и проехать 3 минуты.
+com.tinnove.visualizationservice:string/engine_not_run_60_days	-1	发动机超过 60 天未运行，已开启 3 分钟热机功能		Двигатель не работал более 60 дней и включена функция 3-минутного прогрева
+com.tinnove.visualizationservice:string/engine_not_run_90_days	-1	发动机超过 90 天未运行，已开启 3 分钟热机功能		Двигатель не работал более 90 дней и включена функция 3-минутного прогрева
+com.tinnove.visualizationservice:string/ensure_turn_signal	-1	请确保拖挂车转向灯正常工作		Убедитесь, что указатели поворота прицепа работают правильно.
+com.tinnove.visualizationservice:string/epb_tips	-1	请先踩下制动踏板	Пожалуйста, сначала нажмите педаль тормоза	Сначала нажмите педаль тормоза
+com.tinnove.visualizationservice:string/error_icon_content_description	-1	错误		Ошибка
+com.tinnove.visualizationservice:string/esp_fault_alarm_off	-1	电子稳定控制功能已关闭		Электронная система стабилизации выключена.
+com.tinnove.visualizationservice:string/esp_fault_alarm_on	-1	电子稳定控制功能已开启		Электронная система стабилизации включена.
+com.tinnove.visualizationservice:string/ev_mode_prohibited_prompt_heating	-1	为保障您的采暖需求，无法进入纯电驱动		Для обеспечения ваших потребностей в отоплении чистый электрический привод недоступен.
+com.tinnove.visualizationservice:string/ev_mode_prohibited_prompt_high_speed	-1	车速过高，无法进入纯电驱动		Скорость автомобиля слишком высока для перехода на чистый электрический привод.
+com.tinnove.visualizationservice:string/ev_mode_prohibited_prompt_low_battery	-1	动力电池电量低，无法进入纯电驱动		Батарея разряжена и не может работать в чистом электрическом приводе.
+com.tinnove.visualizationservice:string/ev_mode_prohibited_prompt_low_battery_temperature	-1	电池温度过低，无法进入纯电驱动		Температура аккумулятора слишком низкая и не может обеспечить чистый электрический привод.
+com.tinnove.visualizationservice:string/ev_mode_prohibited_prompt_low_environment_temperature	-1	环境温度过低，无法进入纯电驱动		Температура окружающей среды слишком низкая, чтобы обеспечить чистый электрический привод.
+com.tinnove.visualizationservice:string/ev_mode_prohibited_prompt_no_conditions	-1	条件不满足，无法进入纯电驱动		Если условия не соблюдены, чистый электропривод невозможен.
+com.tinnove.visualizationservice:string/ev_mode_start_engine_prompt	-1	需求功率大，发动机辅助驱动		Высокие требования к мощности, вспомогательный привод двигателя
+com.tinnove.visualizationservice:string/exit	-1	退出		покидать
+com.tinnove.visualizationservice:string/expand_button_title	-1	高级		передовой
+com.tinnove.visualizationservice:string/expired_digital_key	-1	您的数字钥匙已过期，请尽快归还车辆		Срок действия вашего цифрового ключа истек. Пожалуйста, верните автомобиль как можно скорее.
+com.tinnove.visualizationservice:string/exposed_dropdown_menu_content_description	-1	显示下拉菜单		Показать список
+com.tinnove.visualizationservice:string/fasten_seatbelt	-1	请系安全带		Пожалуйста, пристегните ремень безопасности
+com.tinnove.visualizationservice:string/find_available_carplay_device	-1	该设备的Apple CarPlay可用，确认使用吗？		На этом устройстве доступен Apple CarPlay. Вы уверены, что хотите его использовать?
+com.tinnove.visualizationservice:string/find_available_device_title	-1	发现新的可用设备		Откройте для себя новые доступные устройства
+com.tinnove.visualizationservice:string/first_gear	-1	一档		Первая передача
+com.tinnove.visualizationservice:string/follow_home_enabled	-1	跟随回家功能开启		Функция «Следовать за домом» включена
+com.tinnove.visualizationservice:string/forced_ev_mode	-1	车辆处于强制纯电模式，无法切换驾驶风格		Автомобиль находится в принудительном электрическом режиме и не может переключать стили вождения.
+com.tinnove.visualizationservice:string/four_wheel_driver_fault	-1	四驱系统故障，为您切换到两驱，并检查维修		Если система полного привода выйдет из строя, мы переключим для вас на полный привод и проверим наличие ремонта.
+com.tinnove.visualizationservice:string/four_wheel_driver_over_heat	-1	四驱系统过热，请靠边停车		Система полного привода перегревается, пожалуйста, остановитесь.
+com.tinnove.visualizationservice:string/four_window_control	-1	四窗控制		Управление четырьмя окнами
+com.tinnove.visualizationservice:string/frequent_operation	-1	操作过于频繁，请稍后再试	Операция выполняется слишком часто. Повторите попытку позже.	Слишком частые действия. Повторите попытку позже.
+com.tinnove.visualizationservice:string/fuel_exhausted	-1	燃油已耗尽，请加注燃油		Топливо закончилось, пожалуйста, долейте топливо
+com.tinnove.visualizationservice:string/fuel_powerd_trailer	-1	EPB处于释放状态，按P档按键夹紧EPB		EPB находится в разблокированном состоянии, нажмите кнопку P, чтобы зажать EPB.
+com.tinnove.visualizationservice:string/fuel_tank_cap_open_fail_tip	-1	油箱门解锁完成，请缓慢拧开油箱盖后加油		Лючок топливного бака разблокирован. Пожалуйста, медленно отвинтите крышку топливного бака и заправьте его.
+com.tinnove.visualizationservice:string/fuel_tank_cap_open_success_tip	-1	油箱门解锁完成，请加油		Лючок топливного бака разблокирован, пожалуйста, заправьте его.
+com.tinnove.visualizationservice:string/fully_charge_tip	-1	基于电池健康使用和保养需要，本次充电将满充一次		При условии правильного использования и технического обслуживания аккумулятора этот заряд будет полным.
+com.tinnove.visualizationservice:string/fun_author_again_content	-1	Only if authorization, the function of using this object can be enabled, and the authorization can be modified in System settings - System - Authorization management		Без доступа функции не работают. Измените выбор в «Разрешениях».
+com.tinnove.visualizationservice:string/fun_author_again_content	-1	授权后，使用该对象的功能才能启用，并且授权后可到“车辆中心-系统-授权管理”修改	После авторизации функцию использования объекта можно включить, а после авторизации - изменить в "Автоцентр-Система-Управление авторизацией"	Без доступа функции не работают. Измените выбор в «Разрешениях».
+com.tinnove.visualizationservice:string/fun_author_again_title	-1	Confirm disapproval of all authorizations		Отклонить все запросы?
+com.tinnove.visualizationservice:string/fun_author_again_title	-1	确认不同意所有授权	Подтвердите, что вы не согласны со всеми разрешениями	Отклонить все запросы?
+com.tinnove.visualizationservice:string/fun_author_basic_private_protocol	-1	《Basic privacy agreement》		«Политика конфиденциальности»
+com.tinnove.visualizationservice:string/fun_author_basic_private_protocol	-1	《基础隐私协议》	«Основное соглашение о конфиденциальности»	«Политика конфиденциальности»
+com.tinnove.visualizationservice:string/fun_author_basic_private_protocol_title	-1	Basic privacy agreement		Политика конфиденциальности
+com.tinnove.visualizationservice:string/fun_author_basic_private_protocol_title	-1	基础隐私协议	Основное соглашение о конфиденциальности	Политика конфиденциальности
+com.tinnove.visualizationservice:string/fun_author_cam	-1	Camera		Камера
+com.tinnove.visualizationservice:string/fun_author_cam	-1	摄像头	Камера	Камера
+com.tinnove.visualizationservice:string/fun_author_expired_title	-1	Authorization expired, please reauthorization		Срок разрешений истёк
+com.tinnove.visualizationservice:string/fun_author_expired_title	-1	授权已过期，请重新授权	Срок действия авторизации истек, пожалуйста, авторизуйте ее повторно.	Срок разрешений истёк
+com.tinnove.visualizationservice:string/fun_author_i_know	-1	I know		Понятно
+com.tinnove.visualizationservice:string/fun_author_i_know	-1	知道了	знал	Понятно
+com.tinnove.visualizationservice:string/fun_author_location	-1	Position		Геолокация
+com.tinnove.visualizationservice:string/fun_author_location	-1	位置	Расположение	Геолокация
+com.tinnove.visualizationservice:string/fun_author_look_protocol	-1	The authorization can be modified in System settings - System - Authorization management after authorization, \nfor more information, you can read:		Разрешения можно изменить в настройках автомобиля. Подробнее: 
+com.tinnove.visualizationservice:string/fun_author_look_protocol	-1	授权后可到“车辆中心-系统-授权管理”修改，了解更多可阅读	После авторизации вы можете перейти в «Автомобильный центр-Система-Управление авторизацией», чтобы изменить его. Для получения дополнительной информации вы можете прочитать	Разрешения можно изменить в настройках автомобиля. Подробнее: 
+com.tinnove.visualizationservice:string/fun_author_mic	-1	Mic		Микрофон
+com.tinnove.visualizationservice:string/fun_author_mic	-1	麦克风	микрофон	Микрофон
+com.tinnove.visualizationservice:string/fun_author_not	-1	Disagree		Отказать
+com.tinnove.visualizationservice:string/fun_author_not	-1	不同意授权	Не согласен с авторизацией	Отказать
+com.tinnove.visualizationservice:string/fun_author_object	-1	Authorization object		Доступ
+com.tinnove.visualizationservice:string/fun_author_object	-1	授权对象	Объект авторизации	Доступ
+com.tinnove.visualizationservice:string/fun_author_ok	-1	Agree		Разрешить
+com.tinnove.visualizationservice:string/fun_author_ok	-1	同意授权	Согласен на авторизацию	Разрешить
+com.tinnove.visualizationservice:string/fun_author_ok_and_open	-1	Agree and open		Разрешить\nи включить
+com.tinnove.visualizationservice:string/fun_author_ok_and_open	-1	同意授权并开启	Согласитесь на авторизацию и откройте	Разрешить\nи включить
+com.tinnove.visualizationservice:string/fun_author_save_setting_tip_common	-1	After clicking save, the validity period of all authorized objects will be recalculated		После сохранения сроки всех действующих разрешений начнут отсчитываться заново.
+com.tinnove.visualizationservice:string/fun_author_save_setting_tip_common	-1	点击保存后，所有已授权对象有效期重新计算	После нажатия кнопки Сохранить срок действия всех авторизованных объектов будет пересчитан.	После сохранения сроки всех действующих разрешений начнут отсчитываться заново.
+com.tinnove.visualizationservice:string/fun_author_save_setting_tip_date	-1	The authorization is valid until		Доступ действует до 
+com.tinnove.visualizationservice:string/fun_author_save_setting_tip_date	-1	授权有效期至	Разрешение действительно до	Доступ действует до 
+com.tinnove.visualizationservice:string/fun_author_save_setting_tip_single	-1	next power on		следующего запуска
+com.tinnove.visualizationservice:string/fun_author_save_setting_tip_single	-1	下次上电前	Перед включением в следующий раз	следующего запуска
+com.tinnove.visualizationservice:string/fun_author_single_content	-1	According to the requirements of national data security regulations and the protection of your privacy, you need to authorize the %s to enable the %s function		Для функции «%2$s» нужны разрешения: %1$s. Это требование закона о защите данных.
+com.tinnove.visualizationservice:string/fun_author_single_content	-1	应国家数据安全法规的要求以及对您隐私的保护，需要授权%s才能启用%s功能	В соответствии с национальными правилами безопасности данных и для защиты вашей конфиденциальности для включения функции [1] требуется авторизация [0].	Для функции «%2$s» нужны разрешения: %1$s. Это требование закона о защите данных.
+com.tinnove.visualizationservice:string/fun_author_sub_title	-1	According to the requirements of national data security regulations and the protection of your privacy, you need to authorize the following objects; After authorization, the function of using this object can be enabled		Выберите разрешения для нужных функций. Это требование законодательства о защите данных и конфиденциальности.
+com.tinnove.visualizationservice:string/fun_author_sub_title	-1	应国家数据安全法规的要求以及对您隐私的保护，需要对以下对象授权；授权后，使用该对象的功能才能启用	В соответствии с требованиями национальных правил безопасности данных и для защиты вашей конфиденциальности необходимо авторизовать следующие объекты: только после авторизации можно включить функции объектов.	Выберите разрешения для нужных функций. Это требование законодательства о защите данных и конфиденциальности.
+com.tinnove.visualizationservice:string/fun_author_time_limit	-1	Validity of authorization		Срок
+com.tinnove.visualizationservice:string/fun_author_time_limit	-1	授权有效期	Срок действия авторизации	Срок
+com.tinnove.visualizationservice:string/fun_author_time_limit_will_be_update	-1	After the authorization is approved, other functions using the object can be enabled, and the validity period of all authorized objects will be recalculated		Доступ получат и другие функции, которым нужно это разрешение. Сроки всех действующих разрешений начнут отсчитываться заново.
+com.tinnove.visualizationservice:string/fun_author_time_limit_will_be_update	-1	同意授权后，使用该对象的其他功能可启用，且所有已授权对象有效期重新计算	После согласия на авторизацию можно включить другие функции, использующие объект, а срок действия всех авторизованных объектов будет пересчитан.	Доступ получат и другие функции, которым нужно это разрешение. Сроки всех действующих разрешений начнут отсчитываться заново.
+com.tinnove.visualizationservice:string/fun_author_title	-1	Authorization management		Разрешения
+com.tinnove.visualizationservice:string/fun_author_title	-1	授权管理	Управление авторизацией	Разрешения
+com.tinnove.visualizationservice:string/fun_author_toast_nothing_checked	-1	Please select at least 1 authorization object		Выберите хотя бы одно разрешение.
+com.tinnove.visualizationservice:string/fun_author_toast_nothing_checked	-1	请至少选择1个授权对象	Пожалуйста, выберите хотя бы 1 объект авторизации	Выберите хотя бы одно разрешение.
+com.tinnove.visualizationservice:string/funcid	-1	功能ID		ID функции
+com.tinnove.visualizationservice:string/go_look	-1	去查看	Иди проверь	Подробнее
+com.tinnove.visualizationservice:string/go_look_count_down_seconds	-1	查看(%1$ss)	Просмотр(%1$sс)	Подробнее (%1$s с)
+com.tinnove.visualizationservice:string/go_open	-1	去开启	открыть	Включить
+com.tinnove.visualizationservice:string/go_set_up	-1	去设置		Перейти в настройки
+com.tinnove.visualizationservice:string/goto_bluetooth_setting	-1	去设置	Перейти в настройки	Открыть настройки
+com.tinnove.visualizationservice:string/gpf_alarm_status	-1	GPF达到限值，请检查维护		GPF достигает предела, пожалуйста, проверьте и поддерживайте
+com.tinnove.visualizationservice:string/guidance_notify_notagin	-1	不再提醒	Больше не напоминать	Не напоминать
+com.tinnove.visualizationservice:string/guidance_tip_answer	-1	接听	接听	Ответить
+com.tinnove.visualizationservice:string/guidance_tip_hangup	-1	挂断	挂断	Завершить
+com.tinnove.visualizationservice:string/guidance_tip_know	-1	知道了（%ds）	Понятно (%dс)	Понятно (%d с)
+com.tinnove.visualizationservice:string/guidance_tip_title	-1	使用方向盘按键进行快捷操作	Быстрые действия — кнопками на руле.	Быстрые действия — кнопками на руле.
+com.tinnove.visualizationservice:string/guidance_tip_title	-1	使用方向盘按键进行快捷操作	Используйте кнопки рулевого колеса для быстрого доступа к операциям.	Быстрые действия — кнопками на руле.
+com.tinnove.visualizationservice:string/headrest_kong_tips	-1	为保证K歌体验，已自动关闭头枕模式		Чтобы обеспечить удовольствие от караоке, режим подголовника автоматически отключается.
+com.tinnove.visualizationservice:string/heat_error_tip	-1	休眠时间储存失败，电池保温功能开启失败		Не удалось сохранить время сна, не удалось включить функцию подогрева аккумулятора.
+com.tinnove.visualizationservice:string/high_pressure_tank_fueling_prompt_park	-1	请将车辆静止后进行加油		Пожалуйста, остановите автомобиль перед заправкой
+com.tinnove.visualizationservice:string/high_pressure_tank_fueling_prompt_shut_down	-1	请熄火后进行加油		Пожалуйста, выключите пламя перед заправкой
+com.tinnove.visualizationservice:string/high_pressure_tank_fueling_prompt_stop_charging	-1	请停止充电后进行加油		Пожалуйста, прекратите зарядку перед заправкой
+com.tinnove.visualizationservice:string/high_pressure_tank_fueling_prompt_unlock	-1	油箱门解锁失败，请检查维修		Не удалось разблокировать дверцу топливного бака, проверьте техническое обслуживание.
+com.tinnove.visualizationservice:string/high_speed_ebrake	-1	车速过高，请保持车辆静止后使用 EPB		Скорость автомобиля слишком высока, перед использованием EPB держите автомобиль неподвижным.
+com.tinnove.visualizationservice:string/high_voltage_system_fault	-1	高压系统故障，请联系专业人员检修		Сбой в системе высокого напряжения, обратитесь к профессионалам для ремонта.
+com.tinnove.visualizationservice:string/high_water_temperature_alarm	-1	水温偏高		Температура воды высокая
+com.tinnove.visualizationservice:string/http_init_error	-1	网络初始化失败		Инициализация сети не удалась
+com.tinnove.visualizationservice:string/hud_height_adaptive_regulation_alarm	-1	HUD高度自适应调节中		Адаптивная регулировка высоты HUD
+com.tinnove.visualizationservice:string/icon_content_description	-1	对话框图标		Значок
+com.tinnove.visualizationservice:string/idd	-1	能量	энергия	Энергия
+com.tinnove.visualizationservice:string/idd_energy_save_mode_enter_confirm_count_down_negative	-1	取消（%1$ss）		Отмена (%1$sс)
+com.tinnove.visualizationservice:string/idd_energy_save_mode_enter_confirm_positive	-1	确认开启	Подтвердите открытие	Подтвердить включение
+com.tinnove.visualizationservice:string/idd_energy_save_mode_enter_content_1	-1	1.推荐限速 80km/h；		1. Рекомендуемое ограничение скорости — 80 км/ч;
+com.tinnove.visualizationservice:string/idd_energy_save_mode_enter_content_2	-1	1.部分功能如辅助驾驶、行车记录仪、全景影像、空调等使用受限，车内监控、语音等将无法使用；		1. Использование некоторых функций, таких как помощь при вождении, записывающие устройства, панорамные изображения, кондиционер и т. д., ограничено, а мониторинг в автомобиле, голосовая связь и т. д. не будут доступны;
+com.tinnove.visualizationservice:string/idd_energy_save_mode_enter_content_3	-1	2.退出超级省电模式，重启相关系统需要一定时间，请耐心等待。		2. Выход из режима сверхэнергосбережения потребует некоторого времени для перезапуска соответствующих систем, поэтому подождите терпеливо.
+com.tinnove.visualizationservice:string/idd_energy_save_mode_enter_desc	-1	开启超级省电模式后，车辆将以最低能耗行驶：	После включения режима суперэнергосбережения автомобиль будет двигаться с наименьшим потреблением энергии:	Максимальное энергосбережение снижает расход энергии:
+com.tinnove.visualizationservice:string/idd_energy_save_mode_enter_failed_toast	-1	超级省电模式开启失败		Не удалось включить режим суперэнергосбережения.
+com.tinnove.visualizationservice:string/idd_energy_save_mode_enter_progress_tittle	-1	超级省电模式开启中	Режим суперэнергосбережения включен	Включение максимального энергосбережения
+com.tinnove.visualizationservice:string/idd_energy_save_mode_enter_snackbar_msg	-1	电池电量低，建议开启\n超级省电模式		Батарея разряжена, рекомендуется включить режим суперэнергосбережения.
+com.tinnove.visualizationservice:string/idd_energy_save_mode_enter_snackbar_negative	-1	取消(%1$sS)		Отмена(%1$sС)
+com.tinnove.visualizationservice:string/idd_energy_save_mode_enter_snackbar_positive	-1	开启		включать
+com.tinnove.visualizationservice:string/idd_energy_save_mode_enter_success_toast	-1	超级省电模式开启成功		Режим суперэнергосбережения успешно включен
+com.tinnove.visualizationservice:string/idd_energy_save_mode_enter_title	-1	确定开启超级省电模式吗?	Вы уверены, что хотите включить режим суперэнергосбережения?	Включить максимальное энергосбережение?
+com.tinnove.visualizationservice:string/idd_energy_save_mode_exit_confirm_msg	-1	退出超级省电模式，重启相关系统需要一定时间，请耐心等待		Выход из режима сверхэнергосбережения и перезапуск связанных систем займут некоторое время, пожалуйста, подождите терпеливо.
+com.tinnove.visualizationservice:string/idd_energy_save_mode_exit_confirm_negative	-1	取消（%1$ds）	Отмена (%1$dс)	Отмена (%1$d с)
+com.tinnove.visualizationservice:string/idd_energy_save_mode_exit_confirm_positive	-1	确认退出	Подтвердите выход	Подтвердить выход
+com.tinnove.visualizationservice:string/idd_energy_save_mode_exit_confirm_title	-1	确定退出超级省电模式吗?	Вы уверены, что хотите выйти из режима суперэнергосбережения?	Выйти из максимального энергосбережения?
+com.tinnove.visualizationservice:string/idd_energy_save_mode_exit_failed_toast	-1	超级省电模式退出失败	Не удалось выйти из режима суперэнергосбережения.	Не удалось выйти из максимального энергосбережения
+com.tinnove.visualizationservice:string/idd_energy_save_mode_exit_progress_tittle	-1	超级省电模式退出中	Выход из режима суперэнергосбережения	Выход из максимального энергосбережения
+com.tinnove.visualizationservice:string/idd_energy_save_mode_exit_success_toast	-1	超级省电模式退出成功	Успешно завершен выход из режима суперэнергосбережения	Максимальное энергосбережение выключено
+com.tinnove.visualizationservice:string/idd_energy_save_mode_function_disable_with_ads_toast	-1	已开启超级省电模式，该功能不可用	已开启超级省电模式，该功能不可用	В режиме максимального энергосбережения эта функция недоступна.
+com.tinnove.visualizationservice:string/idd_energy_save_mode_plz_exit_ads_first_toast	-1	请先退出辅助驾驶	Пожалуйста, сначала выйдите из системы помощи при вождении	Сначала выйдите из помощи водителю
+com.tinnove.visualizationservice:string/idd_energy_save_mode_retry_after_acc_on_toast	-1	请上电后重试	Пожалуйста, включите питание и повторите попытку.	Включите питание и повторите попытку
+com.tinnove.visualizationservice:string/idd_energy_save_mode_retry_after_exit_ads_toast	-1	辅助驾驶功能已激活，请退出后使用		Функция помощи при вождении активирована. Перед ее использованием выйдите из системы.
+com.tinnove.visualizationservice:string/idd_energy_save_mode_scene_content	-1	超级省电模式		Режим суперэнергосбережения
+com.tinnove.visualizationservice:string/idle_start_stop	-1	启停系统已退出，请手动点火		Система старт-стоп вышла из строя, зажгите вручную.
+com.tinnove.visualizationservice:string/in_vehicle_220v_high_power_discharge	-1	充电枪插入中，放电条件不满足		Зарядный пистолет вставлен, а условия разряда не соблюдены.
+com.tinnove.visualizationservice:string/incoming_hint_call	-1	来电…		Входящий звонок…
+com.tinnove.visualizationservice:string/indirect_tire_pressure_system_alarm_pressure_low	-1	胎压不足 请维修后校准并重置		Недостаточное давление в шинах. Пожалуйста, откалибруйте и сбросьте настройки после ремонта.
+com.tinnove.visualizationservice:string/indirect_tire_pressure_system_alarm_system_error	-1	胎压监测系统故障，请检查维修		Неисправность системы контроля давления в шинах, проверьте и отремонтируйте.
+com.tinnove.visualizationservice:string/input_edt_tips	-1	请输入内容	Пожалуйста, введите содержание	Введите текст
+com.tinnove.visualizationservice:string/input_edt_voice_age	-1	年龄	возраст	Возраст
+com.tinnove.visualizationservice:string/input_edt_voice_name	-1	声纹名称	Имя голосового отпечатка	Название голосового профиля
+com.tinnove.visualizationservice:string/input_edt_voice_sex	-1	性别	пол	Пол
+com.tinnove.visualizationservice:string/input_not_set	-1	未设置	не установлено	Не задано
+com.tinnove.visualizationservice:string/input_wlan_password_tip	-1	请输入WLAN密码	Пожалуйста, введите пароль WLAN	Введите пароль Wi-Fi
+com.tinnove.visualizationservice:string/inside_lighting	-1	车内	внутри машины	В салоне
+com.tinnove.visualizationservice:string/insufficient_driving_capability	-1	整车驱动能力不足，请检查维修		Проходимость автомобиля недостаточна, проверьте и отремонтируйте.
+com.tinnove.visualizationservice:string/intelligent_driving	-1	智驾	Умное вождение	Ассистенты вождения
+com.tinnove.visualizationservice:string/intelligent_driving_driving	-1	行车辅助	Помощь при вождении	Помощь при вождении
+com.tinnove.visualizationservice:string/intelligent_driving_security	-1	安全辅助	помощь в обеспечении безопасности	Активная безопасность
+com.tinnove.visualizationservice:string/intelligent_park	-1	泊车	泊车	Парковка
+com.tinnove.visualizationservice:string/item_view_role_description	-1	标签页		Вкладка
+com.tinnove.visualizationservice:string/journey	-1	行程	путешествие	Поездки
+com.tinnove.visualizationservice:string/json_error	-1	json解析失败		анализ json не удался
+com.tinnove.visualizationservice:string/key_battery_low_alarm	-1	钥匙电量低，请更换电池		Батарея ключа разряжена, замените батарею.
+com.tinnove.visualizationservice:string/key_inside_locked	-1	钥匙在车内		Ключ в машине
+com.tinnove.visualizationservice:string/key_not_detected	-1	未检测到钥匙		Ключ не обнаружен
+com.tinnove.visualizationservice:string/keyless_system_fault	-1	无钥匙系统故障，请检查维修		Сбой системы бесключевого доступа, проверьте и отремонтируйте.
+com.tinnove.visualizationservice:string/lane_support	-1	行车辅助	Помощь при вождении	Помощь при вождении
+com.tinnove.visualizationservice:string/launch_control_prompt_activaed	-1	弹射起步已激活		Запуск катапультирования активирован
+com.tinnove.visualizationservice:string/launch_control_prompt_activate_fail	-1	未按提示操作，弹射起步激活失败		Несоблюдение подсказок и активация запуска катапультирования не удалась.
+com.tinnove.visualizationservice:string/launch_control_prompt_dnot_use	-1	车辆存在故障，请勿使用弹射起步		В автомобиле возникла неисправность, не используйте выброс для запуска.
+com.tinnove.visualizationservice:string/launch_control_prompt_has_conditions	-1	车辆状态满足条件，请按操作步骤激活弹射起步		Статус автомобиля соответствует условиям, следуйте инструкциям, чтобы активировать запуск катапультирования.
+com.tinnove.visualizationservice:string/launch_control_prompt_system_close	-1	车身稳定控制系统（ESC）已关闭		Система стабилизации (ESC) выключена.
+com.tinnove.visualizationservice:string/left_front_tire_leak_caution	-1	左前轮胎漏气，请谨慎驾驶至维修点处理		Левая передняя шина течет. Пожалуйста, осторожно доезжайте до ремонтной станции для ремонта.
+com.tinnove.visualizationservice:string/left_front_tire_leak_change	-1	左前轮胎漏气，请更换备胎		Левое переднее колесо протекает, замените запасное колесо.
+com.tinnove.visualizationservice:string/left_front_tire_leak_check	-1	左前轮胎漏气，请检查轮胎		Левое переднее колесо протекает, проверьте шину.
+com.tinnove.visualizationservice:string/left_front_tire_leak_pull_over_change	-1	左前轮胎漏气，请靠边停车，更换备胎！		Левое переднее колесо протекает, остановитесь и замените запасное колесо!
+com.tinnove.visualizationservice:string/left_front_tire_leak_pull_over_check	-1	左前轮胎漏气，请靠边停车，检查轮胎！		Левое переднее колесо протекает, пожалуйста, остановитесь и проверьте колесо!
+com.tinnove.visualizationservice:string/left_rear_tire_leak_caution	-1	左后轮胎漏气，请谨慎驾驶至维修点处理		Левое заднее колесо потекло. Пожалуйста, осторожно доезжайте до ремонтной станции для ремонта.
+com.tinnove.visualizationservice:string/left_rear_tire_leak_change	-1	左后轮胎漏气，请更换备胎		Левое заднее колесо протекает, замените запасное колесо.
+com.tinnove.visualizationservice:string/left_rear_tire_leak_check	-1	左后轮胎漏气，请检查轮胎		Левое заднее колесо протекает, проверьте шину.
+com.tinnove.visualizationservice:string/left_rear_tire_leak_pull_over_change	-1	左后轮胎漏气，请靠边停车，更换备胎！		Левое заднее колесо протекает, остановитесь и замените запасное колесо!
+com.tinnove.visualizationservice:string/left_rear_tire_leak_pull_over_check	-1	左后轮胎漏气，请靠边停车，检查轮胎！		Левое заднее колесо протекает, пожалуйста, остановитесь и проверьте колесо!
+com.tinnove.visualizationservice:string/left_rearview_mirror	-1	左后视镜		левое зеркало заднего вида
+com.tinnove.visualizationservice:string/left_turn_signal_malfunction_status	-1	拖挂车左转向灯故障		Неисправность левого поворотника прицепа
+com.tinnove.visualizationservice:string/light	-1	灯光	свет	Освещение
+com.tinnove.visualizationservice:string/lighting_tab_atmosphere_light	-1	氛围灯	Окружающий свет	Контурная подсветка
+com.tinnove.visualizationservice:string/lighting_tab_car_light	-1	车灯	фары автомобиля	Наружное освещение
+com.tinnove.visualizationservice:string/load_fail_tip	-1	加载失败		Загрузка не удалась
+com.tinnove.visualizationservice:string/location_memory_invalid	-1	未能识别车辆位置，需手动点击“立即充电”开关启动充电		Если местоположение автомобиля невозможно определить, вам необходимо вручную нажать переключатель «Зарядить сейчас», чтобы начать зарядку.
+com.tinnove.visualizationservice:string/login_success	-1	登录成功		Вход успешен
+com.tinnove.visualizationservice:string/logout	-1	退出登录		Выйти
+com.tinnove.visualizationservice:string/logout_dlg_text	-1	退出登录后，腾讯生态系统服务也会同步退出		После выхода из системы одновременно будут отключены экосистемные сервисы Tencent.
+com.tinnove.visualizationservice:string/long_press_shutdown_switch_alarm	-1	如需熄火，请长按熄火开关5s		Если вам нужно выключить пламя, нажмите и удерживайте переключатель пламени в течение 5 секунд.
+com.tinnove.visualizationservice:string/low_batter_open_engine_message	-1	您的爱车电量较低， \n即将启动发动机用于对外放电，请确保车辆通风透气。		Аккумулятор вашего автомобиля разряжен.\nДвигатель собирается запуститься из-за внешнего разряда. Пожалуйста, убедитесь, что автомобиль проветривается.
+com.tinnove.visualizationservice:string/low_batter_stop_discharge_message	-1	电池电量低于放电限值，即将停止对外放电，请及时充电。		Уровень заряда батареи ниже предела разрядки, поэтому внешний разряд будет остановлен. Пожалуйста, заряжайте его вовремя.
+com.tinnove.visualizationservice:string/low_battery_charge_prompt	-1	低压供电系统异常，请立即维修		Система электропитания низкого напряжения неисправна, немедленно отремонтируйте ее.
+com.tinnove.visualizationservice:string/low_digital_key_time_15	-1	您的数字钥匙剩余使用时间不足15分钟		У вашего цифрового ключа осталось менее 15 минут.
+com.tinnove.visualizationservice:string/low_digital_key_time_30	-1	您的数字钥匙剩余使用时间不足30分钟		У вашего цифрового ключа осталось менее 30 минут.
+com.tinnove.visualizationservice:string/low_dte_message	-1	当前综合续航里程较低，\n即将停止对外放电，请及时补充燃油或充电。		Текущий полный запас хода низкий,\nit остановит внешний разряд. Пожалуйста, своевременно пополняйте или заряжайте топливо.
+com.tinnove.visualizationservice:string/low_speed_clew_tone	-1	低速提示音	Звуковой сигнал низкой скорости	Звук на малой скорости
+com.tinnove.visualizationservice:string/low_speed_close_tip	-1	低速提示音已关闭		Звук низкой скорости отключен.
+com.tinnove.visualizationservice:string/low_speed_cruising_off_road_creep_exit_p	-1	请退出P挡		Пожалуйста, выйдите из P-передачи.
+com.tinnove.visualizationservice:string/low_speed_cruising_off_road_creep_no_conditions	-1	不满足蠕行开启条件		Условия медленного открывания не соблюдены
+com.tinnove.visualizationservice:string/low_speed_open_tip	-1	低速提示音已开启		Включен звуковой сигнал низкой скорости.
+com.tinnove.visualizationservice:string/low_tire_pressure	-1	胎压较低，请充气		Давление в шинах низкое, пожалуйста, подкачайте.
+com.tinnove.visualizationservice:string/main_drive_location_title	-1	主驾位置		Водительское положение
+com.tinnove.visualizationservice:string/main_seat	-1	主驾座椅	Водительское сиденье	Сиденье водителя
+com.tinnove.visualizationservice:string/main_zero_seat	-1	主驾零重力座椅	Сиденье водителя с невесомостью	Невесомость: водитель
+com.tinnove.visualizationservice:string/material_timepicker_am	-1	上午		Утро
+com.tinnove.visualizationservice:string/material_timepicker_hour	-1	小时		Час
+com.tinnove.visualizationservice:string/material_timepicker_minute	-1	分钟		минута
+com.tinnove.visualizationservice:string/material_timepicker_pm	-1	下午		День
+com.tinnove.visualizationservice:string/material_timepicker_select_time	-1	选择时间		Выберите время
+com.tinnove.visualizationservice:string/mechanical_parking_break_alarm	-1	手刹未松		Ручник не отпущен
+com.tinnove.visualizationservice:string/mirror_fold	-1	后视镜折叠	складное зеркало заднего вида	Сложить зеркала
+com.tinnove.visualizationservice:string/mm_qrcode_bind_text	-1	微信扫码绑定腾讯生态账号		Отсканируйте QR-код WeChat, чтобы привязать экологическую учетную запись Tencent.
+com.tinnove.visualizationservice:string/mm_qrcode_bind_tips	-1	绑定时需提供当前登录车机账号的短信验证码		При привязке необходимо предоставить СМС-код подтверждения текущего зарегистрированного аккаунта автомобиля и машины.
+com.tinnove.visualizationservice:string/mm_qrcode_refresh_text	-1	微信扫码更新腾讯生态账号		Отсканируйте QR-код в WeChat, чтобы обновить экологический аккаунт Tencent.
+com.tinnove.visualizationservice:string/mm_qrcode_text	-1	微信扫码登录腾讯生态账号		Отсканируйте QR-код WeChat, чтобы войти в свою экологическую учетную запись Tencent.
+com.tinnove.visualizationservice:string/mm_qrcode_title_text	-1	微信扫码登录		Скан-код WeChat для входа в систему
+com.tinnove.visualizationservice:string/mm_qrcode_tx_title_text	-1	桐行车主扫码登录		Владельцы автомобилей Тонхан сканируют QR-код, чтобы войти в систему
+com.tinnove.visualizationservice:string/mobile_and_wifi_traffic	-1	当前应用网络权限关闭，是否开启权限		Сетевое разрешение текущего приложения закрыто. Вы хотите включить разрешение?
+com.tinnove.visualizationservice:string/mobile_data_traffic	-1	当前应用移动网络权限关闭，是否开启权限		Разрешение мобильной сети текущего приложения закрыто. Вы хотите включить разрешение?
+com.tinnove.visualizationservice:string/motion_sickness_relief_drivr_mode_text_info	-1	晕车舒缓已开启，暂无法切换		Облегчение укачивания включено и в данный момент не может быть переключено.
+com.tinnove.visualizationservice:string/mtrl_picker_save	-1	保存		сохранять
+com.tinnove.visualizationservice:string/mtrl_picker_text_input_day_abbr	-1	日		Вс
+com.tinnove.visualizationservice:string/mtrl_picker_text_input_month_abbr	-1	月		луна
+com.tinnove.visualizationservice:string/mtrl_picker_text_input_year_abbr	-1	年		Год
+com.tinnove.visualizationservice:string/name_beyond_the_limit	-1	名称过长	Имя слишком длинное	Слишком длинное название.
+com.tinnove.visualizationservice:string/nav_app_bar_navigate_up_description	-1	转到上一层级		Перейти на предыдущий уровень
+com.tinnove.visualizationservice:string/nav_app_bar_open_drawer_description	-1	打开抽屉式导航栏		Откройте панель навигации
+com.tinnove.visualizationservice:string/net_return_error	-1	网络接口返回错误		Сетевой интерфейс возвращает ошибку
+com.tinnove.visualizationservice:string/network	-1	网络	сеть	Сеть
+com.tinnove.visualizationservice:string/no_custom_content	-1	无自定义内容	Нет пользовательского контента	Нет своего содержимого
+com.tinnove.visualizationservice:string/no_more_reminders	-1	不再提醒	Больше не напоминать	Не напоминать
+com.tinnove.visualizationservice:string/no_network	-1	网络断开		Сеть отключена
+com.tinnove.visualizationservice:string/no_network_error	-1	无网，请检查网络连接		Нет сети, проверьте сетевое соединение
+com.tinnove.visualizationservice:string/not_full_message	-1	动力电池长时间未充满，\n建议您定期充满以确保电池处于最优状态	Батарея давно не заряжалась полностью.\nДля поддержания её состояния регулярно выполняйте полную зарядку.	Тяговая батарея давно не заряжалась полностью.\nДля поддержания её состояния периодически заряжайте её до 100 процентов на медленной зарядке.
+com.tinnove.visualizationservice:string/not_full_message	-1	动力电池长时间未充满，\n建议您定期充满以确保电池处于最优状态	Силовая батарея не заряжалась полностью в течение длительного времени.\nРекомендуется регулярно заряжать ее, чтобы обеспечить оптимальное состояние батареи.	Тяговая батарея давно не заряжалась полностью.\nДля поддержания её состояния периодически заряжайте её до 100 процентов на медленной зарядке.
+com.tinnove.visualizationservice:string/not_set	-1	未设置		не установлено
+com.tinnove.visualizationservice:string/obd_fault_bms	-1	OBD故障指示灯点亮，请检查电池管理系统BMS		Горит индикатор неисправности OBD, проверьте систему управления аккумулятором BMS.
+com.tinnove.visualizationservice:string/obd_fault_dcdc	-1	OBD故障指示灯点亮，请检查 DCDC系统		Горит индикатор неисправности OBD, проверьте систему DCDC.
+com.tinnove.visualizationservice:string/obd_fault_ems	-1	OBD故障指示灯点亮，请检查发动机管理系统EMS		Горит индикатор неисправности OBD, проверьте систему управления двигателем EMS.
+com.tinnove.visualizationservice:string/obd_fault_epbi_ibcu	-1	OBD故障指示灯点亮，请检查 EPBi/IBCU		Горит индикатор неисправности OBD, проверьте EPBi/IBCU.
+com.tinnove.visualizationservice:string/obd_fault_obc	-1	OBD故障指示灯点亮，请检查充电机系统 OBC		Горит индикатор неисправности OBD, проверьте систему зарядного устройства OBC.
+com.tinnove.visualizationservice:string/obd_fault_pcu_pdci	-1	OBD故障指示灯点亮，请检查动力总成控制系统PCU/PDCU		Горит индикатор неисправности OBD, проверьте систему управления трансмиссией PCU/PDCU.
+com.tinnove.visualizationservice:string/obd_fault_peu	-1	OBD故障指示灯点亮，请检查电机控制系统 PEU		Горит индикатор неисправности OBD, проверьте систему управления двигателем PEU.
+com.tinnove.visualizationservice:string/obd_fault_rmipu	-1	BD故障指示灯，请检查电驱系统 RMIPU		Индикатор неисправности BD, проверьте систему электропривода RMIPU.
+com.tinnove.visualizationservice:string/obd_fault_tcu	-1	OBD故障指示灯点亮，请检查变速器控制系统TCU		Горит индикатор неисправности OBD, проверьте систему управления коробкой передач TCU.
+com.tinnove.visualizationservice:string/obd_fault_tms	-1	OBD故障指示灯点亮，请检查热管理系统TMS		Горит индикатор неисправности OBD, проверьте систему терморегулирования TMS.
+com.tinnove.visualizationservice:string/oil_pressure_anomaly	-1	机油压力异常		Ненормальное давление масла
+com.tinnove.visualizationservice:string/ok	-1	好的	ХОРОШО	Ок
+com.tinnove.visualizationservice:string/ok	-1	确定		Конечно
+com.tinnove.visualizationservice:string/one_month	-1	1 month		1 мес.
+com.tinnove.visualizationservice:string/one_month	-1	1个月	1 месяц	1 мес.
+com.tinnove.visualizationservice:string/one_year	-1	1 year		1 год
+com.tinnove.visualizationservice:string/one_year	-1	1年	1 год	1 год
+com.tinnove.visualizationservice:string/open_back_door	-1	请先解锁车辆，再打开后背门		Сначала разблокируйте автомобиль, а затем откройте заднюю дверь.
+com.tinnove.visualizationservice:string/open_bluetooth_disconnect_carplay	-1	连接蓝牙将会断开当前Apple CarPlay,确定连接吗？		Подключение к Bluetooth приведет к отключению текущего Apple CarPlay. Вы уверены, что хотите подключиться?
+com.tinnove.visualizationservice:string/open_bluetooth_title	-1	连接蓝牙	连接蓝牙	Подключить Bluetooth
+com.tinnove.visualizationservice:string/open_motion_sickness_relief	-1	晕车舒缓		Облегчение укачивания
+com.tinnove.visualizationservice:string/open_motion_sickness_relief_confirm_count_down_negative	-1	取消		Отмена
+com.tinnove.visualizationservice:string/open_motion_sickness_relief_confirm_count_down_positive	-1	确认（%1$ss）		Подтвердить(%1$sс)
+com.tinnove.visualizationservice:string/open_motion_sickness_relief_tip	-1	晕车舒缓开启后，将调节动力、能量回收及转向助力模式，请确认是否开启？	После включения облегчения укачивания режимы мощности, восстановления энергии и помощи при рулевом управлении будут отрегулированы. Пожалуйста, подтвердите, включен ли он?	Облегчение укачивания изменит настройки тяги, рекуперации и усиления руля. Включить?
+com.tinnove.visualizationservice:string/open_wifi_disconnect_carplay	-1	打开Wifi会断开当前Apple CarPlay,确定打开吗？		Включение Wi-Fi отключит текущий Apple CarPlay. Вы уверены, что хотите включить его?
+com.tinnove.visualizationservice:string/open_wifi_title	-1	打开Wifi		Включите Wi-Fi
+com.tinnove.visualizationservice:string/operate_when_acc_off	-1	请上电后操作	Пожалуйста, работайте после включения питания	Сначала включите питание
+com.tinnove.visualizationservice:string/osd_ac_cycle_in	-1	开启内循环	Открытая внутренняя циркуляция	Рециркуляция включена
+com.tinnove.visualizationservice:string/osd_ac_cycle_out	-1	开启外循环	Открытый внешний контур	Забор воздуха снаружи
+com.tinnove.visualizationservice:string/osd_already_mute	-1	已静音	приглушенный	Звук выключен
+com.tinnove.visualizationservice:string/osd_cancel_mute	-1	取消静音	Включить звук	Включить звук
+com.tinnove.visualizationservice:string/osd_cue_volume	-1	提示音	звуковой сигнал	Сигналы
+com.tinnove.visualizationservice:string/osd_driving_position	-1	驾驶位置	водительское место	Для вождения
+com.tinnove.visualizationservice:string/osd_fun_level_current	-1	当前风量	Текущий объем воздуха	Скорость обдува
+com.tinnove.visualizationservice:string/osd_fun_mode	-1	出风模式		Режим выпуска воздуха
+com.tinnove.visualizationservice:string/osd_media_volume	-1	媒体	СМИ	Мультимедиа
+com.tinnove.visualizationservice:string/osd_mute	-1	静音	немой	Выключить звук
+com.tinnove.visualizationservice:string/osd_navi_volume	-1	导航	навигация	Навигация
+com.tinnove.visualizationservice:string/osd_phone_volume	-1	电话	电话	Разговор
+com.tinnove.visualizationservice:string/osd_position_save	-1	Save		Сохранить
+com.tinnove.visualizationservice:string/osd_position_save	-1	保存	сохранять	Сохранить
+com.tinnove.visualizationservice:string/osd_resting_position	-1	休息位置	положение покоя	Для отдыха
+com.tinnove.visualizationservice:string/osd_seat_adjust_apply_fail_tip	-1	Position Recall Failed.		Не удалось восстановить положение
+com.tinnove.visualizationservice:string/osd_seat_adjust_apply_fail_tip	-1	位置调用失败	Не удалось определить местоположение	Не удалось восстановить положение
+com.tinnove.visualizationservice:string/osd_seat_adjust_apply_success_tip	-1	Position Recall Successful		Положение восстановлено
+com.tinnove.visualizationservice:string/osd_seat_adjust_apply_success_tip	-1	位置调用成功	Вызов местоположения успешен	Положение восстановлено
+com.tinnove.visualizationservice:string/osd_seat_adjust_save_fail_tip	-1	Position Save Failed.		Не удалось сохранить положение
+com.tinnove.visualizationservice:string/osd_seat_adjust_save_fail_tip	-1	位置保存失败	Не удалось сохранить местоположение.	Не удалось сохранить положение
+com.tinnove.visualizationservice:string/osd_seat_adjust_save_success_tip	-1	Position Saved Successfully.		Положение сохранено
+com.tinnove.visualizationservice:string/osd_seat_adjust_save_success_tip	-1	位置保存成功	Местоположение успешно сохранено	Положение сохранено
+com.tinnove.visualizationservice:string/osd_seat_main_check_gear_p	-1	车辆未处于P挡，位置调用失败		Автомобиль не находится на передаче P, и вызов местоположения не удался.
+com.tinnove.visualizationservice:string/osd_seat_main_check_no_data	-1	当前位置无数据，请先保存位置		В текущем местоположении нет данных, сначала сохраните местоположение.
+com.tinnove.visualizationservice:string/osd_seat_main_check_seat_moving	-1	Seat is Running. Try Again Later.		Сиденье движется. Повторите позже.
+com.tinnove.visualizationservice:string/osd_seat_main_check_seat_moving	-1	座椅运动中，请稍后再试	Сиденье двигается, повторите попытку позже.	Сиденье движется. Повторите позже.
+com.tinnove.visualizationservice:string/osd_speech_volume	-1	语音	голос	Помощник
+com.tinnove.visualizationservice:string/osd_standby_position	-1	备用位置	Альтернативное местоположение	Запасное
+com.tinnove.visualizationservice:string/osd_temp_current	-1	当前温度		текущая температура
+com.tinnove.visualizationservice:string/osd_volume	-1	音量	объем	Громкость
+com.tinnove.visualizationservice:string/out_rearview_mirror	-1	后视镜调节	Регулировка зеркала заднего вида	Настройка зеркал
+com.tinnove.visualizationservice:string/out_rearview_mirror_left	-1	调节\n左后视镜	Отрегулируйте\nлевое зеркало заднего вида	Левое зеркало
+com.tinnove.visualizationservice:string/out_rearview_mirror_right	-1	调节\n右后视镜	Отрегулируйте\nправое зеркало заднего вида	Правое зеркало
+com.tinnove.visualizationservice:string/out_rearview_mirror_tip	-1	请使用方向按键分别调节两侧后视镜，原有功能暂无法使用		Используйте кнопки направления для регулировки зеркал заднего вида с обеих сторон соответственно. Исходные функции временно недоступны.
+com.tinnove.visualizationservice:string/out_rearview_mirror_tip_acc	-1	请上电后再试		Пожалуйста, включите питание и повторите попытку.
+com.tinnove.visualizationservice:string/out_rearview_mirror_tip_adjust	-1	通过方向盘两侧按键可调节后视镜		Зеркало заднего вида можно регулировать с помощью кнопок по обе стороны руля.
+com.tinnove.visualizationservice:string/out_rearview_mirror_tip_callstate	-1	通话过程中无法调节后视镜		Зеркало заднего вида нельзя отрегулировать во время разговора
+com.tinnove.visualizationservice:string/out_rearview_mirror_tip_high_speed	-1	当前车速较快，后视镜无法折叠		Текущая скорость относительно высока, и зеркало заднего вида невозможно сложить.
+com.tinnove.visualizationservice:string/out_rearview_mirror_tip_unfold	-1	请展开后视镜再操作		Пожалуйста, разверните зеркало заднего вида перед работой.
+com.tinnove.visualizationservice:string/outside_lighting	-1	车外	вне машины	Снаружи
+com.tinnove.visualizationservice:string/outside_shouting_set_success	-1	车外喊话卡片设置成功	Карточка для крика вне машины успешно настроена	Карточка наружного громкоговорителя настроена
+com.tinnove.visualizationservice:string/overspeed_120kmh	-1	120km/h 超速		Превышение скорости 120 км/ч
+com.tinnove.visualizationservice:string/park	-1	泊车辅助	помощь при парковке	Помощь при парковке
+com.tinnove.visualizationservice:string/park_system_fault	-1	泊车系统故障，请检查维修		Неисправность системы парковки, проверьте и отремонтируйте
+com.tinnove.visualizationservice:string/parking_button_fault	-1	P挡按键故障，如需驻车请使用屏幕EPB开关		Кнопка переключения передач P неисправна. Если вам нужно припарковаться, воспользуйтесь экранным переключателем EPB.
+com.tinnove.visualizationservice:string/parking_charging_mode_prompt_exit_p	-1	退出P挡，驻车充电模式已退出		Выход из режима P, режим зарядки при парковке вышел.
+com.tinnove.visualizationservice:string/parking_charging_mode_prompt_exited	-1	驻车充电模式已退出		Режим зарядки при парковке отключен.
+com.tinnove.visualizationservice:string/parking_radar_fault	-1	泊车雷达故障，请检查维修		Неисправность парковочного радара, проверьте и отремонтируйте
+com.tinnove.visualizationservice:string/parking_system_fault	-1	驻车系统故障，请检查维修		Неисправность системы парковки, проверьте и отремонтируйте
+com.tinnove.visualizationservice:string/password_input_error	-1	输入不符合规则	Ввод не соответствует правилам	Введённые данные не соответствуют правилам
+com.tinnove.visualizationservice:string/password_spaces_tips	-1	密码不能包含空格	Пароль не может содержать пробелов	Пароль не должен содержать пробелы
+com.tinnove.visualizationservice:string/password_toggle_content_description	-1	显示密码		Показать пароль
+com.tinnove.visualizationservice:string/perform_motor_self_learning	-1	请进行电机自学习		Пожалуйста, выполните моторное самообучение
+com.tinnove.visualizationservice:string/phone_lost_remind_hint	-1	请携带手机		Пожалуйста, возьмите с собой свой мобильный телефон
+com.tinnove.visualizationservice:string/please_choose_contact	-1	请选择联系人	请选择联系人	Выберите контакт
+com.tinnove.visualizationservice:string/position_light_malfunction_status	-1	拖挂车位置灯故障		Неисправность индикатора положения прицепа
+com.tinnove.visualizationservice:string/position_lights_not_off	-1	位置灯未关		Габаритный фонарь не выключается
+com.tinnove.visualizationservice:string/power_distribution_fault	-1	电源分配故障，请检查维修		Неисправность распределения питания, проверьте и устраните
+com.tinnove.visualizationservice:string/power_limited_caution	-1	功率受限，谨慎驾驶		Мощность ограничена, водите осторожно.
+com.tinnove.visualizationservice:string/preference_copied	-1	已将“%1$s”复制到剪贴板。	«[0]» скопировано в буфер обмена.	«%1$s» скопировано в буфер обмена.
+com.tinnove.visualizationservice:string/preheat_end	-1	电池脉冲加热已完成，\n可返回能量界面查看详情	Импульсный нагрев аккумулятора завершен. \nВы можете вернуться к интерфейсу энергии, чтобы просмотреть подробности.	Импульсный прогрев батареи завершён.\nПодробности: Настройки → Энергия.
+com.tinnove.visualizationservice:string/press_memory_button	-1	请在3秒内按下记忆按键1或2		Пожалуйста, нажмите кнопку памяти 1 или 2 в течение 3 секунд.
+com.tinnove.visualizationservice:string/pull_charging_gun_to_shift	-1	切换挡位前请拔出充电或放电枪		Пожалуйста, вытащите зарядный или разрядный пистолет перед переключением передач.
+com.tinnove.visualizationservice:string/pwd_rule_tips	-1	密码必须包含字母、数字、特殊字符中任意两类	Пароль должен содержать любые два типа букв, цифр и специальных символов.	Пароль должен содержать символы как минимум двух типов: буквы, цифры или специальные символы.
+com.tinnove.visualizationservice:string/re_drive_style_ai	-1	Ai智能	ИИ-интеллект	Умный режим ИИ
+com.tinnove.visualizationservice:string/re_drive_style_ai_adventurer	-1	冒险家	авантюрист	Искатель приключений
+com.tinnove.visualizationservice:string/re_drive_style_ai_adventurer_desc	-1	通常保持较高的驾驶节奏，喜欢迅速相应交通情况	Обычно поддерживает высокий темп вождения и любит быстро реагировать на дорожную ситуацию.	Обычно поддерживает высокий темп и предпочитает быстро реагировать на дорожную обстановку.
+com.tinnove.visualizationservice:string/re_drive_style_ai_benchmark_driver	-1	标杆司机	тест-драйвер	Образцовый водитель
+com.tinnove.visualizationservice:string/re_drive_style_ai_benchmark_driver_desc	-1	习惯平稳驾驶，注重流畅的驾驶体验，始终保持舒适合安全的平衡	Привыкайте к плавному вождению, сосредоточьтесь на плавном вождении и всегда сохраняйте баланс между комфортом и безопасностью.	Привык к плавной езде, ценит спокойное движение и баланс комфорта и безопасности.
+com.tinnove.visualizationservice:string/re_drive_style_ai_current_style	-1	当前风格：	Текущий стиль:	Текущий стиль:
+com.tinnove.visualizationservice:string/re_drive_style_ai_desc	-1	根据驾驶习惯，智能生成定制化风格	Интеллектуальное создание индивидуальных стилей на основе привычек вождения.	Создаёт индивидуальные настройки по привычкам водителя.
+com.tinnove.visualizationservice:string/re_drive_style_ai_detail_parameters	-1	详细参数	Подробные параметры	Подробные параметры
+com.tinnove.visualizationservice:string/re_drive_style_ai_detailed_parameters	-1	详细参数	Подробные параметры	Подробные параметры
+com.tinnove.visualizationservice:string/re_drive_style_ai_energy_saving	-1	节能大师	Мастер энергосбережения	Мастер экономии
+com.tinnove.visualizationservice:string/re_drive_style_ai_energy_saving_desc	-1	驾驶温和细腻，很少有突如其来的动作，追求极致的能耗体验	Вождение плавное и деликатное, с небольшим количеством резких движений, обеспечивающее максимальное потребление энергии.	Мягко и аккуратно управляет автомобилем, избегает резких действий и стремится к минимальному расходу энергии.
+com.tinnove.visualizationservice:string/re_drive_style_ai_land_pilot	-1	陆地飞行员	сухопутный лоцман	Наземный пилот
+com.tinnove.visualizationservice:string/re_drive_style_ai_land_pilot_desc	-1	喜欢快速，灵活的驾驶方式，注重驾驶乐趣合速度感	Как быстрый и гибкий стиль вождения, сосредоточьтесь на удовольствии от вождения и скорости.	Предпочитает быстрый и гибкий стиль управления, ценит удовольствие от вождения и ощущение скорости.
+com.tinnove.visualizationservice:string/re_drive_style_ai_my_drive_radar	-1	我的驾驶雷达	мой радар вождения	Мой профиль вождения
+com.tinnove.visualizationservice:string/re_drive_style_ai_my_drive_radar_desc	-1	解析您当前的驾驶风格，精准匹配驾驶雷达		Анализируйте свой текущий стиль вождения и точно сопоставляйте его с радаром вождения.
+com.tinnove.visualizationservice:string/re_drive_style_ai_my_drive_style	-1	我的驾驶风格	мой стиль вождения	Мой стиль вождения
+com.tinnove.visualizationservice:string/re_drive_style_ai_my_drive_style_desc	-1	AI学习您的驾驶行为，生成您独一无二的驾驶风格		ИИ изучает ваше поведение при вождении и формирует ваш уникальный стиль вождения.
+com.tinnove.visualizationservice:string/re_drive_style_ai_steady_helmsman	-1	稳健掌舵者	устойчивый рулевой	Осторожный водитель
+com.tinnove.visualizationservice:string/re_drive_style_ai_steady_helmsman_desc	-1	对交通状况保持高度警觉，注重安全，采取更为保守的驾驶方式	Будьте внимательны к условиям дорожного движения, обращайте внимание на безопасность и придерживайтесь более консервативного стиля вождения.	Внимательно следит за дорожной обстановкой, ценит безопасность и выбирает более сдержанный стиль.
+com.tinnove.visualizationservice:string/re_drive_style_ai_wind_boy	-1	追风少年	Мальчик, который гонится за бурей	Навстречу ветру
+com.tinnove.visualizationservice:string/re_drive_style_ai_wind_boy_desc	-1	驾驶控制力强，能够在不同情况下作出快速反应	Уверенный контроль над вождением и способность быстро реагировать на различные ситуации.	Уверенно управляет автомобилем и быстро реагирует в разных ситуациях.
+com.tinnove.visualizationservice:string/re_drive_style_ai_zen_practitioners	-1	禅意行者	Практик дзен	Спокойный путник
+com.tinnove.visualizationservice:string/re_drive_style_ai_zen_practitioners_desc	-1	驾驶稳定且有节奏，通常保持均匀驾驶速度，注重舒适性和轻松感	Вождение стабильное и ритмичное, обычно поддерживается равномерная скорость движения и уделяется особое внимание комфорту и легкости.	Едет ровно и размеренно, поддерживает равномерную скорость, ценит комфорт и расслабленность.
+com.tinnove.visualizationservice:string/re_drive_style_comfortm	-1	舒适	Комфорт	Комфорт
+com.tinnove.visualizationservice:string/re_drive_style_custom	-1	自定义	Своё	Индивидуальный
+com.tinnove.visualizationservice:string/re_drive_style_eco	-1	经济	经济	Эко
+com.tinnove.visualizationservice:string/re_drive_style_exclusive	-1	个性化	персонализация	Индивидуальный
+com.tinnove.visualizationservice:string/re_drive_style_normal	-1	标准	标准	Стандартный
+com.tinnove.visualizationservice:string/re_drive_style_sports	-1	运动	运动	Спорт
+com.tinnove.visualizationservice:string/rear_fog_lamp_malfunction_status	-1	拖挂车后雾灯故障		Неисправность задних противотуманных фонарей прицепа
+com.tinnove.visualizationservice:string/rear_mirror_adjust_page	-1	后视镜调节页		Страница регулировки зеркала заднего вида
+com.tinnove.visualizationservice:string/rearview_mirror	-1	后视镜		зеркало заднего вида
+com.tinnove.visualizationservice:string/rearview_mirror_adjustment_notice	-1	通过方向盘右侧按键可以调节后视镜	Зеркало заднего вида можно регулировать с помощью кнопки на правой стороне руля.	Регулируйте зеркала кнопками на правой стороне руля.
+com.tinnove.visualizationservice:string/rearview_mirror_fold	-1	折叠		складывать
+com.tinnove.visualizationservice:string/rearview_mirror_unfold	-1	展开		Расширять
+com.tinnove.visualizationservice:string/recommend	-1	推荐		рекомендовать
+com.tinnove.visualizationservice:string/recommended_pressure_2_0bar	-1	根据当前温度，推荐调整至2.0bar		В зависимости от текущей температуры рекомендуется отрегулировать давление до 2,0 бар.
+com.tinnove.visualizationservice:string/recommended_pressure_2_1bar	-1	根据当前温度，推荐调整至2.1bar		В зависимости от текущей температуры рекомендуется отрегулировать давление до 2,1 бар.
+com.tinnove.visualizationservice:string/recommended_pressure_2_2bar	-1	根据当前温度，推荐调整至2.2bar		В зависимости от текущей температуры рекомендуется отрегулировать давление до 2,2 бар.
+com.tinnove.visualizationservice:string/recommended_pressure_2_3bar	-1	根据当前温度，推荐调整至2.3bar		В зависимости от текущей температуры рекомендуется отрегулировать давление до 2,3 бар.
+com.tinnove.visualizationservice:string/recommended_pressure_2_4bar	-1	根据当前温度，推荐调整至2.4bar		В зависимости от текущей температуры рекомендуется отрегулировать давление до 2,4 бар.
+com.tinnove.visualizationservice:string/recommended_pressure_2_5bar	-1	根据当前温度，推荐调整至2.5bar		В зависимости от текущей температуры рекомендуется отрегулировать давление до 2,5 бар.
+com.tinnove.visualizationservice:string/recommended_pressure_2_6bar	-1	根据当前温度，推荐调整至2.6bar		В зависимости от текущей температуры рекомендуется отрегулировать давление до 2,6 бар.
+com.tinnove.visualizationservice:string/recommended_pressure_2_7bar	-1	根据当前温度，推荐调整至2.7bar		В соответствии с текущей температурой рекомендуется отрегулировать давление до 2,7 бар.
+com.tinnove.visualizationservice:string/recommended_pressure_2_8bar	-1	根据当前温度，推荐调整至2.8bar		В соответствии с текущей температурой рекомендуется отрегулировать давление до 2,8 бар.
+com.tinnove.visualizationservice:string/recommended_pressure_2_9bar	-1	根据当前温度，推荐调整至2.9bar		В соответствии с текущей температурой рекомендуется отрегулировать давление до 2,9 бар.
+com.tinnove.visualizationservice:string/reconnect_bluetooth_key	-1	请通过手机APP重新连接蓝牙钥匙		Пожалуйста, повторно подключите ключ Bluetooth через мобильное приложение.
+com.tinnove.visualizationservice:string/refresh	-1	刷新		обновить
+com.tinnove.visualizationservice:string/refuse	-1	拒绝		отклонять
+com.tinnove.visualizationservice:string/release_ebrake_with_brake	-1	释放驻车时请踩刹车		Пожалуйста, нажмите на тормоз при отпускании стояночного тормоза.
+com.tinnove.visualizationservice:string/report_monthly	-1	月度报告	ежемесячный отчет	Отчёт за месяц
+com.tinnove.visualizationservice:string/rescan_card	-1	请将钥匙放置在中控杯托内以启动车辆		Пожалуйста, поместите ключ в подстаканник на центральной консоли, чтобы завести автомобиль.
+com.tinnove.visualizationservice:string/rescue_center	-1	救援中心		спасательный центр
+com.tinnove.visualizationservice:string/reverse_light_malfunction_status	-1	拖挂车倒车灯故障		Неисправность фонарей заднего хода прицепа
+com.tinnove.visualizationservice:string/right_front_tire_leak_caution	-1	右前轮胎漏气，请谨慎驾驶至维修点处理		Правое переднее колесо протекает, осторожно доезжайте до ремонтной станции для ремонта.
+com.tinnove.visualizationservice:string/right_front_tire_leak_change	-1	右前轮胎漏气，请更换备胎		Правое переднее колесо протекает, замените запасное колесо.
+com.tinnove.visualizationservice:string/right_front_tire_leak_check	-1	右前轮胎漏气，请检查轮胎		Правая передняя шина протекает, проверьте шину.
+com.tinnove.visualizationservice:string/right_front_tire_leak_pull_over_change	-1	右前轮胎漏气，请靠边停车，更换备胎！		Правое переднее колесо протекает, остановитесь и замените запасное колесо!
+com.tinnove.visualizationservice:string/right_front_tire_leak_pull_over_check	-1	右前轮胎漏气，请靠边停车，检查轮胎！		Правое переднее колесо протекает, остановитесь и проверьте колесо!
+com.tinnove.visualizationservice:string/right_rear_tire_leak_caution	-1	右后轮胎漏气，请谨慎驾驶至维修点处理		Подтекает правое заднее колесо. Пожалуйста, осторожно доезжайте до ремонтной станции для ремонта.
+com.tinnove.visualizationservice:string/right_rear_tire_leak_change	-1	右后轮胎漏气，请更换备胎		Правое заднее колесо протекает, замените запасное колесо.
+com.tinnove.visualizationservice:string/right_rear_tire_leak_check	-1	右后轮胎漏气，请检查轮胎		Правое заднее колесо протекает, проверьте шину.
+com.tinnove.visualizationservice:string/right_rear_tire_leak_pull_over_change	-1	右后轮胎漏气，请靠边停车，更换备胎！		Правое заднее колесо протекает, остановитесь и замените запасное колесо!
+com.tinnove.visualizationservice:string/right_rear_tire_leak_pull_over_check	-1	右后轮胎漏气，请靠边停车，检查轮胎！		Правое заднее колесо протекает, остановитесь и проверьте колесо!
+com.tinnove.visualizationservice:string/right_rearview_mirror	-1	右后视镜		правое зеркало заднего вида
+com.tinnove.visualizationservice:string/right_turn_signal_malfunction_status	-1	拖挂车右转向灯故障		Неисправность правого поворотника прицепа
+com.tinnove.visualizationservice:string/safety_dialog_message	-1	当前零重力座椅靠背角度过大\n行车过程中存在安全风险		Текущий угол наклона спинки сиденья в условиях невесомости слишком велик.\nВо время вождения существует угроза безопасности.
+com.tinnove.visualizationservice:string/save	-1	保存	сохранять	Сохранить
+com.tinnove.visualizationservice:string/save_setting	-1	Save setting		Сохранить
+com.tinnove.visualizationservice:string/save_setting	-1	保存设置	Сохранить настройки	Сохранить
+com.tinnove.visualizationservice:string/scene_rubik_cube	-1	场景魔方	场景魔方	Конструктор сценариев
+com.tinnove.visualizationservice:string/screen_lock_gear_not_p_tips	-1	为了驾驶安全，非P挡不支持关屏		В целях безопасности вождения отключение экрана не поддерживается на передачах, отличных от P.
+com.tinnove.visualizationservice:string/search_menu_title	-1	搜索		Поиск
+com.tinnove.visualizationservice:string/seat	-1	座椅	сиденье	Сиденья
+com.tinnove.visualizationservice:string/seat_adjust	-1	主驾位置调节与记忆	Регулировка положения водителя и память	Положение и память сиденья водителя
+com.tinnove.visualizationservice:string/seat_heating	-1	座椅加热		Подогрев сидений
+com.tinnove.visualizationservice:string/seat_leg_rest	-1	腰托		Поясничная поддержка
+com.tinnove.visualizationservice:string/seat_lumbar_support	-1	腰托	Поясничная поддержка	Поясничная поддержка
+com.tinnove.visualizationservice:string/seat_memory_backup	-1	备用	запасной	Запасное
+com.tinnove.visualizationservice:string/seat_memory_comity	-1	礼让		вежливость
+com.tinnove.visualizationservice:string/seat_memory_commonly	-1	常用		Обычно используется
+com.tinnove.visualizationservice:string/seat_memory_drive	-1	驾驶	водить машину	Вождение
+com.tinnove.visualizationservice:string/seat_memory_drive_vice	-1	常用位置		Часто используемые места
+com.tinnove.visualizationservice:string/seat_memory_rest	-1	休息	отдых	Отдых
+com.tinnove.visualizationservice:string/seat_memory_setting_success	-1	座椅记忆设置成功		Память сиденья успешно установлена
+com.tinnove.visualizationservice:string/seat_safety_dialog_message	-1	当前零重力座椅靠背角度过大\n行车过程中存在安全风险		Текущий угол наклона спинки сиденья в условиях невесомости слишком велик.\nВо время вождения существует угроза безопасности.
+com.tinnove.visualizationservice:string/seat_ventilation	-1	座椅通风		Вентиляция сиденья
+com.tinnove.visualizationservice:string/seat_window	-1	座椅门窗	окно двери сиденья	Сиденья и окна
+com.tinnove.visualizationservice:string/second_gear	-1	二档		Вторая передача
+com.tinnove.visualizationservice:string/security	-1	安全	Безопасность	Безопасность
+com.tinnove.visualizationservice:string/see_it_say_it_close	-1	返回^关闭		Возврат^Закрыть
+com.tinnove.visualizationservice:string/sensor_fault	-1	传感器故障，请检查维修		Неисправность датчика, проверьте и отремонтируйте
+com.tinnove.visualizationservice:string/sensor_obstructed_fault	-1	传感器被遮挡，请检查维修		Датчик заблокирован, проверьте и отремонтируйте.
+com.tinnove.visualizationservice:string/sentinel	-1	哨兵模式	Режим охраны	Режим охраны
+com.tinnove.visualizationservice:string/setopen	-1	开启		включать
+com.tinnove.visualizationservice:string/shortcut	-1	快捷	Быстрый	Быстрый доступ
+com.tinnove.visualizationservice:string/shortcut_contacts_set_success	-1	快捷联系人设置成功	Быстрый контакт успешно настроен.	Быстрый контакт настроен
+com.tinnove.visualizationservice:string/shortcut_tel	-1	快捷电话	Быстрый звонок	Быстрый вызов
+com.tinnove.visualizationservice:string/shortcut_tel_set_unsuccess	-1	快捷电话设置未完成	Быстрая настройка телефона не завершена	Настройка быстрого вызова не завершена
+com.tinnove.visualizationservice:string/shouting_card_add_oil	-1	我要加油	Я хочу работать усерднее	Мне нужна заправка
+com.tinnove.visualizationservice:string/shouting_card_courtesy_pedestrian	-1	礼让行人	Доходность для составления бюджета	Уступить
+com.tinnove.visualizationservice:string/shouting_card_i_am_here	-1	我在这里	Я здесь	Я здесь
+com.tinnove.visualizationservice:string/shouting_card_no_phone	-1	别看手机	Не смотри на свой телефон	Не смотрите в телефон
+com.tinnove.visualizationservice:string/shouting_card_rear_warning	-1	倒车注意	Будьте внимательны при движении задним ходом	Осторожно, движение задним ходом
+com.tinnove.visualizationservice:string/shouting_card_shout_promptly	-1	实时喊话		Крики в реальном времени
+com.tinnove.visualizationservice:string/show_number_clock_am	-1	上午	Утро	До полудня
+com.tinnove.visualizationservice:string/show_number_clock_pm	-1	下午	День	После полудня
+com.tinnove.visualizationservice:string/single_time	-1	Single time		Разово
+com.tinnove.visualizationservice:string/single_time	-1	单次	Одинокий	Разово
+com.tinnove.visualizationservice:string/six_month	-1	6 months		6 мес.
+com.tinnove.visualizationservice:string/six_month	-1	6个月	6 месяцев	6 мес.
+com.tinnove.visualizationservice:string/smart_interaction	-1	智慧交互	Умное взаимодействие	Умные функции
+com.tinnove.visualizationservice:string/smart_log_export_usb_button_cancel	-1	取消		Отмена
+com.tinnove.visualizationservice:string/smart_log_export_usb_button_continue	-1	重新选择		Повторно выбрать
+com.tinnove.visualizationservice:string/smart_log_export_usb_button_retry	-1	重新导出		Реэкспорт
+com.tinnove.visualizationservice:string/smart_log_export_usb_button_stop	-1	取消导出		Отменить экспорт
+com.tinnove.visualizationservice:string/smart_log_export_usb_must_select_compress_log	-1	带“ * ”的列表应至少勾选1项		В списках со знаком "*" должен быть отмечен хотя бы один элемент.
+com.tinnove.visualizationservice:string/smart_log_export_usb_not_connect	-1	请插入USB后再试		Пожалуйста, подключите USB и повторите попытку.
+com.tinnove.visualizationservice:string/smart_log_export_usb_state_failed	-1	日志导出失败		Экспорт журнала не удался
+com.tinnove.visualizationservice:string/smart_log_export_usb_state_success	-1	日志导出成功		Экспорт журнала выполнен успешно
+com.tinnove.visualizationservice:string/smart_log_export_usb_state_uploading	-1	日志导出中，请保持USB连接		Журнал экспортируется, сохраните USB-соединение.
+com.tinnove.visualizationservice:string/smart_log_export_usb_title	-1	日志导出		Экспорт журнала
+com.tinnove.visualizationservice:string/smart_log_select_cloud_button_retry	-1	重试		Попробуйте еще раз
+com.tinnove.visualizationservice:string/smart_log_select_cloud_button_title	-1	立即上传		Загрузите сейчас
+com.tinnove.visualizationservice:string/smart_log_select_cloud_tip_text_last_time	-1	最近⼀次成功上传时间：%1$s	Время последней успешной загрузки: [0]	Последняя успешная отправка: %1$s
+com.tinnove.visualizationservice:string/smart_log_select_tip_load_log_list_failed_primary	-1	网络未连接		Сеть не подключена
+com.tinnove.visualizationservice:string/smart_log_select_tip_load_log_list_failed_secondary	-1	请检查网络设置		Пожалуйста, проверьте настройки сети
+com.tinnove.visualizationservice:string/smart_log_select_tip_loading_log_list	-1	加载中		загрузка
+com.tinnove.visualizationservice:string/smart_log_select_tip_text_file_size	-1	文件大小约为 %1$s		Размер файла примерно %1$s
+com.tinnove.visualizationservice:string/smart_log_select_usb_button_title	-1	立即导出		Экспортировать сейчас
+com.tinnove.visualizationservice:string/smart_log_title_main_page	-1	智能日志		Умный журнал
+com.tinnove.visualizationservice:string/smart_log_title_select_log	-1	选择日志		Выберите журнал
+com.tinnove.visualizationservice:string/smart_log_title_to_cloud	-1	上传至云端		Загрузить в облако
+com.tinnove.visualizationservice:string/smart_log_title_to_usb	-1	导出至USB		Экспорт на USB
+com.tinnove.visualizationservice:string/smart_log_upload_cloud_button_cancel	-1	取消		Отмена
+com.tinnove.visualizationservice:string/smart_log_upload_cloud_button_continue	-1	重新选择		Повторно выбрать
+com.tinnove.visualizationservice:string/smart_log_upload_cloud_button_retry	-1	继续上传		Продолжить загрузку
+com.tinnove.visualizationservice:string/smart_log_upload_cloud_button_stop	-1	取消上传		Отменить загрузку
+com.tinnove.visualizationservice:string/smart_log_upload_cloud_car_info_success	-1	%1$s\tVIN:%2$s\tOS:%3$s\t任务ID:%4$s		%1$s VIN:%2$s ОС:%3$s Идентификатор задачи:%4$s
+com.tinnove.visualizationservice:string/smart_log_upload_cloud_network_state_disconnect	-1	无网		Нет сети
+com.tinnove.visualizationservice:string/smart_log_upload_cloud_network_state_normal	-1	良好		хороший
+com.tinnove.visualizationservice:string/smart_log_upload_cloud_network_state_tip	-1	当前网络状态:		Текущий статус сети:
+com.tinnove.visualizationservice:string/smart_log_upload_cloud_network_state_weak	-1	较弱		слабее
+com.tinnove.visualizationservice:string/smart_log_upload_cloud_state_failed	-1	日志上传失败		Загрузка журнала не удалась
+com.tinnove.visualizationservice:string/smart_log_upload_cloud_state_success	-1	日志上传成功		Загрузка журнала прошла успешно
+com.tinnove.visualizationservice:string/smart_log_upload_cloud_state_uploading	-1	日志上传中，请保持网络畅通		Журнал загружается, пожалуйста, держите сеть открытой.
+com.tinnove.visualizationservice:string/smart_log_upload_cloud_tip_network_disconnect	-1	请连接网络后再试		Пожалуйста, подключитесь к Интернету и повторите попытку.
+com.tinnove.visualizationservice:string/smart_log_upload_cloud_title	-1	日志上传		Загрузка журнала
+com.tinnove.visualizationservice:string/smart_scene_drive_mode_prompt	-1	车辆处于智慧场景，请先切换驱动模式		Автомобиль находится в интеллектуальном режиме, сначала переключите режим движения.
+com.tinnove.visualizationservice:string/snack_bar_confirm	-1	取消(%d s)	Отмена(%dс)	Отмена (%d с)
+com.tinnove.visualizationservice:string/snack_bar_go	-1	确认	подтверждать	Подтвердить
+com.tinnove.visualizationservice:string/software_info	-1	通用设置	Общие настройки	Общие настройки
+com.tinnove.visualizationservice:string/sound	-1	声音	звук	Звук
+com.tinnove.visualizationservice:string/speech_text_button_change_bluetooth	-1	切换蓝牙设备		Переключение устройств Bluetooth
+com.tinnove.visualizationservice:string/speech_text_button_close	-1	关闭电话		Выключить телефон
+com.tinnove.visualizationservice:string/speech_text_button_dial_call	-1	拨打^呼叫		拨打^呼叫
+com.tinnove.visualizationservice:string/speech_text_button_dial_delete	-1	删除^回删		删除^回删
+com.tinnove.visualizationservice:string/speech_text_button_switch_on_bluetooth	-1	连接蓝牙		连接蓝牙
+com.tinnove.visualizationservice:string/speech_text_button_sync_again	-1	立即同步		立即同步
+com.tinnove.visualizationservice:string/speech_text_button_try_again	-1	再试一次		再试一次
+com.tinnove.visualizationservice:string/speech_text_call_window_call_answer	-1	接听		接听
+com.tinnove.visualizationservice:string/speech_text_call_window_call_hangup	-1	挂断		挂断
+com.tinnove.visualizationservice:string/speech_text_call_window_ring_mute_off	-1	关闭静音^解除静音^恢复铃声		关闭静音^解除静音^恢复铃声
+com.tinnove.visualizationservice:string/speech_text_call_window_ring_mute_on	-1	静音^铃声静音^来电静音		静音^铃声静音^来电静音
+com.tinnove.visualizationservice:string/speech_text_call_window_zoom_out	-1	缩小大弹窗		Уменьшите большие всплывающие окна
+com.tinnove.visualizationservice:string/speech_text_edit_delete_all	-1	清空^清空搜索^清空搜索内容		清空^清空搜索^清空搜索内容
+com.tinnove.visualizationservice:string/speech_text_edit_search	-1	搜索		Поиск
+com.tinnove.visualizationservice:string/speech_text_sidebar_dial	-1	拨号		набирать номер
+com.tinnove.visualizationservice:string/speech_text_sidebar_phonebook	-1	通讯录		通讯录
+com.tinnove.visualizationservice:string/speed_limited_game_enter_hint	-1	为了您的安全，行车过程中无法玩游戏,\n倒计时后将自动关闭！		В целях вашей безопасности нельзя играть в игры во время вождения.\nОн автоматически отключится после обратного отсчета!
+com.tinnove.visualizationservice:string/speed_limited_game_ing_toast	-1	为了您的安全，行车过程中无法玩游戏		В целях вашей безопасности нельзя играть в игры во время вождения.
+com.tinnove.visualizationservice:string/speed_limited_game_sure	-1	立即关闭		Закрыть сейчас
+com.tinnove.visualizationservice:string/speed_limited_video_exit	-1	退出播放		Выйти из воспроизведения
+com.tinnove.visualizationservice:string/speed_limited_video_hint	-1	为了您的安全，行车中不要播放视频		В целях вашей безопасности не воспроизводите видео во время вождения.
+com.tinnove.visualizationservice:string/speed_limited_video_play	-1	继续播放		продолжать играть
+com.tinnove.visualizationservice:string/start_press_brake	-1	启动请踩刹车		Пожалуйста, нажмите на тормоз при запуске
+com.tinnove.visualizationservice:string/start_press_clutch	-1	启动请踩离合		Пожалуйста, нажмите сцепление, чтобы начать
+com.tinnove.visualizationservice:string/start_prompt_normal_status	-1	启动请踩离合和刹车		Пожалуйста, нажмите сцепление и тормоз, чтобы начать
+com.tinnove.visualizationservice:string/start_vehicle_remove_charging_cable	-1	启动车辆请拔出充电枪		Пожалуйста, вытащите зарядный пистолет при запуске автомобиля.
+com.tinnove.visualizationservice:string/steep_parking_slope	-1	驻车坡度过大		Наклон парковки слишком велик
+com.tinnove.visualizationservice:string/steer_left_to_align	-1	请向左打方向盘，调整轮胎		Пожалуйста, поверните руль влево и отрегулируйте шины.
+com.tinnove.visualizationservice:string/steer_right_to_align	-1	请向右打方向盘，调整轮胎		Пожалуйста, поверните руль вправо и отрегулируйте шины.
+com.tinnove.visualizationservice:string/steering_assist_mode_ease	-1	轻巧	легкий	Лёгкий
+com.tinnove.visualizationservice:string/steering_assist_mode_link	-1	联动	Связь	По режиму движения
+com.tinnove.visualizationservice:string/steering_assist_mode_normal	-1	标准	标准	Стандартный
+com.tinnove.visualizationservice:string/steering_assist_mode_sport	-1	运动	运动	Спорт
+com.tinnove.visualizationservice:string/steering_assist_mode_steady	-1	沉稳	Спокойствие	Увесистый
+com.tinnove.visualizationservice:string/steering_assist_style	-1	转向风格	обратиться к стилю	Усилие на руле
+com.tinnove.visualizationservice:string/steering_custom_key_engross_ting	-1	该功能已被“%1$s”采用	Эта функция была принята «[0]»	Функция уже назначена: «%1$s».
+com.tinnove.visualizationservice:string/steering_lock_not_released	-1	转向锁止未解除		Блокировка рулевого управления не отпускается
+com.tinnove.visualizationservice:string/steering_lock_system_fault	-1	转向锁止系统故障，请检查维修		Неисправность системы блокировки рулевого управления, проверьте и отремонтируйте.
+com.tinnove.visualizationservice:string/steering_wheel	-1	方向盘	руль	Руль
+com.tinnove.visualizationservice:string/steering_wheel_diy	-1	方向盘自定义	Кастомизация руля	Настройка руля
+com.tinnove.visualizationservice:string/steering_wheel_mute	-1	静音	немой	Без звука
+com.tinnove.visualizationservice:string/storage_manage	-1	内存管理	Управление памятью	Управление памятью
+com.tinnove.visualizationservice:string/string_bt_not_connect	-1	蓝牙未连接		Bluetooth не подключен
+com.tinnove.visualizationservice:string/string_bt_not_open	-1	蓝牙未开启		Bluetooth не включен
+com.tinnove.visualizationservice:string/string_phone	-1	电话	电话	Телефон
+com.tinnove.visualizationservice:string/string_please_select_contact	-1	请选择联系人	请选择联系人	Выберите контакт
+com.tinnove.visualizationservice:string/string_steering_shout_outside	-1	自定义喊话		Персонализированное сообщение
+com.tinnove.visualizationservice:string/string_steering_wheel_select_contact_hint	-1	搜索联系人电话	搜索联系人电话	Поиск номера контакта
+com.tinnove.visualizationservice:string/string_steering_wheel_title	-1	方向盘自定义	Кастомизация руля	Кнопки руля
+com.tinnove.visualizationservice:string/string_steering_wheel_title_tab_left_short	-1	自定义按键1	Пользовательская кнопка 1	Левая
+com.tinnove.visualizationservice:string/string_steering_wheel_title_tab_right_short	-1	自定义按键2	Пользовательская кнопка 2	Правая
+com.tinnove.visualizationservice:string/string_steering_wheel_title_tag_1	-1	1短按		1 короткое нажатие
+com.tinnove.visualizationservice:string/string_steering_wheel_title_tag_2	-1	2短按		2 коротких нажатия
+com.tinnove.visualizationservice:string/string_steering_wheel_title_tag_long_1	-1	1长按		1Длительное нажатие
+com.tinnove.visualizationservice:string/string_steering_wheel_title_tag_long_2	-1	2长按		2Длительное нажатие
+com.tinnove.visualizationservice:string/string_to_edit	-1	去编辑		Перейти к редактированию
+com.tinnove.visualizationservice:string/string_to_set_bt	-1	使用快捷电话需连接蓝牙并同步通讯录		Чтобы использовать быстрый вызов, вам необходимо подключиться к Bluetooth и синхронизировать адресную книгу.
+com.tinnove.visualizationservice:string/sunroof_alarm_not_close	-1	天窗未关		Световой люк не закрыт
+com.tinnove.visualizationservice:string/sunroof_alarm_open	-1	天窗打开		открытое окно в крыше
+com.tinnove.visualizationservice:string/suspension_fault_prompt_after_returned	-1	方向盘回正后才能调节车身高度		Высоту кузова автомобиля можно регулировать только после того, как рулевое колесо будет возвращено в прямое положение.
+com.tinnove.visualizationservice:string/suspension_fault_prompt_close_door	-1	关闭车门后才能调节车身高度		Высоту автомобиля можно регулировать только после закрытия двери.
+com.tinnove.visualizationservice:string/suspension_fault_prompt_current_error	-1	当前悬架调节异常，请切换模式再次尝试		Текущая регулировка подвески ненормальна, переключите режим и повторите попытку.
+com.tinnove.visualizationservice:string/suspension_fault_prompt_pause_adjustment	-1	气泵过热，空气悬架暂停调节		Перегревается пневмонасос, регулировка пневмоподвески
+com.tinnove.visualizationservice:string/suspension_fault_prompt_recovering	-1	悬架姿态恢复中，请谨慎行驶		Положение подвески восстанавливается, водите осторожно.
+com.tinnove.visualizationservice:string/suspension_fault_prompt_system_error_repair	-1	电控悬架系统故障，请尽快维修		Система подвески с электронным управлением неисправна, отремонтируйте ее как можно скорее.
+com.tinnove.visualizationservice:string/suspension_fault_prompt_system_error_stop_car	-1	电控悬架系统故障，请在安全区域停车，联系售后维修		Система подвески с электронным управлением неисправна. Пожалуйста, припаркуйтесь в безопасном месте и обратитесь в службу послепродажного обслуживания.
+com.tinnove.visualizationservice:string/switch_to_neutral	-1	请切换到空挡		Пожалуйста, переключитесь на нейтральное положение
+com.tinnove.visualizationservice:string/switch_to_non_p_to_release_ebrake	-1	请切换至非P挡解除电子驻车		Пожалуйста, переключитесь на передачу без P, чтобы отключить электронную парковку.
+com.tinnove.visualizationservice:string/switch_to_p	-1	请切换到P挡		Пожалуйста, переключитесь на передачу P.
+com.tinnove.visualizationservice:string/system	-1	系统	система	Система
+com.tinnove.visualizationservice:string/system_communication_error	-1	系统通讯异常，请靠边停车		Нарушение связи в системе, пожалуйста, остановитесь.
+com.tinnove.visualizationservice:string/system_communication_error_general	-1	系统通讯异常，请检查维修		Неисправность системной связи, проверьте и устраните
+com.tinnove.visualizationservice:string/tai_account	-1	腾讯生态账号		Экологический счет Tencent
+com.tinnove.visualizationservice:string/tbox_4g_switch_open_tips	-1	移动数据流量已开启		Мобильные данные включены
+com.tinnove.visualizationservice:string/text_copilot_seat_adjust_backup	-1	备用		запасной
+com.tinnove.visualizationservice:string/text_copilot_seat_adjust_frequent	-1	常用		Обычно используется
+com.tinnove.visualizationservice:string/text_copilot_seat_adjust_tip	-1	副驾零重力座椅		Пассажирское сиденье в невесомости
+com.tinnove.visualizationservice:string/text_frequent_backup_local_save	-1	保存		сохранять
+com.tinnove.visualizationservice:string/text_open_zero_gravity	-1	零重力模式		режим невесомости
+com.tinnove.visualizationservice:string/the_rescue_center_ddas_active	-1	紧急救援		аварийное спасение
+com.tinnove.visualizationservice:string/the_rescue_center_ddas_dial_cancel	-1	取消		Отмена
+com.tinnove.visualizationservice:string/the_rescue_center_ddas_dial_now	-1	立即呼叫		позвони сейчас
+com.tinnove.visualizationservice:string/the_rescue_center_ddas_message	-1	即将自动呼叫紧急救援		Скоро будет автоматически вызвана экстренная помощь
+com.tinnove.visualizationservice:string/the_rescue_center_has_been_connected	-1	救援中心已接通		Спасательный центр подключен
+com.tinnove.visualizationservice:string/the_rescue_center_is_on_call	-1	救援中心来电中...		Спасательный центр вызывает...
+com.tinnove.visualizationservice:string/the_rescue_center_on_call	-1	救援中心呼叫中...		Вызов спасательного центра...
+com.tinnove.visualizationservice:string/theft_authentication_failed	-1	防盗认证失败，请检查维修		Ошибка аутентификации при защите от кражи, проверьте и исправьте
+com.tinnove.visualizationservice:string/theme_dunhuangyucai	-1	敦煌驭彩		Дуньхуан Юкай
+com.tinnove.visualizationservice:string/theme_lvheyayun	-1	绿荷雅韵		Элегантность зеленого лотоса
+com.tinnove.visualizationservice:string/theme_second	-1	赛博主题	кибер-тема	Кибер-тема
+com.tinnove.visualizationservice:string/theme_setting	-1	主题设置	Настройки темы	Темы
+com.tinnove.visualizationservice:string/theme_switch_success	-1	主题应用成功	Приложение темы успешно выполнено	Тема применена
+com.tinnove.visualizationservice:string/theme_third	-1	国风主题	Тема национального стиля	Китайский стиль
+com.tinnove.visualizationservice:string/thermal_management_system_communication_error	-1	热管理系统通讯异常，请检查维修		Связь с системой управления температурным режимом нарушена, проверьте и отремонтируйте.
+com.tinnove.visualizationservice:string/third_gear	-1	三档		третья передача
+com.tinnove.visualizationservice:string/three_month	-1	3 months		3 мес.
+com.tinnove.visualizationservice:string/three_month	-1	3个月	3 месяца	3 мес.
+com.tinnove.visualizationservice:string/tile_ambient_lighting	-1	氛围灯	Окружающий свет	Подсветка салона
+com.tinnove.visualizationservice:string/tile_auto_brightness	-1	自动亮度		Автоматическая яркость
+com.tinnove.visualizationservice:string/tile_auto_hold	-1	自动驻车	автоматическая парковка	Автоудержание
+com.tinnove.visualizationservice:string/tile_child_lock_left	-1	左童锁	Левый замок от детей	Детский замок слева
+com.tinnove.visualizationservice:string/tile_child_lock_right	-1	右童锁	Правый замок от детей	Детский замок справа
+com.tinnove.visualizationservice:string/tile_close_screen	-1	关屏		Выключить экран
+com.tinnove.visualizationservice:string/tile_discharge	-1	对外放电	внешний разряд	Внешнее питание
+com.tinnove.visualizationservice:string/tile_display_mode	-1	显示模式	режим отображения	Режим отображения
+com.tinnove.visualizationservice:string/tile_display_mode_auto	-1	自动		Авто
+com.tinnove.visualizationservice:string/tile_display_mode_auto_mode	-1	自动模式		автоматический режим
+com.tinnove.visualizationservice:string/tile_display_mode_day	-1	浅色	светлый цвет	Светлый режим
+com.tinnove.visualizationservice:string/tile_display_mode_day_mode	-1	浅色模式		световой режим
+com.tinnove.visualizationservice:string/tile_display_mode_night	-1	深色	Темный	Тёмный режим
+com.tinnove.visualizationservice:string/tile_display_mode_night_mode	-1	深色模式		темный режим
+com.tinnove.visualizationservice:string/tile_electric_tail	-1	电动尾翼	Электрическое заднее крыло	Электрический спойлер
+com.tinnove.visualizationservice:string/tile_emergency_mode	-1	低电量模式	режим низкого энергопотребления	Режим при низком заряде
+com.tinnove.visualizationservice:string/tile_emergency_mode_tips	-1	激活应急模式后，将牺牲部分舒适性和动力性，是否确定进入？	После активации аварийного режима некоторым комфортом и мощностью придется пожертвовать. Вы уверены, что хотите войти в него?	В аварийном режиме снизятся комфорт и динамика автомобиля. Включить режим?
+com.tinnove.visualizationservice:string/tile_epb	-1	电子驻车制动		Электронный стояночный тормоз
+com.tinnove.visualizationservice:string/tile_esc	-1	车身稳定	Стабильность тела	Система стабилизации
+com.tinnove.visualizationservice:string/tile_hdc	-1	陡坡缓降	крутой спуск	Помощь при спуске
+com.tinnove.visualizationservice:string/tile_headrest_mode	-1	头枕模式		Режим подголовника
+com.tinnove.visualizationservice:string/tile_light_auto	-1	自动大灯	автоматические фары	Автосвет
+com.tinnove.visualizationservice:string/tile_light_lowbeam	-1	近光灯		Ближний свет
+com.tinnove.visualizationservice:string/tile_light_marker	-1	示廓灯	Позиционный фонарь	Габариты
+com.tinnove.visualizationservice:string/tile_light_off	-1	关闭大灯		Выключить фары
+com.tinnove.visualizationservice:string/tile_low_speed_clew_tone	-1	低速提示音	Звуковой сигнал низкой скорости	Звук на малой скорости
+com.tinnove.visualizationservice:string/tile_one_key_power_off	-1	一键下电	Выключение одним щелчком мыши	Выключить питание
+com.tinnove.visualizationservice:string/tile_one_key_power_off_acc_tips	-1	请上电后再试	Пожалуйста, включите питание и повторите попытку.	Включите питание и повторите попытку.
+com.tinnove.visualizationservice:string/tile_one_key_power_off_cancel	-1	取消（%ds）	Отмена (%dс)	Отмена (%d с)
+com.tinnove.visualizationservice:string/tile_one_key_power_off_exhibition_mode_tips	-1	展车模式下该功能不可用，您可试驾体验	Эта функция недоступна в режиме шоу-кара. Вы можете протестировать ее, чтобы испытать ее.	В выставочном режиме эта функция недоступна. Попробуйте её во время тест-драйва.
+com.tinnove.visualizationservice:string/tile_one_key_power_off_gear_p_tips	-1	请切换至P挡后操作	Пожалуйста, переключитесь на передачу P перед началом работы.	Перед выполнением переведите селектор в положение P.
+com.tinnove.visualizationservice:string/tile_one_key_power_off_sure	-1	下电		Выключить питание
+com.tinnove.visualizationservice:string/tile_one_key_power_off_tips	-1	确定要一键下电吗？	Вы уверены, что хотите выключиться одним щелчком мыши?	Выключить питание автомобиля?
+com.tinnove.visualizationservice:string/tile_one_key_power_off_trailer_mode_tips	-1	请关闭拖车模式后操作	Пожалуйста, выключите режим прицепа перед работой.	Сначала отключите режим транспортировки.
+com.tinnove.visualizationservice:string/tile_out_rearview_mirror	-1	后视镜调节	Регулировка зеркала заднего вида	Настройка зеркал
+com.tinnove.visualizationservice:string/tile_rear_fog_lamp	-1	雾灯	противотуманные фары	Противотуманки
+com.tinnove.visualizationservice:string/tile_rear_seat_belts	-1	后排安全带	задний ремень безопасности	Ремни задних сидений
+com.tinnove.visualizationservice:string/tile_seat_backup	-1	备用位置	Альтернативное местоположение	Запасное положение
+com.tinnove.visualizationservice:string/tile_seat_drive	-1	驾驶位置	водительское место	Положение водителя
+com.tinnove.visualizationservice:string/tile_seat_more	-1	更多设置		Дополнительные настройки
+com.tinnove.visualizationservice:string/tile_seat_rest	-1	休息位置	положение покоя	Положение для отдыха
+com.tinnove.visualizationservice:string/tile_sentinel_mode	-1	哨兵模式		Режим охраны
+com.tinnove.visualizationservice:string/tile_sentinel_mode_pre	-1	预开启	предварительное открытие	Предварительное включение
+com.tinnove.visualizationservice:string/tile_theme_more	-1	主题设置	Настройки темы	Темы
+com.tinnove.visualizationservice:string/tip_battery_retention_target	-1	电池电量低于已设置的目标电量时，车辆将启动增程器为电池充电，将电量维持在目标电量附近	Когда мощность аккумулятора ниже установленной целевой мощности, автомобиль активирует расширитель запаса хода, чтобы зарядить аккумулятор и поддерживать мощность, близкую к заданному значению.	Если заряд батареи ниже заданного уровня, автомобиль запустит двигатель для её зарядки и будет поддерживать заряд около заданного уровня.
+com.tinnove.visualizationservice:string/tip_cancel	-1	取消	Отмена	Отмена
+com.tinnove.visualizationservice:string/tip_confirm	-1	确认	подтверждать	Подтвердить
+com.tinnove.visualizationservice:string/tip_know	-1	知道了	знал	Понятно
+com.tinnove.visualizationservice:string/tip_tittle_warm	-1	温馨提示	Добрые советы	Обратите внимание
+com.tinnove.visualizationservice:string/tip_toast_seat_adjust_error	-1	位置调用失败	Не удалось определить местоположение	Не удалось восстановить положение
+com.tinnove.visualizationservice:string/tip_toast_seat_adjust_fail	-1	座椅运动中，座椅位置调用失败	Пока сиденье находится в движении, вызов положения сиденья не выполняется.	Сиденье движется. Не удалось восстановить положение.
+com.tinnove.visualizationservice:string/tip_toast_seat_adjust_moving	-1	座椅运动中，座椅位置记忆失败		Память положения сиденья выходит из строя во время движения сиденья.
+com.tinnove.visualizationservice:string/tip_toast_seat_adjust_prohibit	-1	为保障行驶安全，请使用物理按键调节	Чтобы обеспечить безопасность вождения, используйте физические кнопки для регулировки.	Для безопасности движения используйте физические кнопки регулировки.
+com.tinnove.visualizationservice:string/tip_toast_seat_adjust_success	-1	位置调用成功	Вызов местоположения успешен	Положение восстановлено
+com.tinnove.visualizationservice:string/tip_toast_seat_apply_prohibit	-1	车辆未处于P挡，位置调用失败	Автомобиль не находится на передаче P, и вызов местоположения не удался.	Для вызова положения сиденья включите режим P.
+com.tinnove.visualizationservice:string/tip_toast_seat_memory_fail	-1	位置记忆失败	Сбой в памяти местоположения	Не удалось сохранить положение.
+com.tinnove.visualizationservice:string/tip_toast_seat_memory_moving	-1	座椅运动中，位置记忆失败	Память положения выходит из строя во время движения сиденья	Не удалось сохранить положение: сиденье движется.
+com.tinnove.visualizationservice:string/tip_toast_seat_memory_no_data	-1	当前位置无数据，请先保存座椅位置	Для текущего местоположения нет данных, сначала сохраните положение сиденья.	Положение ещё не задано. Сначала сохраните его.
+com.tinnove.visualizationservice:string/tip_toast_seat_memory_refresh_success	-1	零重力模式已复位至推荐位		Режим невесомости сброшен в рекомендуемое положение.
+com.tinnove.visualizationservice:string/tip_toast_seat_memory_success	-1	位置记忆成功	Запоминание местоположения выполнено успешно	Положение сохранено.
+com.tinnove.visualizationservice:string/tip_warn	-1	温馨提醒	Теплое напоминание	Внимание
+com.tinnove.visualizationservice:string/toast_keyless_driving	-1	无钥匙驾驶中		Бесключевое вождение
+com.tinnove.visualizationservice:string/toast_keyless_end	-1	无钥匙驾驶授权结束，请联系车主锁车或重新授权		Разрешение на вождение без ключа прекращено. Свяжитесь с владельцем автомобиля, чтобы запереть автомобиль или повторно авторизовать его.
+com.tinnove.visualizationservice:string/tong_xing_bind_phone_subtitle	-1	绑定后可同步内容至手机		После привязки контент можно синхронизировать с мобильным телефоном.
+com.tinnove.visualizationservice:string/tong_xing_bind_phone_title	-1	微信扫码绑定桐行车主账号		Отсканируйте QR-код WeChat, чтобы привязать учетную запись владельца автомобиля Tonghang.
+com.tinnove.visualizationservice:string/tong_xing_share_phone_title	-1	微信扫码分享内容至手机		Отсканируйте QR-код WeChat, чтобы поделиться контентом на свой мобильный телефон.
+com.tinnove.visualizationservice:string/too_frequent_operation_remind	-1	操作频率过快，请稍后再试哦	Рабочая частота слишком высокая, повторите попытку позже.	Действия выполняются слишком часто. Попробуйте позже.
+com.tinnove.visualizationservice:string/tpms_fault	-1	胎压监测系统故障，请检查维修		Неисправность системы контроля давления в шинах, проверьте и отремонтируйте.
+com.tinnove.visualizationservice:string/traffic_no_prompt	-1	勾选后不在提示		Больше никаких подсказок после проверки
+com.tinnove.visualizationservice:string/transmission_fault_01	-1	变速器故障，请检查维修		Неисправность коробки передач, проверьте и отремонтируйте.
+com.tinnove.visualizationservice:string/transmission_fault_02	-1	变速器功能限制，请检查维修		Функция трансмиссии ограничена, проверьте и отремонтируйте.
+com.tinnove.visualizationservice:string/transmission_fault_03	-1	变速器故障，请靠边停车		Сбой в трансмиссии, пожалуйста, остановитесь.
+com.tinnove.visualizationservice:string/transmission_fault_04	-1	变速器温度高，动力受限		Температура передачи высокая, а мощность ограничена.
+com.tinnove.visualizationservice:string/transmission_fault_05	-1	电驱变速器温度高，动力受限		Трансмиссия с электроприводом имеет высокую температуру и ограниченную мощность.
+com.tinnove.visualizationservice:string/transmission_fault_06	-1	变速器温度过高，请靠边停车		Температура коробки передач слишком высокая, пожалуйста, остановитесь.
+com.tinnove.visualizationservice:string/transmission_fault_07	-1	电驱变速器温度过高，请安全停车		Температура трансмиссии электропривода слишком высока, пожалуйста, остановитесь с осторожностью.
+com.tinnove.visualizationservice:string/transmission_oil_temp_high_01	-1	变速器温度高，动力受限		Температура передачи высокая, а мощность ограничена.
+com.tinnove.visualizationservice:string/transmission_oil_temp_high_02	-1	变速器温度过高，请靠边停车		Температура коробки передач слишком высокая, пожалуйста, остановитесь.
+com.tinnove.visualizationservice:string/transmission_oil_temp_high_03	-1	变速器温度高，动力受限		Температура передачи высокая, а мощность ограничена.
+com.tinnove.visualizationservice:string/trunk_door_open	-1	背门打开		задняя дверь открыта
+com.tinnove.visualizationservice:string/tts_content_anti_pinch	-1	%1$s车窗触发防夹，请注意		%1$sСтекло автомобиля срабатывает от защемления, пожалуйста, обратите внимание
+com.tinnove.visualizationservice:string/tts_window_driver	-1	主驾		Водитель
+com.tinnove.visualizationservice:string/tts_window_left_area	-1	左后		задний левый
+com.tinnove.visualizationservice:string/tts_window_passenger	-1	副驾		Пассажир
+com.tinnove.visualizationservice:string/tts_window_right_area	-1	右后		правый задний
+com.tinnove.visualizationservice:string/tx_bind_account_bind	-1	绑定		обязательность
+com.tinnove.visualizationservice:string/tx_bind_account_title	-1	确认绑定车机账号与桐行车主账号？		Подтвердить привязку учетной записи машины к учетной записи владельца автомобиля Tonghang?
+com.tinnove.visualizationservice:string/tx_bind_cancel	-1	切换账号		Сменить аккаунт
+com.tinnove.visualizationservice:string/tx_bind_confirm	-1	确认绑定		Подтвердить привязку
+com.tinnove.visualizationservice:string/tx_bind_fail	-1	绑定失败		Привязка не удалась
+com.tinnove.visualizationservice:string/tx_bind_hint	-1	确认关联这个桐行车主账号到		Подтвердите привязку этой учетной записи владельца автомобиля в Тонхане к
+com.tinnove.visualizationservice:string/tx_bind_no_network	-1	请检查网络连接后再重试		Пожалуйста, проверьте сетевое соединение и повторите попытку.
+com.tinnove.visualizationservice:string/tx_bind_success	-1	绑定成功		Привязка прошла успешно
+com.tinnove.visualizationservice:string/tx_bind_switch_account	-1	切换账号失败，请稍后重试		Не удалось переключить аккаунты. Повторите попытку позже.
+com.tinnove.visualizationservice:string/tx_bind_title	-1	请使用手机微信扫码绑定此账号		Пожалуйста, используйте WeChat вашего мобильного телефона для сканирования QR-кода, чтобы привязать эту учетную запись.
+com.tinnove.visualizationservice:string/tx_bind_title_hint	-1	扫码绑定		Сканируйте код для привязки
+com.tinnove.visualizationservice:string/tx_login_title_1	-1	请使用		Пожалуйста, используйте
+com.tinnove.visualizationservice:string/tx_login_title_2	-1	微信		Вичат
+com.tinnove.visualizationservice:string/tx_login_title_hint	-1	使用手机微信扫码绑定账号		Используйте WeChat мобильного телефона, чтобы отсканировать QR-код, чтобы привязать учетную запись.
+com.tinnove.visualizationservice:string/tx_qrcode_fail	-1	二维码加载失败，请重试		Не удалось загрузить QR-код. Повторите попытку.
+com.tinnove.visualizationservice:string/ucrop_crop	-1	裁剪		Обрезать
+com.tinnove.visualizationservice:string/ucrop_label_edit_photo	-1	裁剪		Обрезать
+com.tinnove.visualizationservice:string/ucrop_label_original	-1	原始比例		оригинальные пропорции
+com.tinnove.visualizationservice:string/ucrop_menu_crop	-1	裁剪		Обрезать
+com.tinnove.visualizationservice:string/ucrop_rotate	-1	旋转		вращать
+com.tinnove.visualizationservice:string/ucrop_scale	-1	缩放		Увеличить
+com.tinnove.visualizationservice:string/unknown	-1	未知号码	неизвестный номер	Неизвестный номер
+com.tinnove.visualizationservice:string/unlock_failed	-1	油箱门解锁失败，请检查维修		Не удалось разблокировать дверцу топливного бака, проверьте техническое обслуживание.
+com.tinnove.visualizationservice:string/unlocked_refuel	-1	油箱门解锁完成，请加注燃油		Лючок топливного бака разблокирован, залейте топливо.
+com.tinnove.visualizationservice:string/unlocking_fuel_tank_door	-1	正在解锁油箱门，请等待		Разблокировка дверцы топливного бака, пожалуйста, подождите
+com.tinnove.visualizationservice:string/upload_failed	-1	用户反馈共享日志上传失败		Не удалось загрузить общий журнал отзывов пользователей.
+com.tinnove.visualizationservice:string/usb_insert	-1	USB已连接		USB подключен
+com.tinnove.visualizationservice:string/usb_pull_out	-1	USB已断开		USB отключен
+com.tinnove.visualizationservice:string/usb_view	-1	查看		Проверять
+com.tinnove.visualizationservice:string/user_mode_auto_shutdown_prompt	-1	车辆将在2分钟内自动下电，请启动车辆或检查蓄电池充电系统		Автомобиль автоматически выключится в течение 2 минут. Пожалуйста, запустите двигатель или проверьте систему зарядки аккумулятора.
+com.tinnove.visualizationservice:string/user_mode_auto_shutdown_prompt_unlock_fail	-1	充电电子锁解锁不成功，可通过行李箱内拉索手动解锁电子锁		Если электронный замок зарядки не удалось разблокировать, вы можете разблокировать электронный замок вручную с помощью кабеля в чемодане.
+com.tinnove.visualizationservice:string/v7_preference_off	-1	关闭	закрытие	Выключено
+com.tinnove.visualizationservice:string/v7_preference_off	-1	關閉		Выключено
+com.tinnove.visualizationservice:string/v7_preference_on	-1	开启	включать	Включено
+com.tinnove.visualizationservice:string/v7_preference_on	-1	開啟		Включено
+com.tinnove.visualizationservice:string/vehicle_light	-1	车灯	фары автомобиля	Освещение
+com.tinnove.visualizationservice:string/vehicle_mode_prompt_alarm_car_mode_battery_left	-1	为保证电量充足，请启动发动机		Чтобы обеспечить достаточную мощность, запустите двигатель.
+com.tinnove.visualizationservice:string/vehicle_mode_prompt_alarm_car_mode_factory	-1	工厂模式，请联系经销商		Заводской режим, обратитесь к своему дилеру.
+com.tinnove.visualizationservice:string/vehicle_mode_prompt_alarm_car_mode_reset_fail	-1	重置失败		Сбросить не удалось
+com.tinnove.visualizationservice:string/vehicle_mode_prompt_alarm_car_mode_reset_success	-1	重置成功		Сброс успешен
+com.tinnove.visualizationservice:string/vehicle_mode_prompt_alarm_car_mode_reseting	-1	重置进行中		Выполняется сброс
+com.tinnove.visualizationservice:string/vehicle_mode_prompt_alarm_car_mode_storage_battery	-1	为保证电量充足，请启动发动机		Чтобы обеспечить достаточную мощность, запустите двигатель.
+com.tinnove.visualizationservice:string/vehicle_mode_prompt_alarm_car_mode_transport	-1	运输模式，请联系经销商		Режим доставки, пожалуйста, свяжитесь с вашим дилером
+com.tinnove.visualizationservice:string/vehicle_not_turend_off_alarm	-1	车辆未下电		Автомобиль не выключен
+com.tinnove.visualizationservice:string/vehicle_not_turned_off	-1	车辆未下电		Автомобиль не выключен
+com.tinnove.visualizationservice:string/vehicle_phone_link	-1	手机互联	Мобильный Интернет	Подключение телефона
+com.tinnove.visualizationservice:string/vehicle_serious_fault	-1	车辆有严重故障，请远离车辆并联系服务站		Если у автомобиля возникла серьезная проблема, держитесь подальше от него и обратитесь на станцию ​​технического обслуживания.
+com.tinnove.visualizationservice:string/view_notice	-1	请在暴打嘟嘟卡片展开后进行操作		Пожалуйста, действуйте после расширения карты Баодадуду.
+com.tinnove.visualizationservice:string/virtual_number	-1	本机号码	Местный номер	Номер этого устройства
+com.tinnove.visualizationservice:string/vision	-1	视觉	Зрение	Изображение
+com.tinnove.visualizationservice:string/vital_sign_detection	-1	车内雷达故障，生命体征探测功能已关闭		Радар в автомобиле неисправен, а функция обнаружения жизненно важных функций отключена.
+com.tinnove.visualizationservice:string/voice	-1	语音		голос
+com.tinnove.visualizationservice:string/voice	-1	语音来电播报	Голосовое оповещение о вызове	Голосовое уведомление о вызове
+com.tinnove.visualizationservice:string/wait_vehicle_shift	-1	请等待车辆启动完成后切换挡位		Пожалуйста, подождите, пока автомобиль заведется, а затем переключите передачу.
+com.tinnove.visualizationservice:string/washing_fluid_level_low_alarm	-1	洗涤液位低，请检查		Уровень моющей жидкости низкий, проверьте.
+com.tinnove.visualizationservice:string/wifi_connected_failed	-1	WLAN连接失败		Не удалось подключиться к WLAN
+com.tinnove.visualizationservice:string/wifi_traffic	-1	当前应用WLAN权限关闭，是否开启权限		Разрешение WLAN текущего приложения отключено. Вы хотите включить разрешение?
+com.tinnove.visualizationservice:string/wireless_charge_status	-1	无线充电工作状态	Рабочее состояние беспроводной зарядки	Состояние беспроводной зарядки
+com.tinnove.visualizationservice:string/wireless_charge_status_nine	-1	请确保充电区域无NFC卡，并将手机置于核心充电区域。	Убедитесь, что в зоне зарядки нет карты NFC, и поместите телефон в основную зону зарядки.	Уберите карту NFC с площадки и положите телефон по центру.
+com.tinnove.visualizationservice:string/wireless_charge_status_seven	-1	无线充电器温度过高，请移开手机稍后再试	Температура беспроводного зарядного устройства слишком высока. Пожалуйста, отключите телефон и повторите попытку позже.	Площадка перегрелась. Уберите телефон и повторите попытку позже.
+com.tinnove.visualizationservice:string/wireless_charge_status_three	-1	请确保充电区域无金属异物，并将手机置于核心充电区域	Убедитесь, что в зоне зарядки нет посторонних металлических предметов, и поместите телефон в основную зону зарядки.	Уберите металлические предметы с площадки и положите телефон по центру.
+com.tinnove.visualizationservice:string/wireless_charge_status_two	-1	使用无线充电时，请勿将NFC卡或任何金属物品（包括金属指环、贴片或磁吸手机壳）放在手机下方。	При использовании беспроводной зарядки не кладите карту NFC или какие-либо металлические предметы (включая металлические кольца, нашивки или магнитные чехлы) под телефон.	Не кладите под телефон карты NFC и металлические предметы, в том числе кольца-держатели, накладки и магнитные чехлы.
+com.tinnove.visualizationservice:string/wt_date_picker_friday	-1	五	Пт	Пт
+com.tinnove.visualizationservice:string/wt_date_picker_monday	-1	一	Пн	Пн
+com.tinnove.visualizationservice:string/wt_date_picker_saturday	-1	六	Сб	Сб
+com.tinnove.visualizationservice:string/wt_date_picker_sunday	-1	日	Вс	Вс
+com.tinnove.visualizationservice:string/wt_date_picker_thursday	-1	四	Чт	Чт
+com.tinnove.visualizationservice:string/wt_date_picker_tuesday	-1	二	Вт	Вт
+com.tinnove.visualizationservice:string/wt_date_picker_wednesday	-1	三	Ср	Ср
+com.tinnove.visualizationservice:string/wt_edit_text_hint	-1	默认文字	Текст	Текст по умолчанию
+com.tinnove.visualizationservice:string/wt_edit_text_prompt	-1	提示文字	Подсказка	Подсказка
+com.tinnove.visualizationservice:string/wt_keyboard_hint_bubble_text	-1	按住键盘任意位置可拖动（包括候选字区域）	Удерживайте клавиатуру, чтобы перетащить	Чтобы переместить клавиатуру, удерживайте любую её область, включая строку подсказок.
+com.tinnove.visualizationservice:string/wt_navigation_group_app_back_text	-1	返回	Назад	Назад
+com.tinnove.visualizationservice:string/wt_navigation_group_search_hint	-1	搜索	Поиск	Поиск
+com.tinnove.visualizationservice:string/wtcapsule_item_default_name	-1	自定义	Своё	Свой вариант
+com.tinnove.visualizationservice:string/wtinput_text_hint	-1	请输入	Введите	Введите текст
+com.tinnove.visualizationservice:string/wtsearch_text_hint	-1	请输入	Введите	Введите запрос
+com.tinnove.visualizationservice:string/zero_g_model	-1	零重力模式	режим невесомости	Режим невесомости
+com.tinnove.visualizationservice:string/zero_g_model_str_tip	-1	星际般舒适体验，尽享极致放松		Межзвездный комфорт для максимального расслабления
+com.tinnove.visualizationservice:view/charge_notice_acknowledge	-1	知道了	Понятно	Ок
+com.tinnove.visualizationservice:view/charge_notice_acknowledge	-1	知道了	знал	Ок
+com.tinnove.visualizationservice:view/osd_volume_title	-1	媒体		Мультимедиа
+com.tinnove.visualizationservice:view/osd_volume_title	-1	导航		Навигация
+com.tinnove.visualizationservice:view/osd_volume_title	-1	提示音		Сигналы
+com.tinnove.visualizationservice:view/osd_volume_title	-1	电话		Разговор
+com.tinnove.visualizationservice:view/osd_volume_title	-1	语音		Помощник
+com.tinnove.visualizationservice:view/osd_volume_title	-1	铃声		Звонок

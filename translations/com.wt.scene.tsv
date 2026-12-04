@@ -696,3 +696,658 @@ com.wt.scene:string/xi_che_sub_title	-1	若在传送带上自动洗车，请挂�
 com.wt.scene:string/xi_che_tips	-1	当前处于勿扰状态，蓝牙电话将会转移到手机		Режим «Не беспокоить»: звонки Bluetooth будут переведены на телефон
 com.wt.scene:string/xi_che_top_tips	-1	洗车模式中，请保持车速≤10km/h，且挡位为P挡或N挡，否则将自动退出洗车模式。		В режиме мойки поддерживайте скорость ≤10 км/ч и положение P или N, иначе режим выключится автоматически.
 com.wt.scene:string/yes	-1	是		Да
+com.wt.scene:array/camp_bed_item	0	超级大床	кровать «супер-кинг-сайз»	Большая кровать
+com.wt.scene:array/camp_bed_item	1	左单人床	Левая односпальная кровать	Односпальная слева
+com.wt.scene:array/camp_bed_item	2	右单人床	Правая односпальная кровать	Односпальная справа
+com.wt.scene:array/rest_theme_names	0	眠谧梦谷	Долина грез	Долина сна
+com.wt.scene:array/rest_theme_names	1	温暖方居	Теплая и комфортная жизнь	Тёплый уют
+com.wt.scene:array/rest_theme_names	2	森林氧吧	Лесной кислородный бар	Лесной воздух
+com.wt.scene:array/s_mode_vcar_massageTypes	0	波浪	Волна	Волна
+com.wt.scene:array/s_mode_vcar_massageTypes	1	猫步	Кошачий шаг	Кошачьи шаги
+com.wt.scene:array/s_mode_vcar_massageTypes	2	腰部	Поясница	Поясница
+com.wt.scene:array/s_mode_vcar_massageTypes	3	肩部	Плечи	Плечи
+com.wt.scene:array/s_mode_vcar_massageTypes	4	蛇形	Змейка	Змейка
+com.wt.scene:array/s_mode_vcar_massageTypes	5	脉冲	Импульс	Пульсация
+com.wt.scene:array/s_mode_vcar_massageTypes	6	缓冲	буфер	Мягкий
+com.wt.scene:array/s_mode_vcar_massageTypes	7	推拿	Разминание	Разминание
+com.wt.scene:string/abc_action_bar_up_description	-1	转到上一层级		Перейти на предыдущий уровень
+com.wt.scene:string/abc_action_mode_done	-1	完成		Готово
+com.wt.scene:string/abc_activity_chooser_view_see_all	-1	查看全部		Посмотреть все
+com.wt.scene:string/abc_activitychooserview_choose_application	-1	选择应用		Выберите приложение
+com.wt.scene:string/abc_capital_off	-1	关闭		закрытие
+com.wt.scene:string/abc_capital_on	-1	开启		включать
+com.wt.scene:string/abc_search_hint	-1	搜索…		поиск…
+com.wt.scene:string/abc_searchview_description_search	-1	搜索		Поиск
+com.wt.scene:string/abc_toolbar_collapse_description	-1	收起		закрывать
+com.wt.scene:string/air_condition_setting	-1	空调联动	Соединение с кондиционером	Связь с климатом
+com.wt.scene:string/air_title_tip	-1	打开开关，进入休憩模式时将自动调节空调，关闭开关，进入休憩模式时不调节空调状态。	Включите переключатель, и кондиционер будет автоматически регулироваться при входе в режим покоя. Выключите переключатель, и кондиционер не будет регулироваться при входе в режим покоя.	Если включено, режим отдыха автоматически настраивает климат. Если выключено, состояние климата не меняется.
+com.wt.scene:string/air_title_tip_fugue	-1	打开开关，进入神游模式时将自动调节空调，关闭开关，进入神游模式时不调节空调状态。	Включите переключатель, и кондиционер будет автоматически регулироваться при входе в режим фуги. Выключите переключатель, и кондиционер не будет регулироваться при входе в режим фуги.	Если включено, режим путешествия автоматически настраивает климат. Если выключено, состояние климата не меняется.
+com.wt.scene:string/air_title_tip_meditation	-1	打开开关，进入冥想模式时将自动调节空调，关闭开关，进入冥想模式时不调节空调状态。	Включите переключатель, и кондиционер будет автоматически регулироваться при входе в режим медитации. Выключите переключатель, и кондиционер не будет регулироваться при входе в режим медитации.	Если включено, режим медитации автоматически настраивает климат. Если выключено, состояние климата не меняется.
+com.wt.scene:string/air_title_tip_movie	-1	打开开关，进入观影模式时将自动调节空调；关闭开关，进入观影模式时不调节空调状态。	Включите переключатель, и кондиционер будет автоматически регулироваться при входе в режим просмотра фильмов; выключите переключатель, и кондиционер не будет регулироваться при переходе в режим просмотра фильмов.	Если включено, режим кино автоматически настраивает климат. Если выключено, состояние климата не меняется.
+com.wt.scene:string/alarm_switch_close	-1	关闭闹钟	выключить будильник	Выключить будильник
+com.wt.scene:string/alarm_switch_open	-1	打开闹钟	включить будильник	Включить будильник
+com.wt.scene:string/alarm_volume_title	-1	闹钟音量	Громкость сигнала тревоги	Громкость будильника
+com.wt.scene:string/app_name_main	-1	情景模式	Сценарий	Сценарии
+com.wt.scene:string/areaid	-1	域		Зона
+com.wt.scene:string/back_driver_seat	-1	后排	задний ряд	Задний ряд
+com.wt.scene:string/bottomsheet_action_expand_halfway	-1	展开到一半高度		Развернуть наполовину
+com.wt.scene:string/bs_seat_message	-1	座椅按摩	массаж сиденья	Массаж сидений
+com.wt.scene:string/bs_seat_message_copilot	-1	副驾座椅按摩	Массаж пассажирского сиденья	Массаж сиденья пассажира
+com.wt.scene:string/bs_seat_message_main	-1	主驾座椅按摩	Массаж водительского сиденья	Массаж сиденья водителя
+com.wt.scene:string/camp_alarm_set	-1	闹钟	Будильник	Будильник
+com.wt.scene:string/camp_bed_collect	-1	一键收床	Закройте кровать одним щелчком мыши	Сложить кровать
+com.wt.scene:string/camp_bed_hint_before_collect	-1	一键收床后，对应座椅状态自动恢复至成床前的状态	После складывания кровати одним щелчком мыши соответствующее состояние сиденья автоматически вернется к состоянию до того, как кровать была заправлена.	Сиденья автоматически вернутся в положения до раскладывания кровати.
+com.wt.scene:string/camp_bed_hint_before_start	-1	开启睡眠空间，将连通前后排座椅，请取下前排头枕并清理物品	Откройте спальное место и соедините передние и задние сиденья. Пожалуйста, снимите передний подголовник и очистите предметы.	Для спального места соединяются передние и задние сиденья. Снимите передние подголовники и уберите вещи.
+com.wt.scene:string/camp_bed_hint_on_start	-1	后将自动调节座椅，请乘客离开车内，注意安全	Сиденье будет автоматически отрегулировано позже. Пассажиров просят выйти из автомобиля и обратить внимание на безопасность.	до автоматического перемещения сидений. Пассажиры должны выйти. Будьте осторожны.
+com.wt.scene:string/camp_bed_start	-1	一键成床	Заправьте кровать одним щелчком мыши	Разложить кровать
+com.wt.scene:string/camp_bed_start_hint	-1	手动退出睡眠空间或露营模式，将自动恢复座椅	Выход из режима сна или кемпинга вручную автоматически восстановит сиденье.	При ручном выходе из спального пространства или кемпинга сиденья восстановят положение.
+com.wt.scene:string/camp_bed_title	-1	睡眠空间	спальное место	Спальное пространство
+com.wt.scene:string/camp_bed_title_end	-1	睡眠空间（收床）	Спальное место (кровать)	Спальное пространство: складывание
+com.wt.scene:string/camp_bed_title_start	-1	睡眠空间（成床）	Спальное место (взрослая кровать)	Спальное пространство: раскладывание
+com.wt.scene:string/camp_exit_ready	-1	露营模式开启，已自动退出READY状态	Режим кемпинга включен и автоматически вышел из состояния ГОТОВНОСТИ.	Кемпинг включён. Автомобиль автоматически вышел из READY.
+com.wt.scene:string/camp_low_battery_tip	-1	主人，您的电池电量不足，为您退出露营模式	Мастер, у вас разряжена батарея. Пожалуйста, выйдите из режима кемпинга.	Недостаточно заряда. Режим кемпинга выключается.
+com.wt.scene:string/camp_mode_desc	-1	自动调节座舱环境，营造舒适的露营睡眠环境\n开启将调节座椅，建议后排无人时使用	Автоматически настраивает условия в кабине, чтобы создать комфортные условия для сна в походе.\n Включение этой функции приведет к регулировке сиденья. Рекомендуется использовать его, когда на заднем сиденье никого нет.	Автоматически создаёт удобные условия для сна в кемпинге.\nСиденья будут перемещаться. Рекомендуется использовать без пассажиров сзади.
+com.wt.scene:string/camp_mode_end	-1	结束	Заканчивать	Завершить
+com.wt.scene:string/camp_mode_has_exit	-1	露营模式已退出	Режим кемпинга закрыт.	Кемпинг выключен
+com.wt.scene:string/camp_mode_has_open	-1	露营模式已开启	Режим кемпинга включен.	Кемпинг включён
+com.wt.scene:string/camp_mode_name	-1	露营模式	режим кемпинга	Режим кемпинга
+com.wt.scene:string/camp_mode_name_simple	-1	露营	кемпинг	Кемпинг
+com.wt.scene:string/camp_mode_sleep_has_exit	-1	露营睡眠模式已退出	Режим сна для кемпинга отключен.	Сон в кемпинге выключен
+com.wt.scene:string/camp_mode_start	-1	开始	начинать	Начать
+com.wt.scene:string/camp_mode_success_toast	-1	正在为您开启露营模式，请注意后排乘客安全	У вас включается режим кемпинга, обратите внимание на безопасность задних пассажиров	Включение кемпинга. Следите за безопасностью пассажиров сзади.
+com.wt.scene:string/camp_user_hint_dialog_message	-1	即将移动座椅位置，请确认后排无人时使用	Положение сиденья скоро будет изменено. Перед использованием убедитесь, что на заднем сиденье никого нет.	Сиденья будут перемещаться. Убедитесь, что сзади никого нет.
+com.wt.scene:string/cancel	-1	取消	Отмена	Отмена
+com.wt.scene:string/car_sound_setting_five	-1	音效5	Звуковые эффекты 5	Эффект 5
+com.wt.scene:string/car_sound_setting_four	-1	音效4	Звуковые эффекты 4	Эффект 4
+com.wt.scene:string/car_sound_setting_one	-1	音效1	звуковые эффекты 1	Эффект 1
+com.wt.scene:string/car_sound_setting_six	-1	音效6	Звуковые эффекты 6	Эффект 6
+com.wt.scene:string/car_sound_setting_three	-1	音效3	Звуковые эффекты 3	Эффект 3
+com.wt.scene:string/car_sound_setting_title	-1	音效选择	Выбор звукового эффекта	Выбор звукового эффекта
+com.wt.scene:string/car_sound_setting_two	-1	音效2	Звуковые эффекты 2	Эффект 2
+com.wt.scene:string/car_ui_alert_dialog_default_button	-1	关闭		закрытие
+com.wt.scene:string/car_ui_preference_switch_off	-1	关闭		закрытие
+com.wt.scene:string/car_ui_preference_switch_on	-1	开启		включать
+com.wt.scene:string/car_ui_restricted_while_driving	-1	驾车时无法使用此功能		Эта функция недоступна во время вождения.
+com.wt.scene:string/car_ui_scrollbar_page_down_button	-1	向下滚动		прокрутите вниз
+com.wt.scene:string/car_ui_scrollbar_page_up_button	-1	向上滚动		прокрутить вверх
+com.wt.scene:string/car_ui_scrolling_limited_message	-1	驾车时滚动操作受限		Ограниченная прокрутка во время вождения
+com.wt.scene:string/car_ui_toolbar_default_search_hint	-1	搜索…		поиск…
+com.wt.scene:string/car_ui_toolbar_menu_item_overflow_title	-1	溢出菜单		дополнительное меню
+com.wt.scene:string/car_ui_toolbar_menu_item_search_title	-1	搜索		Поиск
+com.wt.scene:string/car_ui_toolbar_menu_item_settings_title	-1	设置		настраивать
+com.wt.scene:string/car_ui_toolbar_nav_icon_content_description	-1	返回		Назад
+com.wt.scene:string/car_window_close	-1	关闭	закрытие	Закрыть
+com.wt.scene:string/car_window_open	-1	开启	включать	Открыть
+com.wt.scene:string/car_window_open_little	-1	通风	Обдув	Проветривание
+com.wt.scene:string/car_window_title	-1	车窗设置	настройки окон автомобиля	Настройки окон
+com.wt.scene:string/chair_massage_type_five	-1	猫步模式	модель подиума	Кошачьи шаги
+com.wt.scene:string/chair_massage_type_four	-1	背部舒缓	Успокаивающий спину	Расслабление спины
+com.wt.scene:string/chair_massage_type_one	-1	经典模式	Классический режим	Классический
+com.wt.scene:string/chair_massage_type_three	-1	腰部舒缓	Рельеф талии	Расслабление поясницы
+com.wt.scene:string/chair_massage_type_two	-1	松弛模式	Режим релаксации	Расслабляющий
+com.wt.scene:string/chair_setting_name	-1	主驾座椅按摩	Массаж водительского сиденья	Массаж сиденья водителя
+com.wt.scene:string/chair_setting_strength_high	-1	高	высокий	Высокая
+com.wt.scene:string/chair_setting_strength_low	-1	低	Низкий	Низкая
+com.wt.scene:string/chair_setting_strength_middle	-1	中	середина	Средняя
+com.wt.scene:string/chair_setting_strength_title	-1	按摩强度	Интенсивность массажа	Интенсивность массажа
+com.wt.scene:string/chair_setting_type_name_title	-1	按摩类型	тип массажа	Вид массажа
+com.wt.scene:string/character_counter_content_description	-1	输入了 %1$d 个字符（上限为 %2$d 个）		Введено %1$d из %2$d
+com.wt.scene:string/character_counter_overflowed_content_description	-1	超出字符数限制（共 %1$d 个，上限为 %2$d 个）		Лимит символов: %1$d из %2$d
+com.wt.scene:string/charging_failed_toast	-1	请在电量20%%及以上，再打开休憩模式	Пожалуйста, включите спящий режим, когда уровень заряда батареи составляет 20%% или выше.	Режим отдыха доступен при заряде не ниже 20%%
+com.wt.scene:string/child_mode_camera_connect_loading	-1	摄像头加载中...	Камера загружается...	Загрузка камеры...
+com.wt.scene:string/child_mode_camera_hardware_link_error	-1	摄像头连接异常，请检查摄像头	Соединение камеры ненормальное, проверьте камеру.	Ошибка подключения камеры. Проверьте её.
+com.wt.scene:string/child_mode_camera_loading	-1	摄像头加载中...	Камера загружается...	Загрузка камеры...
+com.wt.scene:string/child_mode_camera_no_permission	-1	没有相机权限,	Нет разрешения на камеру,	Нет разрешения на камеру,
+com.wt.scene:string/child_mode_camera_un_use_fail	-1	摄像头被占用，%s无法开启	Камера занята, и [0] невозможно открыть.	Камера занята. Нельзя включить %s.
+com.wt.scene:string/child_mode_desc	-1	当检测到儿童会播放儿童资源，打开实时视频和吸烟检测	При обнаружении ребенка он воспроизводит детские ресурсы, включает живое видео и обнаружение дыма.	При обнаружении ребёнка включает детские материалы, видеонаблюдение и обнаружение курения.
+com.wt.scene:string/child_mode_name	-1	儿童模式	детский режим	Детский режим
+com.wt.scene:string/child_mode_name_simple	-1	儿童	ребенок	Дети
+com.wt.scene:string/child_mode_screen_sleep_fail	-1	屏幕休眠，%s无法开启	Экран спит, [0] невозможно включить	Экран спит. Нельзя включить %s.
+com.wt.scene:string/child_mode_start_by_ims	-1	识别到儿童，已为您打开儿童模式	Ребенок распознан, для вас включен детский режим	Обнаружен ребёнок. Детский режим включён.
+com.wt.scene:string/child_mode_start_tts_when_smoke	-1	为了小朋友的健康，请不要在车内吸烟		Не курите в салоне: это вредно для детей.
+com.wt.scene:string/child_mode_toast_bye	-1	Bye！小朋友下次再见哦！	Пока! Увидимся в следующий раз, дети!	До свидания! До следующей встречи!
+com.wt.scene:string/children_close	-1	已关闭儿童模式	Детский режим отключен.	Детский режим выключен
+com.wt.scene:string/children_open_success	-1	已成功启动儿童模式	Детский режим успешно активирован	Детский режим включён
+com.wt.scene:string/children_window_camera_error	-1	摄像头链接异常	Неисправность связи с камерой	Ошибка подключения камеры
+com.wt.scene:string/children_window_camera_not_open	-1	摄像头未开启	Камера не включена	Камера выключена
+com.wt.scene:string/children_window_confirm_bt	-1	知道了	знал	Понятно
+com.wt.scene:string/children_window_guide_tv	-1	点击切换窗口大小 长按拖动浮窗		Нажмите — размер; удерживайте — перетащить.
+com.wt.scene:string/children_window_guide_tv	-1	点击切换窗口大小\n长按拖动浮窗	Нажмите, чтобы изменить размер окна.\nДлительное нажатие, чтобы перетащить плавающее окно.	Нажмите, чтобы изменить размер окна.\nУдерживайте, чтобы переместить его.
+com.wt.scene:string/city_beijing	-1	北京	Пекин	Пекин
+com.wt.scene:string/city_dubai	-1	迪拜	Дубай	Дубай
+com.wt.scene:string/city_new_york	-1	纽约	Нью-Йорк	Нью-Йорк
+com.wt.scene:string/city_paris	-1	巴黎	Париж	Париж
+com.wt.scene:string/city_seoul	-1	首尔	Сеул	Сеул
+com.wt.scene:string/city_sydney	-1	悉尼	Сидней	Сидней
+com.wt.scene:string/city_tokyo	-1	东京	Токио	Токио
+com.wt.scene:string/clear_text_end_icon_content_description	-1	清除文字		Очистить текст
+com.wt.scene:string/close	-1	关闭	закрытие	Выключить
+com.wt.scene:string/common_mode_fail_door_open_tts	-1	请关闭全车车门后，再打开%s		Закройте все двери, затем включите «%s».
+com.wt.scene:string/common_mode_fail_electric_trouble_tts	-1	请确认您的电池温度正常，再打开%s		Проверьте температуру батареи, затем включите «%s».
+com.wt.scene:string/common_mode_fail_low_electron_tts	-1	请在电量大于%s，再打开%s		Для включения «%2$s» заряд должен быть выше %1$s.
+com.wt.scene:string/common_mode_fail_noGearWash_tts	-1	请在P挡或N挡时进入%s		Выберите P или N, затем включите «%s».
+com.wt.scene:string/common_mode_fail_noP_tts	-1	请在P挡下，再打开%s		Выберите P, затем включите «%s».
+com.wt.scene:string/common_mode_fail_power_state_tts	-1	请将电源置于ON挡后，再打开%s		Включите питание, затем запустите «%s».
+com.wt.scene:string/common_mode_fail_ready_no_tts	-1	请手动退出Ready状态后，再打开%s		Вручную выйдите из READY, затем включите «%s».
+com.wt.scene:string/common_mode_fail_ready_yes_tts	-1	请在Ready状态，再打开%s		Перейдите в READY, затем включите «%s».
+com.wt.scene:string/common_mode_fail_unlink_tts	-1	请拔掉充电枪后，再打开%s		Отключите зарядный кабель, затем включите «%s».
+com.wt.scene:string/confirm	-1	确认	подтверждать	Подтвердить
+com.wt.scene:string/connect_error	-1	失败	неудача	Не удалось
+com.wt.scene:string/connect_error	-1	连接失败		Не удалось подключиться.
+com.wt.scene:string/connect_succ	-1	成功	успех	Выполнено
+com.wt.scene:string/connect_succ	-1	连接成功		Подключено
+com.wt.scene:string/copilot_driver_seat	-1	副驾	Пассажир	Пассажир
+com.wt.scene:string/copilot_driver_seat_full	-1	副驾驶	второй пилот	Передний пассажир
+com.wt.scene:string/copy	-1	复制		копировать
+com.wt.scene:string/dialog_alarm_tip	-1	闹钟提醒	Напоминание о тревоге	Будильник
+com.wt.scene:string/dialog_cancel_button_name	-1	取消	Отмена	Отмена
+com.wt.scene:string/dialog_context	-1	将恢复座椅，氛围灯等设置，您确定要退出吗	Сиденья, окружающее освещение и другие настройки будут восстановлены. Вы уверены, что хотите выйти?	Положения сидений, подсветка и другие настройки восстановятся. Выйти?
+com.wt.scene:string/dialog_exit_button_name	-1	退出	покидать	Выйти
+com.wt.scene:string/dialog_title_meditation	-1	退出冥想模式	Выйти из режима медитации	Выход из медитации
+com.wt.scene:string/door_failed_toast	-1	请关闭全车车门后，再打开休憩模式	Пожалуйста, закройте все двери автомобиля, прежде чем включать режим отдыха.	Закройте все двери перед включением отдыха
+com.wt.scene:string/download	-1	下载	скачать	Скачать
+com.wt.scene:string/download_pause	-1	继续	继续	Продолжить
+com.wt.scene:string/downloading_list_full	-1	下载列表已满，请稍等	下载列表已满，请稍等	Очередь скачивания заполнена. Подождите.
+com.wt.scene:string/electric_fail_exception	-1	您的电池温度低，正在为您退出%s	Температура вашей батареи низкая и вас это беспокоит [0]	Батарея холодная. Выход из %s.
+com.wt.scene:string/electric_failed_toast	-1	当前电量低于20%，无法开启休憩模式	Текущий уровень заряда батареи составляет менее 20 %, и спящий режим невозможно включить.	При заряде ниже 20% отдых недоступен
+com.wt.scene:string/electric_overheated_exception	-1	车辆有严重故障，请远离车辆并联系服务站	Если у автомобиля возникла серьезная проблема, держитесь подальше от него и обратитесь на станцию ​​технического обслуживания.	Серьёзная неисправность. Отойдите от автомобиля и свяжитесь с сервисом.
+com.wt.scene:string/error	-1	错误	Ошибка	Ошибка
+com.wt.scene:string/error_icon_content_description	-1	错误		Ошибка
+com.wt.scene:string/et_dialog_confirm	-1	确认	подтверждать	Подтвердить
+com.wt.scene:string/et_dialog_recommend	-1	推荐	рекомендовать	Рекомендуется
+com.wt.scene:string/et_dialog_title_hint	-1	输入提示语	Введите подсказку	Введите сообщение
+com.wt.scene:string/exception_electric_overheated	-1	检测到电池热失控，系统将为您强制关闭露营模式	Если обнаружен перегрев батареи, система принудительно отключит для вас режим кемпинга.	Обнаружен тепловой разгон батареи. Система принудительно выключит кемпинг.
+com.wt.scene:string/exception_fail_by_brake	-1	%s已退出	%sВыход	Режим «%s» выключен
+com.wt.scene:string/exception_fail_by_electric_not_full	-1	电池电量不足，正在为您退出%s	Низкий заряд батареи, выход из строя [0]	Недостаточно заряда. Режим «%s» выключается.
+com.wt.scene:string/exception_fail_by_electric_not_full_new	-1	电池电量不足，正在退出%s	Низкий заряд батареи, выход [0]	Недостаточно заряда. Режим «%s» выключается.
+com.wt.scene:string/exception_fail_by_not_p	-1	检测到您连续踩了两次刹车，已为您退出%s	Обнаружено, что вы дважды подряд нажали на тормоз и выехали за вас [0]	Два последовательных нажатия тормоза. Режим «%s» выключен.
+com.wt.scene:string/exception_power_off	-1	车辆已下电，正在为您退出露营模式	Транспортное средство выключено и выходит из режима кемпинга для вас.	Питание выключено. Выход из кемпинга.
+com.wt.scene:string/exception_trouble_lamp_on	-1	您的电池温度低，正在为您退出（露营）睡眠模式	Ваша батарея разряжена, и вы выходите из спящего режима (кемпинга)	Батарея холодная. Выход из сна в кемпинге.
+com.wt.scene:string/exception_two_press_brake	-1	检测到您连续踩了两次刹车，系统将为您强制关闭露营模式	Если система обнаружит, что вы дважды подряд нажали на тормоз, система принудительно отключит для вас режим кемпинга.	Обнаружено два последовательных нажатия тормоза. Система принудительно выключит кемпинг.
+com.wt.scene:string/exit_camp_by_no_p	-1	您已进入非P挡，正在为您退出露营模式	Вы включили снаряжение, отличное от P, и мы выходим из режима кемпинга вместо вас.	Селектор выведен из P. Выход из кемпинга.
+com.wt.scene:string/exit_camp_mode	-1	是否退出露营模式	Выходить ли из режима кемпинга	Выйти из кемпинга?
+com.wt.scene:string/exit_camp_mode_tip	-1	是否退出露营模式？	Выйти из режима кемпинга?	Выйти из кемпинга?
+com.wt.scene:string/exit_camp_mode_with_low_battery	-1	电池电量不足,正在为您退出露营模式,请及时给车辆补能,并注意保持车内空气流通	Батарея разряжена, и устройство выходит из режима кемпинга. Пожалуйста, своевременно заряжайте автомобиль и обращайте внимание на поддержание циркуляции воздуха в автомобиле.	Недостаточно заряда. Кемпинг выключается. Пополните энергию автомобиля и обеспечьте циркуляцию воздуха в салоне.
+com.wt.scene:string/exit_pet_mode_tip	-1	是否退出宠物模式？	Выйти из режима питомца?	Выйти из режима питомца?
+com.wt.scene:string/exit_ready_has	-1	露营模式开启，已⾃动退出READY状态	Режим кемпинга включен и автоматически вышел из состояния ГОТОВНОСТИ.	Кемпинг включён. Автомобиль автоматически вышел из READY.
+com.wt.scene:string/exit_ready_tip	-1	请手动退出Ready状态后，再打开露营模式哦	Пожалуйста, вручную выйдите из состояния готовности перед включением режима кемпинга.	Перед включением кемпинга выйдите из READY вручную
+com.wt.scene:string/exit_tts_page_leaving	-1	您已离开休憩模式界面，正在为您退出此模式		Вы вышли из интерфейса режима покоя, и мы выходим из этого режима за вас.
+com.wt.scene:string/exo_controls_fastforward_description	-1	快进		перемотка вперед
+com.wt.scene:string/exo_controls_next_description	-1	下一首		Следующая песня
+com.wt.scene:string/exo_controls_pause_description	-1	暂停		пауза
+com.wt.scene:string/exo_controls_play_description	-1	播放		играть
+com.wt.scene:string/exo_controls_playback_speed_normal	-1	正常		нормальный
+com.wt.scene:string/exo_controls_previous_description	-1	上一首		Предыдущая песня
+com.wt.scene:string/exo_controls_previous_description	-1	返回		Назад
+com.wt.scene:string/exo_controls_repeat_off_description	-1	不重复播放		Не играйте повторно
+com.wt.scene:string/exo_controls_repeat_one_description	-1	重复播放一项		Повторное воспроизведение предмета
+com.wt.scene:string/exo_controls_rewind_description	-1	快退		Перемотка назад
+com.wt.scene:string/exo_controls_settings_description	-1	设置		настраивать
+com.wt.scene:string/exo_controls_stop_description	-1	停止		останавливаться
+com.wt.scene:string/exo_download_description	-1	下载		скачать
+com.wt.scene:string/exo_download_downloading	-1	正在下载		Загрузка
+com.wt.scene:string/exo_download_paused	-1	下载已暂停		Загрузка приостановлена
+com.wt.scene:string/exo_track_role_alternate	-1	其他		другой
+com.wt.scene:string/exo_track_role_closed_captions	-1	字幕		субтитры
+com.wt.scene:string/exo_track_selection_auto	-1	自动		Авто
+com.wt.scene:string/exo_track_selection_none	-1	无		никто
+com.wt.scene:string/exo_track_selection_title_audio	-1	音频		Аудио
+com.wt.scene:string/exo_track_selection_title_video	-1	视频		видео
+com.wt.scene:string/exo_track_unknown	-1	未知		неизвестный
+com.wt.scene:string/expand_button_title	-1	高级		передовой
+com.wt.scene:string/exposed_dropdown_menu_content_description	-1	显示下拉菜单		Показать список
+com.wt.scene:string/fragrance_concentration	-1	香氛浓度	Концентрация аромата	Интенсивность аромата
+com.wt.scene:string/fragrance_concentration_high	-1	高	высокий	Высокая
+com.wt.scene:string/fragrance_concentration_low	-1	低	Низкий	Низкая
+com.wt.scene:string/fragrance_concentration_middle	-1	中	середина	Средняя
+com.wt.scene:string/fragrance_introduce_text	-1	璀璨星辰香水，宛如夜空中最明亮的那颗星辰，它就像一次感官上的盛宴，一段心灵的旅行。 \n\n玫瑰与茉莉的香气逐渐浮现，优雅而迷人。它们如同优雅的舞者，在香气的舞台上尽情舞动，散发出迷人的魅力。这不 仅仅是香气，更是一种情感的传递，一种优雅与浪漫的交融。	Аромат Brilliant Star подобен самой яркой звезде на ночном небе. Это праздник для чувств и путешествие для души. \n\nПостепенно раскрывается аромат розы и жасмина, элегантный и очаровательный. Они подобны элегантным танцовщицам, танцующим на сцене ароматов, излучающим чарующее очарование. Это не просто аромат, но и эмоциональная передача, смесь элегантности и романтики.	Аромат «Сияние звёзд» подобен яркой звезде в ночном небе: праздник чувств и путешествие души. \n\nНоты розы и жасмина постепенно раскрываются в изящном танце. Их очарование соединяет элегантность и романтику, передавая не только аромат, но и настроение.
+com.wt.scene:string/fragrance_name_one	-1	臻	Чжэнь	Совершенство
+com.wt.scene:string/fragrance_name_three	-1	致	К	Изысканность
+com.wt.scene:string/fragrance_name_two	-1	悦	Радость	Радость
+com.wt.scene:string/fragrance_switch_title	-1	香氛开关	Переключатель аромата	Включение ароматизации
+com.wt.scene:string/fragrance_type	-1	香氛类型	Тип аромата	Аромат
+com.wt.scene:string/fugue_mode_desc	-1	打造极致城市氛围，感受不一样的\n喧嚣	Создайте неповторимую городскую атмосферу и почувствуйте разную суету	Погрузитесь в атмосферу города\nи почувствуйте его особый ритм.
+com.wt.scene:string/fugue_mode_name	-1	神游模式	режим фуги	Режим путешествия
+com.wt.scene:string/fugue_mode_name_simple	-1	神游	Фуга	Путешествие
+com.wt.scene:string/funcid	-1	功能ID		ID функции
+com.wt.scene:string/fw_item_setting	-1	设置	настраивать	Настройки
+com.wt.scene:string/gear_failed_toast	-1	请将车辆置于P挡后，再打开休憩模式	Пожалуйста, переведите автомобиль на передачу P, а затем включите режим отдыха.	Перед включением отдыха переведите селектор в P
+com.wt.scene:string/hour_name	-1	小时	Час	ч
+com.wt.scene:string/icarlink_mode_desc	-1	手机投屏联动车辆硬件等，畅享无限内容\n驻车使用时，将移动座椅，请注意安全	Проекция экрана мобильного телефона связана с оборудованием автомобиля и т. д., и вы можете наслаждаться неограниченным контентом.\nПри парковке и использовании сиденье будет перемещаться, обратите внимание на безопасность.	Проекция телефона связана с оборудованием автомобиля для удобных развлечений.\nНа стоянке сиденья будут перемещаться. Будьте осторожны.
+com.wt.scene:string/icarlink_mode_name	-1	手车娱乐模式	Режим развлечений тележки	Развлечения с телефоном
+com.wt.scene:string/icarlink_mode_name_simple	-1	手车娱乐	развлекательная тележка	Развлечения с телефоном
+com.wt.scene:string/icon_content_description	-1	对话框图标		Значок
+com.wt.scene:string/imgview_des_next	-1	下一个	Следующий	Следующий
+com.wt.scene:string/imgview_des_pre	-1	上一个	Предыдущий	Предыдущий
+com.wt.scene:string/imgview_des_xiuqi_settings	-1	设置	настраивать	Настройки
+com.wt.scene:string/info_error	-1	数据错误	数据错误	Ошибка данных
+com.wt.scene:string/inner_car_light_color_title	-1	氛围灯颜色	Цвет окружающего света	Цвет фоновой подсветки
+com.wt.scene:string/inner_car_light_light_title	-1	氛围灯亮度	Яркость окружающего света	Яркость фоновой подсветки
+com.wt.scene:string/inner_car_light_title	-1	氛围灯联动	Связь с окружающим освещением	Связь с фоновой подсветкой
+com.wt.scene:string/inner_car_light_title_hint	-1	氛围灯联动提示	Подсказки по подключению внешнего освещения	Подсказка о фоновой подсветке
+com.wt.scene:string/inner_light_music_title_tip	-1	打开开关，进入嗨歌模式将自动调节氛围灯；关闭开关，进入嗨歌模式不自动调节氛围灯。	Включение переключателя и вход в режим пения автоматически регулируют окружающее освещение; выключение выключателя и вход в режим пения не будут автоматически регулировать окружающее освещение.	Если включено, караоке автоматически настраивает подсветку. Если выключено, состояние подсветки не меняется.
+com.wt.scene:string/inner_light_title_tip	-1	开启该开关，将按休憩模式主题色彩律动30s。	Включение этого переключателя будет ритмично менять цвет темы режима покоя в течение 30 секунд.	Подсветка будет меняться в цветах темы отдыха в течение 30 с.
+com.wt.scene:string/install	-1	安装重试	安装重试	Повторить установку
+com.wt.scene:string/installing	-1	安装中…	安装中…	Установка…
+com.wt.scene:string/introduce_title_text	-1	%s介绍	%sВведение	Описание: %s
+com.wt.scene:string/item_view_role_description	-1	标签页		Вкладка
+com.wt.scene:string/main_driver_seat	-1	主驾	Водитель	Водитель
+com.wt.scene:string/main_driver_seat_full	-1	主驾驶	главный водитель	Водитель
+com.wt.scene:string/material_timepicker_am	-1	上午		Утро
+com.wt.scene:string/material_timepicker_hour	-1	小时		Час
+com.wt.scene:string/material_timepicker_minute	-1	分钟		минута
+com.wt.scene:string/material_timepicker_pm	-1	下午		День
+com.wt.scene:string/material_timepicker_select_time	-1	选择时间		Выберите время
+com.wt.scene:string/meditation_mode_desc	-1	静享冥想空间，一键释放压力，身心归宁	Тихо наслаждайтесь пространством для медитации, снимайте стресс одним щелчком мыши и почувствуйте покой физически и морально.	Тихое пространство для медитации, снятия напряжения и отдыха.
+com.wt.scene:string/meditation_mode_name	-1	冥想模式	режим медитации	Медитация
+com.wt.scene:string/meditation_mode_name_simple	-1	冥想	медитация	Медитация
+com.wt.scene:string/meditation_mode_open_toast	-1	正在为您开启冥想模式，请注意后排乘客安全	У вас включается режим медитации, пожалуйста, обратите внимание на безопасность пассажиров на задних сиденьях.	Включение медитации. Следите за безопасностью пассажиров сзади.
+com.wt.scene:string/meditation_mode_open_toast_no_move	-1	正在为您开启冥想模式	Запускаю для вас режим медитации	Включение медитации
+com.wt.scene:string/meditation_mode_out_common_hint_message	-1	正在退出冥想模式，已存储座椅与车窗状态	Выход из режима медитации, состояние сиденья и окна сохранено.	Выход из медитации. Положения сидений и окон сохранены.
+com.wt.scene:string/meditation_mode_prepare_text	-1	聆听自然白噪音，治愈浮躁心灵~	Слушайте естественный белый шум и исцелите свой порывистый разум~	Расслабьтесь под звуки природы
+com.wt.scene:string/meditation_mode_simple_name	-1	冥想	медитация	Медитация
+com.wt.scene:string/meditation_mode_start_button	-1	结束	Заканчивать	Завершить
+com.wt.scene:string/min_name	-1	分钟	минута	мин
+com.wt.scene:string/mode_button_loading	-1	启动中	Начало	Запуск
+com.wt.scene:string/mode_button_open	-1	开启	включать	Включить
+com.wt.scene:string/mode_button_stop	-1	结束	Заканчивать	Завершить
+com.wt.scene:string/mode_close_status	-1	未开启	Не включено	Не включено
+com.wt.scene:string/mode_exit_charging_anomaly	-1	当前充电中断，请及时处理。	Зарядка в настоящее время прервана, пожалуйста, разберитесь с этим вовремя.	Зарядка прервана. Проверьте подключение.
+com.wt.scene:string/mode_exit_electricOverheated	-1	电池异常，正在退出%s	Неисправность батареи, выход [0]	Ошибка батареи. Режим «%s» выключается.
+com.wt.scene:string/mode_exit_low_power	-1	电池电量不足，正在为您退出%s	Низкий заряд батареи, выход из строя [0]	Недостаточно заряда. Режим «%s» выключается.
+com.wt.scene:string/mode_exit_not_p	-1	您已退出P挡，正在退出%s	Вы вышли из P-передачи и выходите из [0]	Селектор выведен из P. Режим «%s» выключается.
+com.wt.scene:string/mode_exit_not_pn	-1	已退出P挡或N挡，正在退出%s	Выход из передачи P или N, выход из [0]	Селектор выведен из P или N. Режим «%s» выключается.
+com.wt.scene:string/mode_exit_power_off	-1	您已下电，正在为您退出%s	Ваше питание отключено, и мы выходим из системы вместо вас [0]	Питание выключено. Режим «%s» выключается.
+com.wt.scene:string/mode_exit_power_save_mode_open	-1	超级省电模式已开启，正在退出%s	Режим суперэнергосбережения включен и отключен [0]	Максимальное энергосбережение включено. Режим «%s» выключается.
+com.wt.scene:string/mode_exit_speed_limit10	-1	车速>10km/h，正在退出%s	Скорость автомобиля >10 км/ч, выезд [0]	Скорость выше 10 км/ч. Режим «%s» выключается.
+com.wt.scene:string/mode_exit_unknown	-1	正在为您退出%s	Выхожу для тебя%s	Режим «%s» выключается.
+com.wt.scene:string/mode_fail_all_door_close	-1	请关闭全车车门后，再打开%s	Пожалуйста, закройте все двери автомобиля, а затем откройте их снова%s	Закройте все двери перед включением %s.
+com.wt.scene:string/mode_fail_default	-1	条件不满足，打开%s失败	Условия не выполнены и открытие [0] не удалось.	Условия не выполнены. Не удалось включить %s.
+com.wt.scene:string/mode_fail_door_close	-1	请关闭全车车门后，再打开休憩模式	Пожалуйста, закройте все двери автомобиля, прежде чем включать режим отдыха.	Закройте все двери перед включением отдыха
+com.wt.scene:string/mode_fail_electricOverheated	-1	电池异常，无法打开%s	Батарея неисправна и не может быть открыта [0]	Ошибка батареи. Нельзя включить %s.
+com.wt.scene:string/mode_fail_electric_trouble	-1	电池温度低，打开%s失败	Температура батареи низкая, открытие [0] не удалось.	Батарея холодная. Нельзя включить %s.
+com.wt.scene:string/mode_fail_electron_low	-1	请保持充足电量，再打开该模式	Пожалуйста, поддерживайте достаточную мощность перед включением этого режима.	Для включения режима нужен достаточный заряд
+com.wt.scene:string/mode_fail_electron_low_append	-1	请保持充足电量，再打开%s	Пожалуйста, поддерживайте достаточную мощность перед включением [0]	Для включения %s нужен достаточный заряд.
+com.wt.scene:string/mode_fail_engine_open	-1	请将发动机熄灭后，再打开该模式	Пожалуйста, выключите двигатель перед включением этого режима.	Сначала выключите двигатель
+com.wt.scene:string/mode_fail_engine_phev_close	-1	请将发动机开启后，再打开%s	Пожалуйста, включите двигатель перед его включением%s	Сначала запустите двигатель, затем включите %s.
+com.wt.scene:string/mode_fail_engine_phev_open	-1	请将增程器关闭后，再打开%s	Пожалуйста, выключите расширитель диапазона, а затем включите его снова%s	Выключите генераторную установку перед включением %s.
+com.wt.scene:string/mode_fail_engine_phev_open_append	-1	请将增程器关闭后，再打开%s	Пожалуйста, выключите расширитель диапазона, а затем включите его снова%s	Выключите генераторную установку перед включением %s.
+com.wt.scene:string/mode_fail_engine_phev_open_new	-1	请关闭发动机运行开关\n后再打开%s。	Пожалуйста, выключите переключатель запуска двигателя\n, а затем снова включите его [0].	Выключите сервисный запуск двигателя,\nзатем включите %s.
+com.wt.scene:string/mode_fail_fail_p	-1	请在P挡下，再打开%s	Пожалуйста, переключитесь на P и затем откройте [0]	Выберите P перед включением %s.
+com.wt.scene:string/mode_fail_no_charging	-1	请先连接充电枪，再打开该模式	Пожалуйста, сначала подключите зарядный пистолет, а затем включите этот режим.	Сначала подключите зарядный разъём
+com.wt.scene:string/mode_fail_no_charging_append	-1	请先连接充电枪，再打开%s	Пожалуйста, сначала подключите зарядный пистолет, а затем включите его%s	Подключите зарядный разъём перед включением %s.
+com.wt.scene:string/mode_fail_no_engin	-1	请将发动机开启后，再打开%s	Пожалуйста, включите двигатель перед его включением%s	Сначала запустите двигатель, затем включите %s.
+com.wt.scene:string/mode_fail_no_need_link	-1	请断开充电枪后，再打开%s	Пожалуйста, отсоедините зарядный пистолет и откройте его снова%s	Отсоедините зарядный разъём перед включением %s.
+com.wt.scene:string/mode_fail_no_p2	-1	请在P挡下，再打开%s	Пожалуйста, переключитесь на P и затем откройте [0]	Выберите P перед включением %s.
+com.wt.scene:string/mode_fail_outk_power_low2	-1	请在电量大于%s，再打开%s	Пожалуйста, включите [1], когда уровень заряда батареи превышает [0].	Заряд должен быть выше %s для включения %s.
+com.wt.scene:string/mode_fail_over_heated	-1	车辆有严重故障，请远离车辆并联系服务站	Если у автомобиля возникла серьезная проблема, держитесь подальше от него и обратитесь на станцию ​​технического обслуживания.	Серьёзная неисправность. Отойдите от автомобиля и свяжитесь с сервисом.
+com.wt.scene:string/mode_fail_p_or_n_default	-1	请在P挡下或N挡下，再打开%s	Пожалуйста, поверните его в положение P или N, а затем откройте [0]	Выберите P или N перед включением %s.
+com.wt.scene:string/mode_fail_powerSaveMode	-1	超级省电模式已开启，%s暂不可用	Режим суперэнергосбережения включен, [0] временно недоступен.	Максимальное энергосбережение включено. Режим %s временно недоступен.
+com.wt.scene:string/mode_fail_powerSaveMode_widget	-1	已开启超级省电模式，该功能不可用	已开启超级省电模式，该功能不可用	В максимальном энергосбережении функция недоступна
+com.wt.scene:string/mode_fail_power_off	-1	请将车辆上电后，再打开该模式	Пожалуйста, включите автомобиль перед включением этого режима.	Сначала включите питание автомобиля
+com.wt.scene:string/mode_fail_power_off2	-1	请在电源ON挡，再打开%s	Пожалуйста, включите питание, а затем включите его%s	Выберите питание ON перед включением %s.
+com.wt.scene:string/mode_fail_ready_new	-1	请退出READY状态再打开%s。	Пожалуйста, выйдите из состояния ГОТОВО и затем откройте [0].	Выйдите из READY перед включением %s.
+com.wt.scene:string/mode_fail_ready_tip	-1	请在Ready状态下，再打开%s	Пожалуйста, откройте его в состоянии готовности [0]	Перейдите в READY перед включением %s.
+com.wt.scene:string/mode_fail_rest_power_low2	-1	请在电量大于20%%，再打开%s	Пожалуйста, подождите, пока уровень заряда батареи не превысит 20 [0], прежде чем включать [1]	Для включения %s заряд должен быть выше 20%%.
+com.wt.scene:string/mode_fail_speed_limit	-1	请在车速≤%dkm/h后，再打开%s	Включите [1] после того, как скорость автомобиля станет < [0] км/ч.	Снизьте скорость до ≤%d км/ч перед включением %s.
+com.wt.scene:string/mode_introduce_camp	-1	该模式为长时间在车内停留睡眠而设计。开启该模式，车辆将保证电量在20%及以上时，不会自动下电，同时座椅联动。车外灯光关闭，空调开启并设置到外循环，退出露营模式后恢复。_电量低于20%时或者踩两次刹车，将自动退出该模式，退出后，灯光将恢复到进入前的状态。	Этот режим предназначен для сна в машине в течение длительного времени. Когда этот режим включен, автомобиль гарантирует, что при уровне заряда батареи 20% или выше он не выключится автоматически, и сиденья будут одновременно связаны. Наружное освещение выключается, кондиционер включается, устанавливается на внешнюю циркуляцию и восстанавливается после выхода из режима кемпинга. _Когда заряд батареи падает ниже 20% или дважды нажимается тормоз, происходит автоматический выход из этого режима. После выхода свет вернется в состояние до входа.	Режим для длительного пребывания и сна в автомобиле. При заряде не ниже 20% питание не выключается автоматически, а сиденья настраиваются совместно. Наружный свет выключается, климат работает с наружным воздухом. После выхода настройки восстанавливаются._При заряде ниже 20% или двух нажатиях тормоза режим автоматически выключается. Освещение возвращается к прежнему состоянию.
+com.wt.scene:string/mode_introduce_car_link	-1	手车娱乐式将为你提供高效、舒适的娱乐环境。连接手车互联应用后可开启，开启后座椅移动到您习惯的位置，并开启座椅；音效个性化调节；氛围灯自动调节。_您可通过连续踩2次刹车、语音控制等退出手车娱乐模式，退出后，各项设置将恢复到进入前的状态。	Стиль развлечений с ручной тележкой обеспечит вам эффективную и комфортную развлекательную среду. Его можно включить после подключения к интернет-приложению ручной тележки. После его включения кресло перемещается в привычное положение и включается; звуковой эффект персонализируется, а окружающее освещение регулируется автоматически. _Выйти из режима развлечения с ручной тележкой можно, дважды последовательно нажав на тормоз, воспользовавшись голосовым управлением и т. д. После выхода все настройки вернутся к состоянию, существовавшему до входа.	Создаёт удобные условия для развлечений после подключения телефона. Сиденья перемещаются в привычное положение, включаются их функции; настраиваются звук и подсветка._Для выхода дважды нажмите тормоз или используйте голосовое управление. После выхода настройки восстановятся.
+com.wt.scene:string/mode_introduce_meditation	-1	1.冥想模式通过声音SPA和导师引导帮助您进入冥想状态，有助于释放压力、放松身心。开启后，车窗根据您上一次设置的状态进行调节，氛围灯、车外灯光、阳帘等将自动调节。\n2.您可通过连续踩2次刹车、语音控制等退出冥想模式退出后，各项设置将恢复到进入前的状态。	1. Режим медитации помогает вам войти в медитативное состояние с помощью звукового СПА и под руководством инструктора, что помогает снять стресс и расслабить тело и разум. После его включения окна будут отрегулированы в соответствии с последним заданным вами состоянием, а окружающее освещение, наружное освещение, солнцезащитные жалюзи и т. д. будут регулироваться автоматически. \n2. Выйти из режима медитации можно, дважды нажав тормоз, воспользовавшись голосовым управлением и т. д. После выхода все настройки вернутся к состоянию до входа.	1. Звуки природы и голосовые инструкции помогают расслабиться и перейти к медитации. Окна возвращаются к последним настройкам, подсветка, наружный свет и шторка регулируются автоматически.\n2. Для выхода дважды нажмите тормоз или используйте голосовое управление. Прежние настройки восстановятся.
+com.wt.scene:string/mode_introduce_meditation_lighting	-1	冥想模式通过声音SPA和导师引导帮助您进入冥想状态，有助于释放压力、放松身心。开启后，车窗根据您上一次设置的状态进行调节，车外灯光、遮阳帘等将自动调节。\n您可通过连续踩2次刹车、语音控制等退出冥想模式，退出后，各项设置将恢复到进入前的状态。	Режим медитации помогает вам войти в медитативное состояние с помощью звукового СПА и под руководством инструктора, помогая снять стресс и расслабить тело и разум. После его включения окна автомобиля будут отрегулированы в соответствии с последним заданным вами состоянием, а наружное освещение, солнцезащитные шторки и т. д. будут отрегулированы автоматически. \nВыйти из режима медитации можно, дважды последовательно нажав тормоз, воспользовавшись голосовым управлением и т. д. После выхода все настройки вернутся к состоянию до входа.	Звуки природы и голосовые инструкции помогают расслабиться и перейти к медитации. Окна возвращаются к последним настройкам, наружный свет и шторка регулируются автоматически.\nДля выхода дважды нажмите тормоз или используйте голосовое управление. Прежние настройки восстановятся.
+com.wt.scene:string/mode_introduce_movie	-1	观影模式将为你提供高效、舒适的观影环境。开启后，座椅移动到您习惯的位置，车窗根据您设置的状态自动调节；观影应用自动开启，音效自动变为影院音效*；氛围灯、空调自动调节。（*为部分车型配置搭载）_您可通过连续踩2次刹车、语音控制等退出观影模式，退出后，各项设置将恢复到进入前的状态。	Режим просмотра фильмов обеспечит вам эффективную и комфортную среду просмотра. После его включения сиденье перемещается в привычное положение, а стекла автомобиля автоматически настраиваются в соответствии с заданным вами статусом; автоматически открываются приложения для просмотра фильмов, и звуковые эффекты автоматически меняются на звуковые эффекты кинотеатра*; окружающее освещение и кондиционер регулируются автоматически. (*Оснащено некоторыми моделями)_Выйти из режима просмотра фильма можно двойным последовательным нажатием тормоза, голосовым управлением и т. д. После выхода все настройки вернутся к состоянию до входа.	Создаёт удобные условия для кино. Сиденья перемещаются в привычное положение, окна регулируются по настройке; открывается видеоприложение, включается звук кинотеатра*, настраиваются подсветка и климат. (*В зависимости от оснащения.)_Для выхода дважды нажмите тормоз или используйте голосовое управление. Прежние настройки восстановятся.
+com.wt.scene:string/mode_introduce_music	-1	嗨歌模式适用于K歌场景。\n开启后，车窗根据您设置的状态自动调节。嗨歌应用自动开启，并自动打开无麦K歌(无需麦克风，直接嗨唱)、氛围灯等自动调节。_您可通过退出K歌APP、语音控制等退出嗨歌模式，退出后，各项设置将恢复到进入前的状态。	Режим Hi-song подходит для сцен караоке. \nПосле включения стекла автомобиля автоматически отрегулируются в соответствии с установленным вами статусом. Приложение HiGe автоматически открывается и автоматически настраивает караоке без микрофона (микрофон не нужен, просто пойте напрямую), окружающее освещение и т. д. _Вы можете выйти из режима караоке, выйдя из приложения караоке, голосового управления и т. д. После выхода все настройки будут восстановлены в состояние до входа.	Режим для караоке.\nОкна регулируются по настройке, открывается приложение караоке и включается пение без отдельного микрофона. Подсветка и другие функции настраиваются автоматически._Для выхода закройте приложение караоке или используйте голосовое управление. Прежние настройки восстановятся.
+com.wt.scene:string/mode_introduce_pet	-1	该模式为暂时将宠物独立留在车内设计，请时刻关注车内状态并及时返回，避免发生危险。开启宠物模式后，从车外锁车后激活功能，此时空调将保持运行状态，中控屏将保持常亮，并展示当前空调设定温度。_电量过低时，将自动退出该模式，退出后，后排车窗将自动留缝。	Этот режим предназначен для того, чтобы временно оставить домашних животных в машине самостоятельно. Пожалуйста, всегда обращайте внимание на состояние автомобиля и возвращайтесь вовремя, чтобы избежать опасности. После включения режима домашнего животного заприте автомобиль снаружи и активируйте функцию. В это время кондиционер будет продолжать работать, а центральный экран управления будет оставаться включенным и отображать текущую заданную температуру кондиционера. _Когда заряд батареи слишком низкий, он автоматически выйдет из этого режима. После выхода заднее стекло автоматически оставит зазор.	Для краткого пребывания питомца без вас в автомобиле. Постоянно следите за салоном и своевременно возвращайтесь. После включения функция активируется запиранием снаружи: климат продолжает работать, центральный экран остаётся включённым и показывает заданную температуру._При низком заряде режим автоматически выключается. После выхода задние окна приоткрываются.
+com.wt.scene:string/mode_introduce_pure	-1	提神模式可以在您行车疲劳时开启。推荐您开启，开启后，将联动空调循环吹风，打开座椅通风，播放激昂的在线音乐，助您提神醒脑。	Режим обновления можно включить, когда вы устали от вождения. Рекомендуется включить его. После включения подключенный кондиционер будет циркулировать воздух, открывать сиденья для вентиляции и воспроизводить захватывающую онлайн-музыку, чтобы освежить вас.	Режим бодрости можно включить при усталости во время поездки. Он меняет циркуляцию и обдув, включает вентиляцию сиденья и энергичную онлайн-музыку.
+com.wt.scene:string/mode_introduce_wash	-1	该模式为用户洗车场景设计。开启模式时将自动关闭所有车窗、禁用自动雨刮、关闭雷达检测蜂鸣等，避免洗车过程对车辆造成损坏，如果车速超过 10km/h 将会退出洗车模式。	Этот режим предназначен для сценариев автомойки пользователей. При включении режима автоматически закрываются все окна, отключаются автоматические дворники, отключаются звуковые сигналы радара и т. д. во избежание повреждения автомобиля в процессе мойки. Если скорость автомобиля превысит 10 км/ч, режим автомойки отключится.	Режим мойки автоматически закрывает все окна, отключает автоматические стеклоочистители и звуковые предупреждения парковочных датчиков, защищая автомобиль во время мойки. При скорости выше 10 км/ч режим выключается.
+com.wt.scene:string/mode_name_camp	-1	露营模式	режим кемпинга	Режим кемпинга
+com.wt.scene:string/mode_name_child	-1	儿童模式	детский режим	Детский режим
+com.wt.scene:string/mode_name_link_car	-1	手车娱乐模式	Режим развлечений тележки	Развлечения с телефоном
+com.wt.scene:string/mode_name_meditation	-1	冥想模式	режим медитации	Медитация
+com.wt.scene:string/mode_name_movie	-1	观影模式	Режим просмотра	Кино
+com.wt.scene:string/mode_name_music	-1	嗨歌模式	Привет, режим песни	Караоке
+com.wt.scene:string/mode_name_none	-1	无模式	Немодальный	Без режима
+com.wt.scene:string/mode_name_pet	-1	宠物模式	режим домашнего животного	Режим питомца
+com.wt.scene:string/mode_name_pure	-1	提神模式	Режим обновления	Бодрость
+com.wt.scene:string/mode_name_rest	-1	休憩模式	режим отдыха	Отдых
+com.wt.scene:string/mode_name_smoke	-1	抽烟模式	режим курения	Режим курения
+com.wt.scene:string/mode_name_systemui_card	-1	屏幕清洁	очистка экрана	Очистка экрана
+com.wt.scene:string/mode_name_wash	-1	洗车模式	режим автомойки	Режим мойки
+com.wt.scene:string/mode_name_winter	-1	冬季模式	зимний режим	Зимний режим
+com.wt.scene:string/mode_not_support_toast2	-1	暂不支持%s哦	Пока не поддерживается [0]	Режим %s пока не поддерживается
+com.wt.scene:string/mode_open_status	-1	已开启	Уже включено	Включено
+com.wt.scene:string/mode_start_dialog_message	-1	1.即将移动所选座椅位置，请确认后排⽆⼈时使⽤。\n 2.露营模式中，当整⻋电量＜ 20%或踩2次刹⻋时，将⾃动退出此模式。	1. Выбранное положение сиденья будет перенесено. Перед использованием убедитесь, что в заднем ряду никого нет. \n 2. В режиме кемпинга, когда заряд аккумулятора автомобиля составляет менее 20% или дважды нажимается тормоз, он автоматически выходит из этого режима.	1. Выбранные сиденья будут перемещаться. Убедитесь, что сзади никого нет.\n2. Кемпинг автоматически выключается при заряде ниже 20% или двух нажатиях тормоза.
+com.wt.scene:string/movie_alert_cancel	-1	取消	Отмена	Отмена
+com.wt.scene:string/movie_alert_exit	-1	退出	покидать	Выйти
+com.wt.scene:string/movie_alert_exit_message	-1	将恢复座椅，氛围灯等设置，您确定要退出吗？	Сиденья, окружающее освещение и другие настройки будут восстановлены. Вы уверены, что хотите выйти?	Положения сидений, подсветка и другие настройки восстановятся. Выйти?
+com.wt.scene:string/movie_alert_exit_title	-1	退出观影模式	Выйти из режима просмотра фильма	Выход из кино
+com.wt.scene:string/movie_mode_aleady_open	-1	观影模式已打开	Режим просмотра фильмов включен.	Кино уже включено
+com.wt.scene:string/movie_mode_desc	-1	联动观影app和车内硬件，座舱秒变影院\n开启将调节座椅、车窗，建议后排无人时使用	Подключив приложение для просмотра фильмов к автомобильному оборудованию, кабина за считанные секунды превращается в кинотеатр.\n Включение позволяет отрегулировать сиденья и окна. Рекомендуется использовать его, когда на заднем сиденье никого нет.	Связывает видеоприложение и оборудование салона, превращая автомобиль в кинотеатр.\nСиденья и окна будут перемещаться. Рекомендуется использовать без пассажиров сзади.
+com.wt.scene:string/movie_mode_exit	-1	结束观影模式	Завершить режим просмотра фильма	Завершить кино
+com.wt.scene:string/movie_mode_exit_by_not_page	-1	您已离开腾讯视频，正在为您退出观影模式。	Вы вышли из Tencent Video, и мы выходим из режима просмотра фильмов для вас.	Вы закрыли Tencent Video. Режим кино выключается.
+com.wt.scene:string/movie_mode_exit_toast	-1	观影模式已退出	Режим просмотра фильма вышел из режима	Кино выключено
+com.wt.scene:string/movie_mode_gear_n_p_hint	-1	请将车辆置于P挡后，再开启观影模式哦	Пожалуйста, переведите автомобиль в положение P, а затем включите режим просмотра фильмов.	Перед включением кино переведите селектор в P
+com.wt.scene:string/movie_mode_name	-1	观影模式	Режим просмотра	Режим кино
+com.wt.scene:string/movie_mode_name_simple	-1	观影	Смотреть фильмы	Кино
+com.wt.scene:string/movie_mode_power_off_hint	-1	请将电源置于ON挡后，再开启观影模式哦	Пожалуйста, включите питание, а затем включите режим просмотра фильмов.	Перед включением кино включите питание ON
+com.wt.scene:string/movie_mode_setting	-1	设置	настраивать	Настройки
+com.wt.scene:string/movie_mode_star	-1	打开观影模式	Включите режим просмотра фильмов	Включить кино
+com.wt.scene:string/movie_mode_start_hint	-1	正在为您开启观影模式，请注意后排乘客安全	У вас включается режим просмотра фильмов, пожалуйста, обратите внимание на безопасность пассажиров на заднем сиденье.	Включение кино. Следите за безопасностью пассажиров сзади.
+com.wt.scene:string/movie_mode_stop_hint	-1	踩 2 次刹车即可退出观影模式哦～	Дважды нажмите тормоз, чтобы выйти из режима просмотра фильма~	Для выхода из кино дважды нажмите тормоз
+com.wt.scene:string/movie_position	-1	观影位置	позиция просмотра	Положение для кино
+com.wt.scene:string/mtrl_picker_save	-1	保存		сохранять
+com.wt.scene:string/mtrl_picker_text_input_day_abbr	-1	日		Вс
+com.wt.scene:string/mtrl_picker_text_input_month_abbr	-1	月		луна
+com.wt.scene:string/mtrl_picker_text_input_year_abbr	-1	年		Год
+com.wt.scene:string/music_alert_cancel	-1	取消	Отмена	Отмена
+com.wt.scene:string/music_alert_distract_message	-1	驾驶中唱歌容易分心哦，您确认要继续嗨歌吗？	Пение во время вождения может легко вас отвлечь. Вы уверены, что хотите продолжить петь?	Пение во время движения может отвлекать. Продолжить караоке?
+com.wt.scene:string/music_alert_distract_title	-1	继续使用嗨歌模式	Продолжайте использовать режим HiSong	Продолжить караоке
+com.wt.scene:string/music_alert_exit	-1	退出	покидать	Выйти
+com.wt.scene:string/music_alert_exit_message	-1	将恢复香氛、氛围灯等设置，您确定要退出吗？	Аромат, окружающий свет и другие настройки будут восстановлены. Вы уверены, что хотите выйти?	Настройки ароматизации, подсветки и другие параметры восстановятся. Выйти?
+com.wt.scene:string/music_alert_exit_title	-1	结束嗨歌模式	Завершить режим песни	Завершить караоке
+com.wt.scene:string/music_mode_desc	-1	营造K歌氛围，打造移动K歌房，让快乐随行\n开启将调节车窗、开启无麦K歌等	Создайте атмосферу караоке, создайте мобильную караоке-зал и принесите счастье, куда бы вы ни пошли.\nОткрытие позволит отрегулировать окна автомобиля, открыть караоке без микрофона и т. д.	Создаёт атмосферу караоке в автомобиле.\nНастраивает окна и включает пение без отдельного микрофона.
+com.wt.scene:string/music_mode_exit	-1	结束嗨歌模式	Завершить режим песни	Завершить караоке
+com.wt.scene:string/music_mode_first_tip_bubble	-1	开启嗨歌模式，畅享无麦K歌。	Включите режим Hi-Song и наслаждайтесь караоке без микрофона.	Включите караоке и пойте без отдельного микрофона
+com.wt.scene:string/music_mode_name	-1	嗨歌模式	Привет, режим песни	Режим караоке
+com.wt.scene:string/music_mode_name_simple	-1	嗨歌	Привет песня	Караоке
+com.wt.scene:string/music_mode_power_off_hint	-1	请将电源置于ON挡后后，再打开嗨歌模式哦	Пожалуйста, включите питание в положение ON, а затем включите режим Hi-Song.	Перед включением караоке включите питание ON
+com.wt.scene:string/music_mode_setting	-1	设置	настраивать	Настройки
+com.wt.scene:string/music_time_always	-1	始终开启	всегда включен	Всегда включено
+com.wt.scene:string/music_time_one	-1	15分钟	15 мин	15 минут
+com.wt.scene:string/music_time_three	-1	60分钟	60 минут	60 минут
+com.wt.scene:string/music_time_title	-1	播放时长	Время игры	Длительность воспроизведения
+com.wt.scene:string/music_time_two	-1	30分钟	30 мин	30 минут
+com.wt.scene:string/music_volume_title	-1	音乐音量	громкость музыки	Громкость музыки
+com.wt.scene:string/natural_bamboo	-1	竹林	бамбуковый лес	Бамбуковый лес
+com.wt.scene:string/natural_ml	-1	麦浪	Май Ланг	Пшеничное поле
+com.wt.scene:string/natural_rain	-1	绵雨	Мяньюй	Тихий дождь
+com.wt.scene:string/natural_snow	-1	雪山	снежная гора	Снежные горы
+com.wt.scene:string/natural_summer	-1	夏夜	летняя ночь	Летняя ночь
+com.wt.scene:string/nav_app_bar_navigate_up_description	-1	转到上一层级		Перейти на предыдущий уровень
+com.wt.scene:string/nav_app_bar_open_drawer_description	-1	打开抽屉式导航栏		Откройте панель навигации
+com.wt.scene:string/network_error	-1	网络未连接，请检查网络设置	网络未连接，请检查网络设置	Нет сети. Проверьте настройки подключения.
+com.wt.scene:string/network_error_code	-1	请求数据时出现错误，错误码：%d	请求数据时出现错误，错误码：%d	Ошибка запроса данных. Код: %d
+com.wt.scene:string/network_unavailable	-1	网络连接失败，请连接网络！	网络连接失败，请连接网络！	Не удалось подключиться. Подключитесь к сети.
+com.wt.scene:string/no	-1	否	нет	Нет
+com.wt.scene:string/no_enough_space	-1	没有足够的存储空间	没有足够的存储空间	Недостаточно места
+com.wt.scene:string/no_enough_space_install	-1	存储空间不足，无法安装	存储空间不足，无法安装	Недостаточно места для установки
+com.wt.scene:string/no_mic_close_toast	-1	"⽆⻨K歌"已关闭		Караоке без отдельного микрофона выключено
+com.wt.scene:string/no_mic_open_toast	-1	"⽆⻨K歌"已开启，随时随地，想唱就唱！		Караоке без отдельного микрофона включено. Можно петь!
+com.wt.scene:string/no_mic_open_toast_calling	-1	通话中，暂不能使⽤无麦k歌	Во время разговора временно невозможно использовать караоке без микрофона.	Во время разговора караоке недоступно
+com.wt.scene:string/no_mic_open_toast_no_permit	-1	请先授权麦克风后，再开启无麦k歌	Пожалуйста, авторизуйте микрофон, прежде чем открывать караоке без микрофона.	Сначала разрешите доступ к микрофону
+com.wt.scene:string/no_mic_tip	-1	使⽤⻋载⻨克⻛，让您的爱⻋变⾝为移动的⻋载k歌房，"唱"快出⾏		Использует микрофоны автомобиля, превращая его в караоке-комнату.
+com.wt.scene:string/no_seat_outside	-1	车外	вне машины	Снаружи
+com.wt.scene:string/no_third_app	-1	无应用	Нет приложения	Нет приложения
+com.wt.scene:string/not_set	-1	未设置		Не задано
+com.wt.scene:string/open	-1	打开	Открыть	Открыть
+com.wt.scene:string/other_not_finished_yet	-1	其它应用还未下载完成	其它应用还未下载完成	Другие приложения ещё не скачаны
+com.wt.scene:string/out_side_k_intro	-1	15s后将为您启动车外K歌，请带上手持麦克风\n移步车外尽情享受嗨歌乐趣！	Караоке снаружи машины начнется для вас через 15 секунд. Возьмите с собой портативный микрофон.\nВыйдите из машины и наслаждайтесь караоке!	Караоке снаружи включится через 15 с. Возьмите ручной микрофон\nи выйдите из автомобиля.
+com.wt.scene:string/over_heated_failed_toast	-1	车辆有严重故障，请远离车辆并联系服务站	Если у автомобиля возникла серьезная проблема, держитесь подальше от него и обратитесь на станцию ​​технического обслуживания.	Серьёзная неисправность. Отойдите от автомобиля и свяжитесь с сервисом.
+com.wt.scene:string/password_toggle_content_description	-1	显示密码		Показать пароль
+com.wt.scene:string/pet_air_temp_tip	-1	当前空调温度	Текущая температура кондиционера	Заданная температура климата
+com.wt.scene:string/pet_content_tip	-1	我家主人很快回来。请不用担心！	Мой хозяин скоро вернется. Пожалуйста, не волнуйтесь!	Хозяин скоро вернётся. Не беспокойтесь!
+com.wt.scene:string/pet_content_tip1	-1	请放心，我的主人只是离开一小会呢。	Будьте уверены, мой хозяин уйдет ненадолго.	Не волнуйтесь, хозяин отошёл ненадолго.
+com.wt.scene:string/pet_edit_hint	-1	请输入提示告知车外行人	Пожалуйста, введите подсказку, чтобы информировать пешеходов снаружи автомобиля	Введите сообщение для прохожих
+com.wt.scene:string/pet_mode_desc	-1	给您的爱宠创造一个安全舒适的恒温空间\n开启模式，离车锁车时保持车内恒温环境	Создайте для вашего питомца безопасное и комфортное пространство с постоянной температурой.\nВключите режим поддержания постоянной температуры в автомобиле при выходе из автомобиля и его запирании.	Создаёт для питомца комфортную постоянную температуру.\nПоддерживает климат после вашего выхода и запирания автомобиля.
+com.wt.scene:string/pet_mode_name	-1	宠物模式	режим домашнего животного	Режим питомца
+com.wt.scene:string/pet_mode_name_simple	-1	宠物	домашний питомец	Питомец
+com.wt.scene:string/pet_mode_tip_no_text	-1	点击上方文字，可自动填入相关内容哦	Нажмите на текст выше, чтобы автоматически заполнить соответствующий контент.	Нажмите на текст выше, чтобы подставить его
+com.wt.scene:string/pet_mode_tip_size_text	-1	请输入10-40个字符的相关内容哦	Пожалуйста, введите соответствующий контент в пределах 10-40 символов.	Введите сообщение от 10 до 40 символов
+com.wt.scene:string/pet_question_tip	-1	注意:\n1.宠物模式中，换挡将退出该模式;\n2.宠物模式中，车辆闭锁后舱内仍可维持舒适状态;\n3.若电量低于25%，或连续踩2次刹车，将自动退出宠物模式。	Примечание:\n1. В режиме питомца переключение передач приведет к выходу из режима;\n2. В режиме домашнего животного автомобиль по-прежнему может сохранять комфортное состояние в задней части салона после блокировки;\n3. Если уровень заряда батареи менее 25% или два раза подряд нажата педаль тормоза, режим домашнего животного автоматически выйдет из режима.	Обратите внимание:\n1. Переключение передачи выключает режим питомца.\n2. После запирания климат продолжает поддерживать комфорт в салоне.\n3. При заряде ниже 25% или двух последовательных нажатиях тормоза режим выключается.
+com.wt.scene:string/play_setting_all	-1	全车播放	Играть во все машины	Все динамики
+com.wt.scene:string/play_setting_car_and_head	-1	头枕辅助	Ассистент подголовника	Подголовник как дополнительный динамик
+com.wt.scene:string/play_setting_driver_head	-1	主驾头枕	Подголовник водителя	Подголовник водителя
+com.wt.scene:string/play_setting_entire_car	-1	全车播放	Играть во все машины	Все динамики
+com.wt.scene:string/play_setting_head	-1	主驾头枕	Подголовник водителя	Подголовник водителя
+com.wt.scene:string/play_setting_title	-1	播放设置	Настройки воспроизведения	Настройки воспроизведения
+com.wt.scene:string/power_failed_toast	-1	请将车辆上电后，再开启休憩模式	Пожалуйста, включите автомобиль перед включением режима отдыха.	Перед включением отдыха включите питание автомобиля
+com.wt.scene:string/preference_copied	-1	已将“%1$s”复制到剪贴板。	«[0]» скопировано в буфер обмена.	«%1$s» скопировано в буфер обмена.
+com.wt.scene:string/pure_mode_air_fail_base	-1	前除霜已开启，暂不能使用%s	Переднее размораживание включено и временно недоступно [0]	Включён обдув ветрового стекла. Режим %s недоступен.
+com.wt.scene:string/pure_mode_desc	-1	多感官联动，提神醒脑，一扫疲劳状态\n开启将自动设置空调、播放醒神音乐等	Мультисенсорная связь, освежающая и освежающая, устраняющая усталость.\n При ее включении автоматически включается кондиционер, воспроизводится освежающая музыка и т. д.	Помогает взбодриться с помощью нескольких функций.\nНастраивает климат, включает бодрящую музыку и другие функции.
+com.wt.scene:string/pure_mode_exit	-1	提神模式已退出	Режим обновления завершен.	Бодрость выключена
+com.wt.scene:string/pure_mode_name	-1	提神模式	Режим обновления	Режим бодрости
+com.wt.scene:string/pure_mode_name_simple	-1	提神	Освежающий	Бодрость
+com.wt.scene:string/pure_mode_open	-1	提神模式已开启	Режим освежения включен	Бодрость включена
+com.wt.scene:string/pure_open_fail_by_phone	-1	通话中,暂不支持操作	Во время звонка операция пока не поддерживается.	Во время разговора действие недоступно
+com.wt.scene:string/pure_open_fail_by_phone_base	-1	通话中,暂不能使用%s	Во время разговора временно недоступен [0]	Во время разговора режим %s недоступен
+com.wt.scene:string/rear_mirror_state_close	-1	后视镜折叠	складное зеркало заднего вида	Наружные зеркала сложены
+com.wt.scene:string/rear_mirror_state_open	-1	后视镜展开	Зеркало заднего вида раскладывается	Наружные зеркала разложены
+com.wt.scene:string/remember_screen_delight	-1	即将为您熄灭屏幕，是否继续？	Экран вот-вот выключится. Хотите продолжить?	Экран сейчас погаснет. Продолжить?
+com.wt.scene:string/remind_dialog_message	-1	即将调节主驾座椅状态，请在后排无人时使用	Статус водительского сиденья скоро будет отрегулирован. Пожалуйста, используйте его, когда на заднем сиденье никого нет.	Сиденье водителя будет перемещаться. Убедитесь, что сзади никого нет.
+com.wt.scene:string/remind_dialog_negative_text	-1	取消	Отмена	Отмена
+com.wt.scene:string/remind_dialog_positive_text	-1	继续	继续	Продолжить
+com.wt.scene:string/remind_dialog_title	-1	安全贴士	Советы по безопасности	Рекомендации по безопасности
+com.wt.scene:string/request_error	-1	请求错误，请稍后重试	请求错误，请稍后重试	Ошибка запроса. Повторите попытку позже.
+com.wt.scene:string/rest_mode_desc	-1	一键营造舒适的休憩空间，感受极致放松解压\n开启将调节座椅、车窗，建议后排无人时使用	Создайте удобное пространство для отдыха одним щелчком мыши и почувствуйте полное расслабление и декомпрессию.\n Включение этой функции приведет к настройке сидений и окон. Рекомендуется использовать его, когда на заднем сиденье никого нет.	Создаёт комфортное пространство для отдыха и расслабления.\nСиденья и окна будут перемещаться. Рекомендуется использовать без пассажиров сзади.
+com.wt.scene:string/rest_mode_name	-1	休憩模式	режим отдыха	Режим отдыха
+com.wt.scene:string/rest_mode_name_simple	-1	休憩	отдых	Отдых
+com.wt.scene:string/rest_mode_out_common_hint_message	-1	正在退出休憩模式，已存储座椅与车窗状态	Выход из режима отдыха, состояние сиденья и окна сохранено.	Выход из отдыха. Положения сидений и окон сохранены.
+com.wt.scene:string/rest_mode_simple_name	-1	休憩	отдых	Отдых
+com.wt.scene:string/rest_theme_first	-1	眠谧梦谷	Долина грез	Долина сна
+com.wt.scene:string/rest_theme_second	-1	温暖方居	Теплая и комфортная жизнь	Тёплый уют
+com.wt.scene:string/rest_theme_third	-1	森林氧吧	Лесной кислородный бар	Лесной воздух
+com.wt.scene:string/save	-1	保存	сохранять	Сохранить
+com.wt.scene:string/scene_ac_open	-1	打开	Открыть	Открыть
+com.wt.scene:string/scene_filed	-1	田园	деревенский	Сельский пейзаж
+com.wt.scene:string/scene_fire	-1	篝火	костер	Костёр
+com.wt.scene:string/scene_mode_open_already	-1	当前已是%s中哦	На данный момент это [0]	Режим %s уже включён
+com.wt.scene:string/scene_mode_open_sleep_more_tts	-1	好的，%d分钟后深蓝再叫你哦		Разбужу вас через %d мин.
+com.wt.scene:string/scene_name_bamboo_forest	-1	竹林	бамбуковый лес	Бамбуковый лес
+com.wt.scene:string/scene_name_beijing	-1	北京	Пекин	Пекин
+com.wt.scene:string/scene_name_billowing_wheat	-1	麦浪	Май Ланг	Пшеничное поле
+com.wt.scene:string/scene_name_continuous_rain	-1	绵雨	Мяньюй	Тихий дождь
+com.wt.scene:string/scene_name_dubai	-1	迪拜	Дубай	Дубай
+com.wt.scene:string/scene_name_new_york	-1	纽约	Нью-Йорк	Нью-Йорк
+com.wt.scene:string/scene_name_paris	-1	巴黎	Париж	Париж
+com.wt.scene:string/scene_name_reduce_pressure	-1	冥想练习	практика медитации	Практика медитации
+com.wt.scene:string/scene_name_relieve_anxiety	-1	颂钵疗愈	Исцеление поющей чашей	Поющие чаши
+com.wt.scene:string/scene_name_seoul	-1	首尔	Сеул	Сеул
+com.wt.scene:string/scene_name_snow_mountain	-1	雪山	снежная гора	Снежные горы
+com.wt.scene:string/scene_name_summer_night	-1	夏夜	летняя ночь	Летняя ночь
+com.wt.scene:string/scene_name_sydney	-1	悉尼	Сидней	Сидней
+com.wt.scene:string/scene_name_tokyo	-1	东京	Токио	Токио
+com.wt.scene:string/scene_ocean	-1	海洋	океан	Океан
+com.wt.scene:string/scene_rain	-1	春雨	весенний дождь	Весенний дождь
+com.wt.scene:string/scene_see_say_name_reduce_pressure	-1	冥想练习^冥想^练习		Упражнение по медитации^Медитация^Упражнение
+com.wt.scene:string/scene_see_say_name_relieve_anxiety	-1	颂钵疗愈^颂钵^疗愈		Исцеление поющей чашей^Поющая чаша^исцеление
+com.wt.scene:string/scene_snow_mountain	-1	雪山	снежная гора	Снежные горы
+com.wt.scene:string/scene_wheat	-1	麦浪	Май Ланг	Пшеничное поле
+com.wt.scene:string/search_menu_title	-1	搜索		Поиск
+com.wt.scene:string/see_music_first_desc	-1	白噪音	белый шум	Звуки природы
+com.wt.scene:string/see_music_first_name	-1	夜阑听雨	Слушая дождь поздно ночью	Ночной дождь
+com.wt.scene:string/see_music_list	-1	音乐^音乐列表		Музыка^Список музыки
+com.wt.scene:string/see_music_play	-1	播放	играть	Воспроизвести
+com.wt.scene:string/see_setting	-1	设置	настраивать	Настройки
+com.wt.scene:string/see_voice	-1	音量	объем	Громкость
+com.wt.scene:string/set_time_confirm	-1	结束	Заканчивать	Завершить
+com.wt.scene:string/smoke_mode_desc	-1	抽烟时保持空气清晰，不再烟雾缭绕	Держите воздух чистым во время курения, больше не наполненным дымом.	Помогает поддерживать свежий воздух во время курения.
+com.wt.scene:string/smoke_mode_name	-1	抽烟模式	режим курения	Режим курения
+com.wt.scene:string/smoke_mode_name_simple	-1	抽烟	抽烟	Курение
+com.wt.scene:string/speech_air_inline	-1	关闭空调联动^空调联动^空调^联动		Выключить рычажок кондиционера^ рычажок кондиционера^ кондиционер^ рычажок
+com.wt.scene:string/speech_air_inline_closed	-1	打开空调联动^空调联动^空调^联动		Включите рычажок кондиционера^ рычажок кондиционера^ кондиционер^ рычажок
+com.wt.scene:string/speech_air_title_tip	-1	空调联动提示		Подсказки по подключению кондиционера
+com.wt.scene:string/speech_atom_music_close	-1	音乐律动开关		переключатель музыкального ритма
+com.wt.scene:string/speech_atom_music_open	-1	音乐律动开关		переключатель музыкального ритма
+com.wt.scene:string/speech_back	-1	返回		Назад
+com.wt.scene:string/speech_back_or_close	-1	返回^关闭		Возврат^Закрыть
+com.wt.scene:string/speech_btn_cancel	-1	关闭		закрытие
+com.wt.scene:string/speech_btn_save	-1	保存		сохранять
+com.wt.scene:string/speech_clear	-1	清除^删除		очистить^удалить
+com.wt.scene:string/speech_clock_close	-1	关闭闹钟^结束闹钟^停止闹钟^取消闹钟		Выключить будильник^Завершить будильник^Выключить будильник^Отменить будильник
+com.wt.scene:string/speech_clock_late	-1	十分钟后提醒^提醒^稍后提醒		Напоминание через десять минут^Напоминание^Напомнить позже
+com.wt.scene:string/speech_clock_open	-1	闹钟^开启闹钟^打开闹钟^开始闹钟		Будильник^ Запустить будильник^ Включить будильник^ Запустить будильник
+com.wt.scene:string/speech_close	-1	关闭		закрытие
+com.wt.scene:string/speech_close_alarm	-1	关闭闹钟		выключить будильник
+com.wt.scene:string/speech_close_alarm1	-1	结束闹钟		окончание тревоги
+com.wt.scene:string/speech_close_alarm2	-1	停止闹钟		остановить сигнализацию
+com.wt.scene:string/speech_close_camp	-1	您可以唤醒语音说“结束露营模式”直接退出模式	Вы можете разбудить голос и сказать «выход из режима кемпинга», чтобы напрямую выйти из режима.	Чтобы выйти, вызовите штатного помощника и скажите по-китайски «结束露营模式» («Заверши режим кемпинга»).
+com.wt.scene:string/speech_close_chair_setting	-1	主驾座椅按摩		Массаж водительского сиденья
+com.wt.scene:string/speech_close_dialog	-1	关闭弹窗^关闭^返回		Закрыть всплывающее окно^Закрыть^Возврат.
+com.wt.scene:string/speech_close_dialog_all	-1	关闭^返回^关闭弹窗		Закрыть^Возврат^Закрыть всплывающее окно
+com.wt.scene:string/speech_close_dialog_rest	-1	关闭^返回^关闭弹窗^小憩提醒		Закрыть^Возврат^Закрыть всплывающее окно^Прикрепить напоминание
+com.wt.scene:string/speech_close_fragrance	-1	香氛开关		Переключатель аромата
+com.wt.scene:string/speech_close_inner	-1	氛围灯开关^氛围灯联动^氛围灯^联动		Переключатель внешнего освещения^Рычаг внешнего освещения^Окружающий свет^Рычаг
+com.wt.scene:string/speech_close_rest	-1	您可以唤醒语音说“结束休憩模式”直接退出模式	Вы можете разбудить голос и сказать «выйти из спящего режима», чтобы напрямую выйти из режима.	Чтобы выйти, вызовите штатного помощника и скажите по-китайски «结束休憩模式» («Заверши режим отдыха»).
+com.wt.scene:string/speech_do_ok	-1	好的		ХОРОШО
+com.wt.scene:string/speech_edit	-1	编辑		редактировать
+com.wt.scene:string/speech_fragrance_close	-1	香氛		Аромат
+com.wt.scene:string/speech_fragrance_open	-1	香氛		Аромат
+com.wt.scene:string/speech_mic_outside_close	-1	车外K歌^关闭车外K歌^退出车外K歌		Караоке вне машины^Закрыть караоке вне машины^Выйти из караоке вне машины
+com.wt.scene:string/speech_mic_outside_open	-1	车外K歌^打开车外K歌^开启车外K歌^进入车外K歌		караоке вне машины^Открыть караоке вне машины^Открыть караоке вне машины^Зайти в караоке вне машины
+com.wt.scene:string/speech_mode_back_mirror	-1	后视镜折叠^折叠后视镜		Складное зеркало заднего вида^Складное зеркало заднего вида
+com.wt.scene:string/speech_mode_des	-1	详情		详情
+com.wt.scene:string/speech_mode_end	-1	结束		Заканчивать
+com.wt.scene:string/speech_mode_hu_light_off	-1	熄屏^关屏^关闭屏幕^息屏		Выключить экран^Выключить экран^Выключить экран^Скрыть экран
+com.wt.scene:string/speech_mode_hu_light_on	-1	亮屏^点亮^退出息屏^退出熄屏^结束熄屏^结束息屏^点亮屏幕^取消熄屏^取消息屏		Яркий экран^Подсветка^Выход из экрана выкл^Выход из экрана выкл^Конечный экран выкл^Конечный экран выкл^Подсветка экрана^Отмена выключения экрана^Экран получения сообщений
+com.wt.scene:string/speech_mode_setting	-1	设置		настраивать
+com.wt.scene:string/speech_mode_start	-1	开启		включать
+com.wt.scene:string/speech_mode_tip	-1	提示		намекать
+com.wt.scene:string/speech_music_pause	-1	暂停		пауза
+com.wt.scene:string/speech_music_play	-1	播放		играть
+com.wt.scene:string/speech_no_mic_close	-1	无麦K歌^关闭无麦K歌^退出无麦K歌		No-Mai Karaoke^ Закрыть No-Mai Karaoke^ Выйти из No-Mai Karaoke
+com.wt.scene:string/speech_no_mic_open	-1	无麦K歌^打开无麦K歌^开启无麦K歌^进入无麦K歌		Караоке No-Mai^ Открыть караоке No-Mai^ Открыть караоке No-Mai^ Войти в караоке No-Mai
+com.wt.scene:string/speech_open_chair_setting	-1	主驾座椅按摩		Массаж водительского сиденья
+com.wt.scene:string/speech_open_fragrance	-1	香氛开关		Переключатель аромата
+com.wt.scene:string/speech_open_inner	-1	氛围灯开关^氛围灯联动^氛围灯^联动		Переключатель внешнего освещения^Рычаг внешнего освещения^Окружающий свет^Рычаг
+com.wt.scene:string/speech_open_shop	-1	打开应用商店		Открыть магазин приложений
+com.wt.scene:string/speech_screen_clean	-1	清洁屏幕		Чистый экран
+com.wt.scene:string/speech_sure	-1	确定		Конечно
+com.wt.scene:string/speech_switch_close_alarm	-1	关闭闹钟		выключить будильник
+com.wt.scene:string/speech_switch_open_alarm	-1	打开闹钟		включить будильник
+com.wt.scene:string/speech_time_set	-1	闹钟^闹钟弹窗^闹钟设置弹窗^打开闹钟弹窗^打开闹钟设置弹窗		Будильник^Всплывающее окно будильника^Всплывающее окно настройки будильника^Открыть всплывающее окно будильника^Открыть всплывающее окно настройки будильника
+com.wt.scene:string/speech_window_left_down	-1	左后车窗		левое заднее стекло
+com.wt.scene:string/speech_window_left_up	-1	主驾车窗		Главное водительское окно
+com.wt.scene:string/speech_window_right_down	-1	右后车窗		правое заднее стекло
+com.wt.scene:string/speech_window_right_up	-1	副驾车窗		пассажирское окно
+com.wt.scene:string/ss_mode_seat_dialog_tts	-1	开启模式将为您调节座椅、车窗，请后排乘客注意安全		При включении режима сиденья и окна будут перемещаться. Пассажиры сзади, будьте осторожны.
+com.wt.scene:string/ss_mode_seat_dialog_tts_no_Seat	-1	开启模式将为您调节车窗，请注意安全		При включении режима окна будут двигаться. Будьте осторожны.
+com.wt.scene:string/ss_mode_state_active	-1	已激活	Активировано	Активно
+com.wt.scene:string/ss_seat_adjust	-1	正在调节座椅至露营位置	Регулировка сиденья в походное положение	Сиденья перемещаются в положение кемпинга
+com.wt.scene:string/ss_seat_adjust_front	-1	正在调节副驾座椅至露营位置	Регулировка пассажирского сиденья в походное положение	Сиденье пассажира перемещается в положение кемпинга
+com.wt.scene:string/ss_seat_adjust_main	-1	正在调节主驾座椅至露营位置	Регулировка сиденья водителя в походное положение	Сиденье водителя перемещается в положение кемпинга
+com.wt.scene:string/ss_seat_is_adujusting	-1	待座椅完全停止后，再进行操作	Прежде чем продолжить, подождите, пока сиденье полностью не остановится.	Дождитесь полной остановки сиденья
+com.wt.scene:string/ss_seat_is_out_side_all_audio	-1	全部扬声器	Все спикеры	Все динамики
+com.wt.scene:string/ss_seat_is_out_side_only_out_audio	-1	车外扬声器	внешние динамики автомобиля	Наружные динамики
+com.wt.scene:string/ss_seat_recover	-1	正在恢复座椅位置	Восстановление положения сиденья	Восстановление положения сидений
+com.wt.scene:string/ss_seat_recover_front	-1	正在恢复副驾座椅位置	Восстановление положения пассажирского сиденья	Восстановление положения сиденья пассажира
+com.wt.scene:string/ss_seat_recover_main	-1	正在恢复主驾座椅位置	Восстановление положения водительского сиденья	Восстановление положения сиденья водителя
+com.wt.scene:string/store_buy	-1	购买	Купить	Купить
+com.wt.scene:string/store_pause	-1	暂停	пауза	Пауза
+com.wt.scene:string/store_pay	-1	支付	платить	Оплатить
+com.wt.scene:string/time_hint	-1	唤醒您	разбудить тебя	Разбудить вас
+com.wt.scene:string/tips	-1	小贴士	Советы	Подсказки
+com.wt.scene:string/title_bar_saw_des	-1	关闭^返回^退出		Закрыть^Назад^Выход
+com.wt.scene:string/token_null	-1	车机请求token出现问题，请稍后重试	Возникла проблема с запросом токена на машине. Повторите попытку позже.	Ошибка получения токена. Повторите попытку позже.
+com.wt.scene:string/trigger_tip_door_fail	-1	请关闭全车车门后，再打开露营模式哦	Пожалуйста, закройте все двери автомобиля перед включением режима кемпинга.	Перед включением кемпинга закройте все двери
+com.wt.scene:string/trigger_tip_electric_fail	-1	请在电量充足时，再打开露营模式哦	Пожалуйста, включите режим кемпинга, когда заряда батареи будет достаточно.	Для включения кемпинга нужен достаточный заряд
+com.wt.scene:string/trigger_tip_engine_fail	-1	请将发动机熄灭后，再打开露营模式哦	Пожалуйста, выключите двигатель перед включением режима кемпинга.	Перед включением кемпинга выключите двигатель
+com.wt.scene:string/trigger_tip_p_fail	-1	请将车辆置于P挡后，再打开露营模式哦	Пожалуйста, переведите автомобиль на передачу P, а затем включите режим кемпинга.	Перед включением кемпинга переведите селектор в P
+com.wt.scene:string/trigger_tip_power_fail	-1	请将车辆上电后，再开启露营模式哦	Пожалуйста, включите автомобиль перед включением режима кемпинга.	Перед включением кемпинга включите питание
+com.wt.scene:string/turn_on	-1	%s已开启	%sОткрыто	Режим «%s» включён
+com.wt.scene:string/update	-1	更新	возобновлять	Обновить
+com.wt.scene:string/user_hint_dialog_message_meditation	-1	即将移动座椅位置，请确认后排无人时使用	Положение сиденья скоро будет изменено. Перед использованием убедитесь, что на заднем сиденье никого нет.	Сиденья будут перемещаться. Убедитесь, что сзади никого нет.
+com.wt.scene:string/user_hint_dialog_message_movie	-1	即将调节主驾座椅状态，请在后排无人时使用	Статус водительского сиденья скоро будет отрегулирован. Пожалуйста, используйте его, когда на заднем сиденье никого нет.	Сиденье водителя будет перемещаться. Убедитесь, что сзади никого нет.
+com.wt.scene:string/user_hint_dialog_message_movie_copilot	-1	即将调节副驾座椅状态，请在后排无人时使用	Статус пассажирского сиденья скоро будет отрегулирован. Пожалуйста, используйте его, когда на заднем сиденье никого нет.	Сиденье пассажира будет перемещаться. Убедитесь, что сзади никого нет.
+com.wt.scene:string/user_hint_dialog_negative_button_name	-1	取消	Отмена	Отмена
+com.wt.scene:string/user_hint_dialog_positive_button_name	-1	继续	继续	Продолжить
+com.wt.scene:string/user_hint_dialog_title	-1	小贴士	Советы	Подсказки
+com.wt.scene:string/v7_preference_off	-1	关闭		закрытие
+com.wt.scene:string/v7_preference_on	-1	开启		включать
+com.wt.scene:string/v_mas_type_7	-1	舒适	Комфорт	Комфортный
+com.wt.scene:string/v_play_setting_car_and_head	-1	头枕辅助	Ассистент подголовника	Подголовник как дополнительный динамик
+com.wt.scene:string/v_play_setting_driver_head	-1	主驾头枕	Подголовник водителя	Подголовник водителя
+com.wt.scene:string/v_play_setting_entire_car	-1	全车播放	Играть во все машины	Все динамики
+com.wt.scene:string/video_pause	-1	暂停	пауза	Пауза
+com.wt.scene:string/video_play	-1	播放	играть	Воспроизвести
+com.wt.scene:string/wait	-1	等待	ждать	Подождите
+com.wt.scene:string/wait_cancelled	-1	已取消等待	Ожидание отменено	Ожидание отменено
+com.wt.scene:string/wake_up	-1	起床	вставать	Проснуться
+com.wt.scene:string/wash_alert_dialog_message	-1	即将关闭所有车窗，禁用自动雨刷，关闭雷达检测蜂鸣，关闭感应解闭锁等功能，当车速超过10km/h将自动退出此模式。	Все окна собираются закрыться, автоматические дворники отключены, звуковые сигналы радара отключены, индукционная разблокировка и другие функции отключены. Этот режим автоматически отключится, когда скорость автомобиля превысит 10 км/ч.	Все окна закроются, автоматические стеклоочистители, сигналы парковочных датчиков и бесконтактное отпирание и запирание отключатся. При скорости выше 10 км/ч режим выключится автоматически.
+com.wt.scene:string/wash_check_driver_assistant	-1	副驾、	второй пилот,	пассажирская,
+com.wt.scene:string/wash_check_driver_main	-1	主驾、	главный водитель,	водительская,
+com.wt.scene:string/wash_check_left_near	-1	左后、	левый задний,	левая задняя,
+com.wt.scene:string/wash_check_nearback	-1	后背、	назад,	багажная,
+com.wt.scene:string/wash_check_right_near	-1	右后、	правая задняя,	правая задняя,
+com.wt.scene:string/wash_check_state_off	-1	关闭	закрытие	Закрыто
+com.wt.scene:string/wash_check_state_on	-1	未关闭	не закрыто	Не закрыто
+com.wt.scene:string/wash_check_sunroof	-1	天窗、	световой люк,	люк,
+com.wt.scene:string/wash_check_title_door	-1	车门及背门	Двери и задние двери	Двери и багажник
+com.wt.scene:string/wash_check_title_speed	-1	车速	скорость	Скорость
+com.wt.scene:string/wash_check_title_thunder_tips	-1	雷达提示音	сигнал радара	Сигналы датчиков парковки
+com.wt.scene:string/wash_check_title_unlock	-1	感应解闭锁	Индуктивная разблокировка	Бесконтактное отпирание и запирание
+com.wt.scene:string/wash_check_title_window	-1	车窗	окно автомобиля	Окна
+com.wt.scene:string/wash_check_title_wiper	-1	雨刮	стеклоочиститель	Стеклоочистители
+com.wt.scene:string/wash_clean_btn_exit_str	-1	长按3s结束屏幕清洁	Длительное нажатие в течение 3 секунд, чтобы завершить очистку экрана.	Для завершения очистки экрана удерживайте 3 с
+com.wt.scene:string/wash_door_tips_not_close	-1	门未关闭	дверь не закрыта	Дверь не закрыта
+com.wt.scene:string/wash_mode_desc	-1	启动后自动关闭车窗、禁用感应解闭锁、禁用\n自动雨刮等，避免洗车过程对车辆造成损坏	Автоматически закрывайте окна после запуска, отключайте индукционную разблокировку, отключайте автоматические дворники и т. д., чтобы избежать повреждения автомобиля в процессе мойки.	Автоматически закрывает окна, отключает бесконтактные замки\nи автоматические стеклоочистители, защищая автомобиль во время мойки.
+com.wt.scene:string/wash_mode_fail_electron_toast	-1	请在电源ON挡，再打开洗车模式	Пожалуйста, включите питание, а затем включите режим автомойки.	Перед включением мойки включите питание ON
+com.wt.scene:string/wash_mode_name	-1	洗车模式	режим автомойки	Режим мойки
+com.wt.scene:string/wash_mode_name_simple	-1	洗车	洗车	Мойка
+com.wt.scene:string/wash_mode_simple_name	-1	洗车	洗车	Мойка
+com.wt.scene:string/wash_unlock_tips_not_close	-1	感应解闭锁未关闭	Датчик разблокировки не закрывается	Бесконтактное отпирание и запирание не выключены
+com.wt.scene:string/wash_window_tips_not_close	-1	车窗未关闭	Окно автомобиля не закрыто	Окно не закрыто
+com.wt.scene:string/wash_wiper_check_front	-1	前、	вперед,	передние,
+com.wt.scene:string/wash_wiper_check_near	-1	后、	назад,	задние,
+com.wt.scene:string/wash_wiper_check_off	-1	感应闭锁、	индукционная блокировка,	бесконтактное запирание,
+com.wt.scene:string/wash_wiper_check_on	-1	感应解锁、	Индуктивная разблокировка,	бесконтактное отпирание,
+com.wt.scene:string/wash_wiper_tips_not_close	-1	雨刮未关闭	Дворник не выключен	Стеклоочистители не выключены
+com.wt.scene:string/winter_force_ev_sysinf_dis	-1	强制纯电已退出	Принудительное чистое электричество было отозвано	Принудительный электрический режим выключен
+com.wt.scene:string/winter_mode_desc	-1	当电池低温时，空调将开启快速制热模式，发动机随车速智能启动。	При низком заряде батареи кондиционер включает режим быстрого обогрева, а двигатель автоматически запускается в зависимости от скорости автомобиля.	При холодной батарее климат включает быстрый обогрев, а двигатель запускается автоматически с учётом скорости.
+com.wt.scene:string/winter_mode_exit	-1	冬季模式已退出	Зимний режим отключен.	Зимний режим выключен
+com.wt.scene:string/winter_mode_name	-1	冬季模式	зимний режим	Зимний режим
+com.wt.scene:string/winter_mode_name_simple	-1	冬季	зима	Зима
+com.wt.scene:string/wt_date_picker_friday	-1	五	Пт	Пт
+com.wt.scene:string/wt_date_picker_monday	-1	一	Пн	Пн
+com.wt.scene:string/wt_date_picker_saturday	-1	六	Сб	Сб
+com.wt.scene:string/wt_date_picker_sunday	-1	日	Вс	Вс
+com.wt.scene:string/wt_date_picker_thursday	-1	四	Чт	Чт
+com.wt.scene:string/wt_date_picker_tuesday	-1	二	Вт	Вт
+com.wt.scene:string/wt_date_picker_wednesday	-1	三	Ср	Ср
+com.wt.scene:string/wt_edit_text_hint	-1	默认文字	Текст	Текст по умолчанию
+com.wt.scene:string/wt_edit_text_prompt	-1	提示文字	Подсказка	Подсказка
+com.wt.scene:string/wt_keyboard_hint_bubble_text	-1	按住键盘任意位置可拖动（包括候选字区域）	Удерживайте клавиатуру, чтобы перетащить	Чтобы переместить клавиатуру, удерживайте любую её область, включая строку подсказок.
+com.wt.scene:string/wt_navigation_group_app_back_text	-1	返回	Назад	Назад
+com.wt.scene:string/wt_navigation_group_search_hint	-1	搜索	Поиск	Поиск
+com.wt.scene:string/wtcapsule_item_default_name	-1	自定义	Своё	Свой вариант
+com.wt.scene:string/wtinput_text_hint	-1	请输入	Введите	Введите текст
+com.wt.scene:string/wtsearch_text_hint	-1	请输入	Введите	Введите запрос
+com.wt.scene:string/xi_che_mode_door_open	-1	当前处于洗车模式中，请注意%s门已打开哦	В данный момент находится в режиме автомойки. Обратите внимание, что дверца [0] открыта.	Включён режим мойки. Внимание: открыта дверь «%s».
+com.wt.scene:string/xi_che_mode_fail_charging	-1	请断开充电枪后，再打开洗车模式	Пожалуйста, отключите зарядный пистолет перед включением режима автомойки.	Перед включением мойки отсоедините зарядный разъём
+com.wt.scene:string/xi_che_mode_fail_p_or_n	-1	请在P挡或N挡下，再打开洗车模式	Пожалуйста, включите передачу P или N перед включением режима автомойки.	Перед включением мойки выберите P или N
+com.wt.scene:string/xi_che_mode_fail_ready	-1	请在Ready状态，再打开洗车模式	Пожалуйста, будьте в состоянии готовности перед включением режима автомойки.	Для включения мойки перейдите в READY
+com.wt.scene:string/xi_che_mode_fail_speed	-1	请在车速≤3KM/h后，再打开洗车模式	Пожалуйста, включите режим автомойки после того, как скорость автомобиля достигнет ≤3 км/ч.	Для включения мойки снизьте скорость до ≤3 км/ч
+com.wt.scene:string/xi_che_mode_name	-1	洗车模式	режим автомойки	Режим мойки
+com.wt.scene:string/xi_che_mode_window_open	-1	当前处于洗车模式中，请注意车窗已打开哦	Сейчас мы работаем в режиме автомойки. Обратите внимание, что окно автомобиля открыто.	Включён режим мойки. Внимание: окно открыто.
+com.wt.scene:string/xi_che_mode_wiper_open	-1	当前处于洗车模式中，请注意雨刮已开启	В данный момент находится в режиме мойки, обратите внимание, что дворники включены.	Включён режим мойки. Внимание: стеклоочистители включены.
+com.wt.scene:string/xi_che_sub_title	-1	若在传送带上自动洗车，请挂入N挡	Если автомобиль автоматически моется на конвейерной ленте, включите передачу N.	На конвейерной автомойке включите N
+com.wt.scene:string/xi_che_tips	-1	当前处于勿扰状态，蓝牙电话将会转移到手机	В настоящее время в режиме «Не беспокоить» вызовы Bluetooth будут перенаправляться на мобильный телефон.	Режим «Не беспокоить»: звонки Bluetooth будут переведены на телефон
+com.wt.scene:string/xi_che_top_tips	-1	洗车模式中，请保持车速≤10km/h，且挡位为P挡或N挡，否则将自动退出洗车模式。	В режиме автомойки поддерживайте скорость автомобиля не более 10 км/ч и положение передачи P или N, в противном случае режим автомойки автоматически выйдет из режима автомойки.	В режиме мойки поддерживайте скорость ≤10 км/ч и положение P или N, иначе режим выключится автоматически.
+com.wt.scene:string/yes	-1	是	да	Да
+com.wt.scene:view/bt_sleep	-1	再睡十分钟		Ещё 10 мин
+com.wt.scene:view/bt_stop	-1	停止响铃		Откл. звук
+com.wt.scene:view/camp_bed_countdown	-1	后将自动调节座椅，请乘客离开车内，注意安全	до автоматического перемещения сидений. Пассажиры должны выйти. Будьте осторожны.	Через %1$d с сиденья начнут двигаться. Пассажиры, выйдите из автомобиля.
+com.wt.scene:view/hardcoded_ui_label	-1	列表循环		Повтор списка
+com.wt.scene:view/hardcoded_ui_label	-1	勿扰睡眠		Сон без помех
+com.wt.scene:view/hardcoded_ui_label	-1	单曲一次		Один раз
+com.wt.scene:view/hardcoded_ui_label	-1	单曲循环		Повтор трека
+com.wt.scene:view/hardcoded_ui_label	-1	影音空调		Климат для кино
+com.wt.scene:view/hardcoded_ui_label	-1	退出中		Выход...
+com.wt.scene:view/meditation_countdown	-1	5s后将开启冥想模式		Медитация через %1$d с
+com.wt.scene:view/meditation_window_notice	-1	将自动调节车窗，请注意安全		Окна будут двигаться. Будьте осторожны.
+com.wt.scene:view/movie_countdown	-1	5s后将开启观影模式...		Кино через %1$d с
+com.wt.scene:view/rest_alarm_time	-1	将在 HH:mm 提醒您		Напоминание в %1$s
+com.wt.scene:view/seat_motion_notice	-1	将自动调节车窗，主副座椅状态，请后排乘客注意安全		Окна и передние сиденья начнут двигаться. Пассажиры сзади, будьте осторожны.
+com.wt.scene:view/seat_motion_notice	-1	将自动调节车窗，主副驾座椅状态，请后排乘客注意安全		Окна и передние сиденья начнут двигаться. Пассажиры сзади, будьте осторожны.
+com.wt.scene:view/seat_motion_notice	-1	将自动调节车窗，主驾座椅状态，请后排乘客注意安全		Окна и сиденье водителя начнут двигаться. Пассажиры сзади, будьте осторожны.
+com.wt.scene:view/seat_motion_notice	-1	将自动调节车窗，副驾座椅状态，请后排乘客注意安全		Окна и сиденье пассажира начнут двигаться. Пассажиры сзади, будьте осторожны.
+com.wt.scene:view/toolbar_switch_description	-1	切换		Переключить
+com.wt.scene:view/tv_minute	-1	分钟		мин
+com.wt.scene:view/tv_minute_label	-1	分钟		мин
+com.wt.scene:view/tv_no_alarm	-1	小憩提醒已关闭		Будильник выключен
+com.wt.scene:view/tv_no_alarm_text	-1	无闹钟		Будильник не задан
+com.wt.scene:view/tv_rest_over	-1	休息时间结束		Время отдыха истекло
+com.wt.scene:view/tv_single_driver_seat_wind	-1	主驾通风		Вентиляция водителя
+com.wt.scene:view/tv_single_driver_seat_wind	-1	副驾通风		Вентиляция пассажира
+com.wt.scene:view/wash_countdown	-1	5s后将开启洗车模式		Мойка через %1$d с
+com.wt.scene:view/window_state_closed	-1	关闭		Закрыто
+com.wt.scene:view/window_state_open	-1	开启		Открыто
+com.wt.scene:view/window_state_ventilation	-1	通风		Приоткрыто

@@ -192,3 +192,199 @@ com.tencent.wcenter:string/wt_navigation_group_search_hint	-1	搜索		Поиск
 com.tencent.wcenter:string/wtcapsule_item_default_name	-1	自定义		Свой вариант
 com.tencent.wcenter:string/wtinput_text_hint	-1	请输入		Введите текст
 com.tencent.wcenter:string/wtsearch_text_hint	-1	请输入		Введите запрос
+com.tencent.wcenter:array/tai_app_names	0	腾讯地图	腾讯地图	Tencent Maps
+com.tencent.wcenter:array/tai_app_names	1	腾讯语音	Тенсент Голос	Голосовой сервис Tencent
+com.tencent.wcenter:string/abc_action_bar_up_description	-1	转到上一层级		Перейти на предыдущий уровень
+com.tencent.wcenter:string/abc_action_mode_done	-1	完成		Заканчивать
+com.tencent.wcenter:string/abc_activity_chooser_view_see_all	-1	查看全部		Посмотреть все
+com.tencent.wcenter:string/abc_activitychooserview_choose_application	-1	选择应用		Выберите приложение
+com.tencent.wcenter:string/abc_capital_off	-1	关闭		закрытие
+com.tencent.wcenter:string/abc_capital_on	-1	开启		включать
+com.tencent.wcenter:string/abc_search_hint	-1	搜索…		поиск…
+com.tencent.wcenter:string/abc_searchview_description_search	-1	搜索		Поиск
+com.tencent.wcenter:string/abc_toolbar_collapse_description	-1	收起		закрывать
+com.tencent.wcenter:string/about_txt	-1	关于我们	о нас	О приложении
+com.tencent.wcenter:string/about_version	-1	当前版本:V		Текущая версия: В.
+com.tencent.wcenter:string/agreement_check	-1	请同意并勾选		Пожалуйста, согласитесь и проверьте
+com.tencent.wcenter:string/all_service	-1	全部		все
+com.tencent.wcenter:string/app_name	-1	服务中心		сервисный центр
+com.tencent.wcenter:string/app_name_	-1	服务中心	сервисный центр	Сервисный центр
+com.tencent.wcenter:string/app_name_old	-1	服务中心		сервисный центр
+com.tencent.wcenter:string/audio_service	-1	音频服务		аудиоуслуги
+com.tencent.wcenter:string/binding_later	-1	后		назад
+com.tencent.wcenter:string/binding_phone_success	-1	手机号绑定成功		Номер мобильного телефона успешно привязан
+com.tencent.wcenter:string/bottomsheet_action_expand_halfway	-1	展开到一半高度		Развернуть наполовину
+com.tencent.wcenter:string/btn_binding	-1	Bind		Привязать
+com.tencent.wcenter:string/btn_binding	-1	绑定	обязательность	Привязать
+com.tencent.wcenter:string/cancel_check_all	-1	取消全选		Отменить выбор всех
+com.tencent.wcenter:string/cancel_collection	-1	已取消		Отменено
+com.tencent.wcenter:string/car_License_input_hint	-1	请输入车牌号	请输入车牌号	Введите госномер
+com.tencent.wcenter:string/car_License_modify_title	-1	车牌号	номерной знак	Госномер
+com.tencent.wcenter:string/car_License_save	-1	保存	сохранять	Сохранить
+com.tencent.wcenter:string/car_frame_num_input_hint	-1	请输入车架号	Пожалуйста, введите номер шасси	Введите VIN
+com.tencent.wcenter:string/car_frame_num_modify_title	-1	车架号	Номер кадра	VIN
+com.tencent.wcenter:string/car_frame_num_save	-1	保存	сохранять	Сохранить
+com.tencent.wcenter:string/car_license_title	-1	设置车牌号		Установить номерной знак
+com.tencent.wcenter:string/car_license_title_set	-1	输入车牌号		Введите номерной знак
+com.tencent.wcenter:string/car_num_change_success	-1	保存成功	Сохранено успешно.	Сохранено
+com.tencent.wcenter:string/car_service	-1	车主服务		Сервис автовладельца
+com.tencent.wcenter:string/character_counter_content_description	-1	输入了 %1$d 个字符（上限为 %2$d 个）		Введено %1$d из %2$d
+com.tencent.wcenter:string/character_counter_overflowed_content_description	-1	超出字符数限制（共 %1$d 个，上限为 %2$d 个）		Лимит символов: %1$d из %2$d
+com.tencent.wcenter:string/check_net	-1	请检查网络设置	Пожалуйста, проверьте настройки сети	Проверьте настройки сети
+com.tencent.wcenter:string/clear_text_end_icon_content_description	-1	清除文字		Очистить текст
+com.tencent.wcenter:string/click_fast	-1	点击过快,过一会再试		Нажали слишком быстро. Повторите попытку через некоторое время.
+com.tencent.wcenter:string/collect	-1	收藏		В избранное
+com.tencent.wcenter:string/collection_ok	-1	已收藏		Добавлено в избранное
+com.tencent.wcenter:string/correct_phone	-1	手机号错误		Неправильный номер мобильного телефона
+com.tencent.wcenter:string/current_loading	-1	正在加载请稍等		Идет загрузка, пожалуйста, подождите.
+com.tencent.wcenter:string/dialog_content	-1	确定删除此消息?		Вы уверены, что хотите удалить это сообщение?
+com.tencent.wcenter:string/dialog_loading	-1	加载中...		загрузка...
+com.tencent.wcenter:string/display_confirm	-1	确定		ОК
+com.tencent.wcenter:string/display_dialog_reminder	-1	不在提醒		Больше не напоминать
+com.tencent.wcenter:string/display_title_master	-1	这个应用已经在副驾屏上打开,要移动过来吗？		Это приложение уже открыто на экране пассажира. Вы хотите переместить его?
+com.tencent.wcenter:string/display_title_second	-1	这个应用已经在主驾屏上打开,要移动过来吗？		Это приложение уже открыто на главном экране вождения. Вы хотите переместить его?
+com.tencent.wcenter:string/empty_collcect	-1	暂无收藏		Пока нет избранных
+com.tencent.wcenter:string/empty_schedules	-1	暂无日程	暂无日程	Запланированных событий нет
+com.tencent.wcenter:string/end_page_now	-1	已经是尾页了		это уже последняя страница
+com.tencent.wcenter:string/error_icon_content_description	-1	错误		Ошибка
+com.tencent.wcenter:string/exposed_dropdown_menu_content_description	-1	显示下拉菜单		Показать список
+com.tencent.wcenter:string/favorited_add_failed	-1	Failed to add to favorites		Не удалось добавить в избранное
+com.tencent.wcenter:string/favorited_add_failed	-1	收藏失败	Сбор не выполнен.	Не удалось добавить в избранное
+com.tencent.wcenter:string/favorited_added	-1	Added to favorites		Добавлено в избранное
+com.tencent.wcenter:string/favorited_added	-1	收藏成功	Сбор успешен	Добавлено в избранное
+com.tencent.wcenter:string/favorited_remove_failed	-1	Failed to remove from favorites		Не удалось убрать из избранного
+com.tencent.wcenter:string/favorited_remove_failed	-1	取消收藏失败	Не удалось отменить сбор.	Не удалось убрать из избранного
+com.tencent.wcenter:string/favorited_unfavorited	-1	Unfavorited		Удалено из избранного
+com.tencent.wcenter:string/favorited_unfavorited	-1	已取消收藏	Отмененные избранные	Удалено из избранного
+com.tencent.wcenter:string/feedback_t	-1	意见反馈	Обратная связь	Обратная связь
+com.tencent.wcenter:string/front_page_now	-1	已经是首页了		Уже первая страница
+com.tencent.wcenter:string/game_service	-1	游戏娱乐		Игры и развлечения
+com.tencent.wcenter:string/horoscopes_card_name	-1	今日运势	今日运势	Гороскоп на сегодня
+com.tencent.wcenter:string/icon_content_description	-1	对话框图标		Значок
+com.tencent.wcenter:string/item_view_role_description	-1	标签页		Вкладка
+com.tencent.wcenter:string/life_service	-1	生活服务		Бытовые услуги
+com.tencent.wcenter:string/loading	-1	数据加载中...	数据加载中...	Загрузка данных…
+com.tencent.wcenter:string/loading_completed	-1	加载完成		Загрузка завершена
+com.tencent.wcenter:string/loading_failed	-1	加载失败		Загрузка не удалась
+com.tencent.wcenter:string/login	-1	Hi, 你好		Привет!
+com.tencent.wcenter:string/login	-1	请登录	Пожалуйста, войдите в систему	Войдите в аккаунт
+com.tencent.wcenter:string/login_now	-1	立即登录	Войти сейчас	Войти
+com.tencent.wcenter:string/logout	-1	退出账号	Выйти из аккаунта	Выйти из аккаунта
+com.tencent.wcenter:string/main_action	-1	Message		Сообщения
+com.tencent.wcenter:string/main_action	-1	消息	информация	Сообщения
+com.tencent.wcenter:string/main_discounts	-1	领劵		Получить купоны
+com.tencent.wcenter:string/main_mine	-1	Mine		Профиль
+com.tencent.wcenter:string/main_mine	-1	我的	мой	Профиль
+com.tencent.wcenter:string/main_recommend	-1	Recommend		Рекомендации
+com.tencent.wcenter:string/main_recommend	-1	推荐	рекомендовать	Рекомендации
+com.tencent.wcenter:string/main_servie	-1	Service		Услуги
+com.tencent.wcenter:string/main_servie	-1	服务	Служить	Услуги
+com.tencent.wcenter:string/manul_enter_security	-1	请输入验证码		Пожалуйста, введите проверочный код
+com.tencent.wcenter:string/manul_get_security	-1	获取验证码		Получить код подтверждения
+com.tencent.wcenter:string/manul_write_phone	-1	请输入手机号		Пожалуйста, введите номер мобильного телефона
+com.tencent.wcenter:string/material_timepicker_am	-1	上午		Утро
+com.tencent.wcenter:string/material_timepicker_hour	-1	小时		Час
+com.tencent.wcenter:string/material_timepicker_minute	-1	分钟		минута
+com.tencent.wcenter:string/material_timepicker_pm	-1	下午		День
+com.tencent.wcenter:string/material_timepicker_select_time	-1	选择时间		Выберите время
+com.tencent.wcenter:string/message_delete_unselect	-1	没有选中的消息		Нет выбранных сообщений
+com.tencent.wcenter:string/message_login_btn	-1	立即登录		Войти сейчас
+com.tencent.wcenter:string/message_no_login	-1	登录后查看消息		Войдите, чтобы просмотреть сообщения
+com.tencent.wcenter:string/mine_login_btn	-1	登录	登录	Вход
+com.tencent.wcenter:string/msg_all	-1	全部标为已读		Отметить все как прочитанное
+com.tencent.wcenter:string/msg_batch	-1	批量删除		Пакетное удаление
+com.tencent.wcenter:string/msg_btn_cancel	-1	取消		Отмена
+com.tencent.wcenter:string/msg_btn_delete	-1	删除		удалить
+com.tencent.wcenter:string/msg_check_all	-1	全选		Выбрать все
+com.tencent.wcenter:string/msg_no_content	-1	There is no message yet		Сообщений пока нет
+com.tencent.wcenter:string/msg_no_content	-1	暂无消息通知	Уведомлений о новостях пока нет	Сообщений пока нет
+com.tencent.wcenter:string/msg_no_permission_content	-1	无法接收到通知,请打开通知开关		Невозможно получать уведомления. Включите переключатель уведомлений.
+com.tencent.wcenter:string/msg_setting	-1	去设置		Перейти в настройки
+com.tencent.wcenter:string/msg_to_setting	-1	去设置		Перейти в настройки
+com.tencent.wcenter:string/mtrl_picker_save	-1	保存		сохранять
+com.tencent.wcenter:string/mtrl_picker_text_input_day_abbr	-1	日		Вс
+com.tencent.wcenter:string/mtrl_picker_text_input_month_abbr	-1	月		луна
+com.tencent.wcenter:string/mtrl_picker_text_input_year_abbr	-1	年		Год
+com.tencent.wcenter:string/nav_app_bar_navigate_up_description	-1	转到上一层级		Перейти на предыдущий уровень
+com.tencent.wcenter:string/nav_app_bar_open_drawer_description	-1	打开抽屉式导航栏		Откройте панель навигации
+com.tencent.wcenter:string/net_error	-1	无数据请检查网络设置	无数据请检查网络设置	Данных нет. Проверьте настройки сети
+com.tencent.wcenter:string/no_content	-1	暂无活动		Пока нет активности
+com.tencent.wcenter:string/no_date	-1	无数据	无数据	Данных нет
+com.tencent.wcenter:string/no_net_not_uses	-1	网络不可用		Сеть недоступна
+com.tencent.wcenter:string/no_network_btn	-1	重试		Повторить
+com.tencent.wcenter:string/no_network_tv	-1	网络不可用,请联网后重试		Сеть недоступна, подключитесь к Интернету и повторите попытку.
+com.tencent.wcenter:string/nodata_content	-1	精彩内容,即将上线		Здесь скоро появится контент
+com.tencent.wcenter:string/notify	-1	消息通知	Уведомление о сообщении	Уведомления
+com.tencent.wcenter:string/notify_allow_notify	-1	允许通知	Разрешить уведомления	Разрешить уведомления
+com.tencent.wcenter:string/notify_event_notify	-1	活动通知	Уведомление о событии	Уведомления о мероприятиях
+com.tencent.wcenter:string/notify_serve_notify	-1	服务通知	Уведомление об обслуживании	Уведомления сервисов
+com.tencent.wcenter:string/notify_sys_notify	-1	系统通知	Системное уведомление	Системные уведомления
+com.tencent.wcenter:string/notify_title	-1	通知	уведомить	Уведомления
+com.tencent.wcenter:string/password_toggle_content_description	-1	显示密码		Показать пароль
+com.tencent.wcenter:string/personal_affirm	-1	退出		Выйти
+com.tencent.wcenter:string/personal_binding	-1	绑定手机号		Привязать номер мобильного телефона
+com.tencent.wcenter:string/personal_change	-1	更换		Изменить
+com.tencent.wcenter:string/personal_change_title	-1	更换手机号		Изменить номер мобильного телефона
+com.tencent.wcenter:string/personal_logout	-1	确定退出登录么?		Вы уверены, что хотите выйти?
+com.tencent.wcenter:string/personal_out	-1	退出登录		Выйти
+com.tencent.wcenter:string/personal_phone	-1	手机号 ：		Номер телефона :
+com.tencent.wcenter:string/phone_num_bind_commit	-1	绑定	обязательность	Привязать
+com.tencent.wcenter:string/phone_num_bind_title	-1	绑定手机号	Привязать номер мобильного телефона	Привязать номер телефона
+com.tencent.wcenter:string/phone_num_change_success	-1	修改成功	Модификация прошла успешно	Изменено
+com.tencent.wcenter:string/phone_num_error_hint	-1	请输入正确手机号	Пожалуйста, введите правильный номер мобильного телефона	Введите корректный номер телефона
+com.tencent.wcenter:string/phone_num_get_code	-1	获取验证码	Получить код подтверждения	Получить код
+com.tencent.wcenter:string/phone_num_get_code_fail	-1	获取验证码失败	Не удалось получить код подтверждения	Не удалось получить код
+com.tencent.wcenter:string/phone_num_input_phone_code_hint	-1	请输验证码	Пожалуйста, введите проверочный код	Введите код подтверждения
+com.tencent.wcenter:string/phone_num_input_phone_num_hint	-1	请输入电话号码	请输入电话号码	Введите номер телефона
+com.tencent.wcenter:string/phone_num_modify_commit	-1	更换	заменять	Изменить
+com.tencent.wcenter:string/phone_num_modify_title	-1	更换手机号	Изменить номер мобильного телефона	Изменить номер телефона
+com.tencent.wcenter:string/privacu_agreement	-1	服务协议与隐私政策	Соглашение об оказании услуг и Политика конфиденциальности	Пользовательское соглашение и политика конфиденциальности
+com.tencent.wcenter:string/reacquire_security	-1	重新获取		Получить код ещё раз
+com.tencent.wcenter:string/recommend_modify_fail	-1	修改失败		Не удалось изменить
+com.tencent.wcenter:string/recommend_modify_success	-1	修改成功		Изменено
+com.tencent.wcenter:string/reloadIn	-1	重新进入服务		Повторно войти в сервис
+com.tencent.wcenter:string/revalidat_cancel	-1	取消		Отмена
+com.tencent.wcenter:string/revocation	-1	撤回		отзывать
+com.tencent.wcenter:string/samePhone	-1	该手机号为当前绑定手机号		Этот номер мобильного телефона является привязанным в данный момент номером мобильного телефона.
+com.tencent.wcenter:string/save_fail_retry	-1	保存失败,请重试		Не удалось сохранить, попробуйте еще раз.
+com.tencent.wcenter:string/schedule_card_name	-1	今日行程	今日行程	Поездки на сегодня
+com.tencent.wcenter:string/search_menu_title	-1	搜索		Поиск
+com.tencent.wcenter:string/search_tv_confirm	-1	保存		Сохранить
+com.tencent.wcenter:string/send_failed	-1	验证码发送失败		Не удалось отправить код подтверждения
+com.tencent.wcenter:string/send_security	-1	验证码已发送		Код подтверждения отправлен
+com.tencent.wcenter:string/service_nonet	-1	请检查网络设置		Пожалуйста, проверьте настройки сети
+com.tencent.wcenter:string/set_horoscopes	-1	设置星座，掌握专属运势	Выберите свой знак зодиака и станьте хозяином своего исключительного состояния	Выберите знак зодиака для своего прогноза
+com.tencent.wcenter:string/setting	-1	常用信息	Общая информация	Основные сведения
+com.tencent.wcenter:string/setting_car_frame_num	-1	车架号	Номер кадра	VIN
+com.tencent.wcenter:string/setting_car_license_num	-1	车牌号	номерной знак	Госномер
+com.tencent.wcenter:string/setting_get_car_frame_num	-1	获取车架号	Получить номер шасси	Получить VIN
+com.tencent.wcenter:string/setting_phone_num	-1	手机号	Номер телефона	Номер телефона
+com.tencent.wcenter:string/setting_unset	-1	未设置	не установлено	Не задано
+com.tencent.wcenter:string/un_privacu_agreement	-1	撤回服务中心隐私政策	Политика конфиденциальности сервисного центра	Отозвать согласие с политикой конфиденциальности сервисного центра
+com.tencent.wcenter:string/un_revocation	-1	暂不撤回		Еще не снято
+com.tencent.wcenter:string/un_user_agree_tip	-1	不同意,仅使用部分功能	Не согласен, используйте только некоторые функции	Не согласен, использовать ограниченный набор функций
+com.tencent.wcenter:string/un_user_agree_tip_info	-1	若您选择撤回，您将无法使用部分需要个人信息授权的小程序，且本应用将停止收集和使用您的个人信息，但您的撤回并不影响您使用不需要个人信息授权的小程序。详情请查看《服务中心隐私政策》	Если вы решите выйти, вы не сможете использовать некоторые мини-программы, требующие авторизации личной информации, и это приложение прекратит собирать и использовать вашу личную информацию. Однако ваш вывод не повлияет на использование вами мини-программ, не требующих авторизации личной информации. Подробную информацию можно найти в «Политике конфиденциальности сервисного центра».	При отзыве согласия некоторые мини-приложения, которым нужен доступ к персональным данным, станут недоступны. Это приложение прекратит сбор и использование ваших персональных данных. Мини-приложения, не требующие такого доступа, останутся доступны. Подробнее — в политике конфиденциальности сервисного центра
+com.tencent.wcenter:string/un_user_agree_tip_title	-1	撤销服务协议和隐私政策授权	Отзыв соглашения об обслуживании и авторизация политики конфиденциальности	Отозвать согласие с пользовательским соглашением и политикой конфиденциальности
+com.tencent.wcenter:string/url_not_white	-1	访问地址不在白名单中		Адрес доступа отсутствует в белом списке
+com.tencent.wcenter:string/user_agree_tip	-1	已阅读并同意以上内容	Прочитали и согласились с вышеуказанным содержанием	С условиями ознакомлен и согласен
+com.tencent.wcenter:string/user_agreement_title	-1	服务中心用户协议与隐私政策	Пользовательское соглашение Сервисного центра и Политика конфиденциальности	Пользовательское соглашение и политика конфиденциальности сервисного центра
+com.tencent.wcenter:string/user_name	-1	用户名	имя пользователя	Имя пользователя
+com.tencent.wcenter:string/versions	-1	版本记录	запись версии	История версий
+com.tencent.wcenter:string/video_audio_service	-1	音频视频		аудио видео
+com.tencent.wcenter:string/video_service	-1	视频服务		видеосервис
+com.tencent.wcenter:string/wt_date_picker_friday	-1	五	Пт	Пт
+com.tencent.wcenter:string/wt_date_picker_monday	-1	一	Пн	Пн
+com.tencent.wcenter:string/wt_date_picker_saturday	-1	六	Сб	Сб
+com.tencent.wcenter:string/wt_date_picker_sunday	-1	日	Вс	Вс
+com.tencent.wcenter:string/wt_date_picker_thursday	-1	四	Чт	Чт
+com.tencent.wcenter:string/wt_date_picker_tuesday	-1	二	Вт	Вт
+com.tencent.wcenter:string/wt_date_picker_wednesday	-1	三	Ср	Ср
+com.tencent.wcenter:string/wt_edit_text_hint	-1	默认文字	Текст	Текст по умолчанию
+com.tencent.wcenter:string/wt_edit_text_prompt	-1	提示文字	Подсказка	Подсказка
+com.tencent.wcenter:string/wt_keyboard_hint_bubble_text	-1	按住键盘任意位置可拖动（包括候选字区域）	Удерживайте клавиатуру, чтобы перетащить	Чтобы переместить клавиатуру, удерживайте любую её область, включая строку подсказок.
+com.tencent.wcenter:string/wt_navigation_group_app_back_text	-1	返回	Назад	Назад
+com.tencent.wcenter:string/wt_navigation_group_search_hint	-1	搜索	Поиск	Поиск
+com.tencent.wcenter:string/wtcapsule_item_default_name	-1	自定义	Своё	Свой вариант
+com.tencent.wcenter:string/wtinput_text_hint	-1	请输入	Введите	Введите текст
+com.tencent.wcenter:string/wtsearch_text_hint	-1	请输入	Введите	Введите запрос
+com.tencent.wcenter:string/wx_scan	-1	微信扫码登录服务		Служба входа в систему с помощью QR-кода WeChat
