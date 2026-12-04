@@ -26,6 +26,6 @@
 
 [Открыть галерею](../../screenshots/russian-ui/README.md).
 
-![Настройки автомобиля, раздел «Вождение»](../../screenshots/russian-ui/01-driving.png)
+![Настройки кузова](../../screenshots/russian-ui/03-body-locking.png)
 
 [Таблицы TSV](../../translations/).
