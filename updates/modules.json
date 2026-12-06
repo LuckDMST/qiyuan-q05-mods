@@ -46,10 +46,10 @@
   },
   "service": {
     "packageId": "io.github.luckdmst.q05.service",
-    "versionCode": 162,
+    "versionCode": 163,
     "versionName": "1.0.38",
-    "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.38/q05-service-1.0.38.apk",
-    "sha256": "dd911fb20cf7cff26538430c5e47cadcaaf45f8cd03f4286f248e6ae76c2b4e5"
+    "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.38/q05-service-1.0.38-r2.apk",
+    "sha256": "c79ee7f0cc26ca6d15c7fda2c835eb95f99bc7ac57800068b3fa384bfa3b735b"
   },
   "moduleVariants": {
     "io.github.luckdmst.q05.appscale": [
