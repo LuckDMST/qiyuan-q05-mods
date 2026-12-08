@@ -24,7 +24,7 @@
 | [Q05 Голосовой помощник](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-giga-asr-0.41-q05-app-label) | Распознаёт русскую речь и выполняет поддерживаемые команды автомобиля. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-giga-asr-0.41-q05-app-label/q05-giga-asr-0.41-q05-app-label.apk) |
 | [Предупреждения камер 360°](docs/modules/avm-magisk.md) | Переводит предупреждение системы кругового обзора. | [Описание и ZIP-файлы](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/magisk-avm-1.3) |
 | [Русский интерфейс приборки](docs/modules/native-cluster.md) | Переводит подписи нативной Linux-приборки. | [Обновить через Q05 Сервис](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.31/q05-service-1.0.31.apk) |
-| [Q05 Сервис](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-service-1.0.31) | Устанавливает и настраивает модули, включая обновления приборки. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.31/q05-service-1.0.31.apk) |
+| [Q05 Сервис](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-service-1.0.38) | Устанавливает и настраивает модули, включая обновления приборки. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.38/q05-service-1.0.38-r5.apk) |
 
 ## Примеры проекта
 
