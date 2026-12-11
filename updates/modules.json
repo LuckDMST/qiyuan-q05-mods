@@ -76,6 +76,7 @@
     ]
   },
   "magiskModules": {
+    "b216_mcu_clock": {"name":"Синхронизация времени","versionCode":4,"versionName":"0.3.0","downloadUrl":"https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/b216-mcu-clock-0.3.0/b216-mcu-clock-0.3.0.zip","sha256":"40ac761d787ffd3f53c32050c953e2819e2ec60d0004c481f3096dae4fe3ec2e","description":"Восстанавливает время головного устройства при запуске, защищает часы от устаревших данных GPS и синхронизирует часовой пояс T‑Box с настройками Android. Модуль применяется через Magisk после полной перезагрузки головного устройства.","author":"IgorSpisivtsev"},
     "luckdmst_q05_avm_ru": {
       "versionCode": 4,
       "versionName": "1.3",
