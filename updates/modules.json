@@ -14,10 +14,10 @@
       "versionName": "0.95-test"
     },
     "io.github.luckdmst.q05.interface": {
-      "versionCode": 103,
-      "versionName": "0.1.101-autostart-retry",
-      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.101-autostart-retry/q05-interface-0.1.101-autostart-retry.apk",
-      "sha256": "4bde2d65ecae38f1acf6ebbf791d0861660897f2776ae1baee7549673071a2c9"
+      "versionCode": 166,
+      "versionName": "0.1.165",
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.165/q05-interface-0.1.165.apk",
+      "sha256": "2dc11836f8e65b78d7819c6e1c66d98539cc26468d039a163c0f8e6fcf7aae8a"
     },
     "io.github.luckdmst.q05.appworkspace": {
       "versionCode": 7,
