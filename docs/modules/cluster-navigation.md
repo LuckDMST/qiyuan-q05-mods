@@ -4,9 +4,11 @@
 
 Модуль выводит карту и подсказки Яндекс Навигатора на приборку. Трёхпальцевый жест на центральном экране переключает вывод навигации.
 
+Модуль сам находит доступные функции Навигатора. Поиск проверен на файлах 28.5.1 и 31.7.1. Вывод карты на автомобиле с обновлённым модулем ещё предстоит проверить. На 31.7.1 могут быть недоступны автоматическая смена темы и отдельная стрелка в карточке рабочего стола.
+
 ## Скачать
 
-[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.97/q05-navigation-0.97.apk) · [Установщик Windows](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.95-test/Qiyuan-Q05-B216-Cluster-Navigation.zip)
+[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.98/q05-navigation-0.98.apk) · [Установщик Windows](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.95-test/Qiyuan-Q05-B216-Cluster-Navigation.zip)
 
 ## Что понадобится
 
