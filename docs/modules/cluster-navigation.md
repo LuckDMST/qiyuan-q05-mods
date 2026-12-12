@@ -6,7 +6,7 @@
 
 ## Скачать
 
-[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.95-test/yandex-cluster-0.95-test.apk) · [Установщик Windows](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.95-test/Qiyuan-Q05-B216-Cluster-Navigation.zip)
+[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.97/q05-navigation-0.97.apk) · [Установщик Windows](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.95-test/Qiyuan-Q05-B216-Cluster-Navigation.zip)
 
 ## Что понадобится
 

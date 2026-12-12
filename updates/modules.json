@@ -8,10 +8,10 @@
       "versionName": "3.99.24"
     },
     "io.github.luckdmst.q05.yandexcluster": {
-      "versionCode": 96,
-      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.96-test/yandex-cluster-0.96-test.apk",
-      "sha256": "07db607349f3cb5faa7f50999a0d4f0e5e93a59d5cb92a2f1727bcb2aa4ef01c",
-      "versionName": "0.96-test"
+      "versionCode": 97,
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.97/q05-navigation-0.97.apk",
+      "sha256": "cc50a1a2f96e61592901f5944429fe88705cc86f9684d9b9ae9312254163e4ef",
+      "versionName": "0.97"
     },
     "io.github.luckdmst.q05.interface": {
       "versionCode": 166,
