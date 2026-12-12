@@ -8,7 +8,7 @@
 
 ## Скачать
 
-[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.165/q05-interface-0.1.165.apk)
+[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.167/q05-interface-0.1.167.apk)
 
 ## Что понадобится
 
