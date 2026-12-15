@@ -1,12 +1,82 @@
 {
   "schemaVersion": 1,
   "apps": [
-    {"packageId": "ru.yandex.yandexnavi", "name": "Яндекс Навигатор", "description": "Автомобильные маршруты с учётом пробок и голосовыми подсказками."},
-    {"packageId": "ru.dublgis.dgismobile", "name": "2ГИС", "description": "Карты, поиск организаций и автомобильная навигация."},
-    {"packageId": "com.aimp.player", "name": "AIMP", "description": "Музыкальный плеер для локальных файлов и интернет-радио."},
-    {"packageId": "mark.via.gp", "name": "Via Browser", "description": "Лёгкий браузер для сайтов и веб-сервисов."},
-    {"packageId": "com.ottplay.ottplay", "name": "Televizo", "description": "IPTV-плеер для своего плейлиста."},
-    {"packageId": "com.vk.vkvideo", "name": "VK Видео", "description": "Видео и трансляции для просмотра на стоянке."},
-    {"packageId": "org.telegram.messenger.web", "name": "Telegram", "description": "Сообщения и файлы на ГУ."}
+    {
+      "packageId": "ru.yandex.yandexnavi",
+      "name": "Яндекс Навигатор",
+      "description": "Автомобильные маршруты с учётом пробок и голосовыми подсказками.",
+      "source": {
+        "type": "rustore",
+        "url": "https://www.rustore.ru/catalog/app/ru.yandex.yandexnavi"
+      }
+    },
+    {
+      "packageId": "ru.dublgis.dgismobile",
+      "name": "2ГИС",
+      "description": "Карты, поиск организаций и автомобильная навигация.",
+      "source": {
+        "type": "rustore",
+        "url": "https://www.rustore.ru/catalog/app/ru.dublgis.dgismobile"
+      }
+    },
+    {
+      "packageId": "com.aimp.player",
+      "name": "AIMP",
+      "description": "Музыкальный плеер для локальных файлов и интернет-радио.",
+      "source": {
+        "type": "rustore",
+        "url": "https://www.rustore.ru/catalog/app/com.aimp.player"
+      }
+    },
+    {
+      "packageId": "mark.via.gp",
+      "name": "Via Browser",
+      "description": "Лёгкий браузер для сайтов и веб-сервисов.",
+      "source": {
+        "type": "rustore",
+        "url": "https://www.rustore.ru/catalog/app/mark.via.gp"
+      }
+    },
+    {
+      "packageId": "com.ottplay.ottplay",
+      "name": "Televizo",
+      "description": "IPTV-плеер для своего плейлиста.",
+      "source": {
+        "type": "rustore",
+        "url": "https://www.rustore.ru/catalog/app/com.ottplay.ottplay"
+      }
+    },
+    {
+      "packageId": "com.vk.vkvideo",
+      "name": "VK Видео",
+      "description": "Видео и трансляции для просмотра на стоянке.",
+      "source": {
+        "type": "rustore",
+        "url": "https://www.rustore.ru/catalog/app/com.vk.vkvideo"
+      }
+    },
+    {
+      "packageId": "org.telegram.messenger.web",
+      "name": "Telegram",
+      "description": "Сообщения и файлы на ГУ.",
+      "source": {
+        "type": "rustore",
+        "url": "https://www.rustore.ru/catalog/app/org.telegram.messenger.web"
+      }
+    }
+  ],
+  "pendingApps": [
+    {
+      "packageId": "dev.q05.energy",
+      "name": "Q05 Энергия",
+      "description": "Показатели тяговой батареи, история поездок и зарядки.",
+      "icon": "icons/q05-energy.webp"
+    },
+    {
+      "packageId": "dev.q05.upperdvr",
+      "name": "Q05 Регистратор",
+      "description": "Просмотр записей штатного видеорегистратора.",
+      "icon": "icons/q05-recorder.webp"
+    }
   ]
 }
