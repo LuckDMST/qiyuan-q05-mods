@@ -76,6 +76,15 @@
     ]
   },
   "magiskModules": {
+    "b216_cluster_ui": {
+      "name": "B216 Cluster Navigation UI 0.5.17",
+      "versionCode": 37,
+      "versionName": "0.5.17",
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/b216-cluster-ui-0.5.17/b216-cluster-ui-0.5.17.zip",
+      "sha256": "54568214e1390b4d87e02eb942cc5e65fd7e9913d5ea10331999ff57587b78dc",
+      "description": "Сторонний Magisk-модуль для русского интерфейса приборки B216, навигационных подсказок и внешнего прогноза запаса хода. Требуется совместимый заводской архив. Для знака скорости нужен Мост приборки 0.7.58. Совместимость и откат описаны в релизе и README внутри ZIP.",
+      "author": "IgorSpisivtsev"
+    },
     "b216_mcu_clock": {
       "name": "Синхронизация времени",
       "versionCode": 4,
