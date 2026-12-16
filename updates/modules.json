@@ -1,6 +1,12 @@
 {
   "schemaVersion": 1,
   "modules": {
+    "ru.wancheez.b216widgets": {
+      "versionCode": 22,
+      "versionName": "1.1.1",
+      "downloadUrl": "https://github.com/wancheez/qwidgets/releases/download/v1.1.1/QWidgets-1.1.1.apk",
+      "sha256": "aabfaab44035ff4fc0771d8becf033063813376ff4829581ba88020d48c1b5df"
+    },
     "local.maps.clusterbridge": {
       "name": "Мост приборки",
       "versionCode": 110,
