@@ -2,6 +2,10 @@
   "schemaVersion": 1,
   "modules": {
     "ru.wancheez.b216widgets": {
+      "name": "QWidgets",
+      "description": "Виджеты для штатного рабочего стола B216.",
+      "author": "wancheez",
+      "minSdk": 34,
       "versionCode": 22,
       "versionName": "1.1.1",
       "downloadUrl": "https://github.com/wancheez/qwidgets/releases/download/v1.1.1/QWidgets-1.1.1.apk",
