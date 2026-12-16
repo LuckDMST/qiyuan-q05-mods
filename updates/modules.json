@@ -1,6 +1,15 @@
 {
   "schemaVersion": 1,
   "modules": {
+    "local.maps.clusterbridge": {
+      "name": "Мост приборки",
+      "versionCode": 110,
+      "versionName": "0.7.59",
+      "author": "IgorSpisivtsev",
+      "description": "Карта на приборной панели и в штатном лаунчере. Передаёт ограничение скорости от навигации для модуля «Русский интерфейс приборки B216».",
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/b216-cluster-ui-0.5.21/cluster-bridge-vector-0.7.59.apk",
+      "sha256": "918230d243a7bde3b11ddfc41521b7d8164cf698bb5b7017fbcece4b5b6d2ea2"
+    },
     "io.github.luckdmst.qiyuanq05": {
       "versionCode": 433,
       "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.99.24/qiyuan-q05-russian-ui-3.99.24.apk",
