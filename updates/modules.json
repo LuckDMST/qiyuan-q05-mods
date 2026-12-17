@@ -4,7 +4,7 @@
     "ru.wancheez.b216widgets": {
       "name": "QWidgets",
       "description": "Виджеты для штатного рабочего стола B216.",
-      "author": "wancheez",
+      "author": "evg-zlg и Wancheez",
       "minSdk": 34,
       "versionCode": 22,
       "versionName": "1.1.1",
