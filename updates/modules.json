@@ -97,11 +97,11 @@
   "magiskModules": {
     "b216_cluster_ui": {
       "name": "Русский интерфейс приборки B216",
-      "versionCode": 43,
-      "versionName": "0.5.23",
-      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/b216-cluster-ui-0.5.23/b216-cluster-ui-0.5.23.zip",
-      "sha256": "41ff20302fc1b43f9ad24fd4ec1378ebe891ea16af77f6ef1cd6c6b57011aade",
-      "description": "Русский интерфейс приборки B216, обновлённая компоновка экрана зарядки и внешний прогноз запаса хода. Для навигационного знака нужен «Мост приборки» 0.7.60. Перед установкой сверьте совместимость заводского архива с инструкцией релиза.",
+      "versionCode": 47,
+      "versionName": "0.5.27",
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/b216-cluster-ui-0.5.27/b216-cluster-ui-0.5.27.zip",
+      "sha256": "d0d7a839eb0e7b18d0c15e5a97fa17b282aff8f3b7b2e0645a8554c6b4fa257c",
+      "description": "Русский интерфейс приборки B216, обновлённая компоновка экрана зарядки и внешний прогноз запаса хода. Для навигационного знака нужен «Мост приборки» 0.7.61. Перед установкой сверьте совместимость заводского архива с инструкцией релиза.",
       "author": "IgorSpisivtsev"
     },
     "b216_mcu_clock": {
