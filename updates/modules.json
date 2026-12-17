@@ -33,10 +33,10 @@
       "versionName": "0.98"
     },
     "io.github.luckdmst.q05.interface": {
-      "versionCode": 171,
-      "versionName": "0.1.170",
-      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.170/q05-interface-0.1.170.apk",
-      "sha256": "39a736179299a8d0a25e378cc9c78c2a62b1eb4421db118c5756c0ef3c17ce9e"
+      "versionCode": 203,
+      "versionName": "0.1.202",
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.202/q05-interface-0.1.202.apk",
+      "sha256": "3d8e3d66917adf57d592dc8532ff1f2b86ca6b20a08b9a488d4565d78bbd45dc"
     },
     "io.github.luckdmst.q05.appworkspace": {
       "versionCode": 7,
