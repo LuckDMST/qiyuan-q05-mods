@@ -101,6 +101,32 @@
       "versionName": "0.5.27",
       "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/b216-cluster-ui-0.5.27/b216-cluster-ui-0.5.27.zip",
       "sha256": "d0d7a839eb0e7b18d0c15e5a97fa17b282aff8f3b7b2e0645a8554c6b4fa257c",
+      "runtimeApply": {
+        "schemaVersion": 1,
+        "apply": {
+          "script": "ctl.sh",
+          "sha256": "f16cbc6b9ac2a049f5e16eb3fc72d642a512ef49de6d425df6a95f6e31c07429",
+          "args": [
+            "sync"
+          ]
+        },
+        "probe": {
+          "script": "ctl.sh",
+          "sha256": "f16cbc6b9ac2a049f5e16eb3fc72d642a512ef49de6d425df6a95f6e31c07429",
+          "args": [
+            "ready"
+          ]
+        },
+        "successOutput": "1",
+        "message": "Экран приборки кратковременно погаснет. Перезапустится только интерфейс приборки.",
+        "files": {
+          "payload.tar.gz": "fc3c8075c27bfc18487c99c3853037bc55ccdb993d88bf1004592c2fe84d2ee5",
+          "speed-key.sh": "e9d5f5513406510049260bf2cf726d5f6ec81c766b2ac0400056aed7d78c7992",
+          "common.sh": "d3b4283c8db3abbb59105a1524957790290c273ce957173f40ebae744570f22e",
+          "service.sh": "678ad4217623a3fcb01a81d85a503964211b2acdeed3e39333e94a0043b3bbee",
+          "SHA256SUMS": "17ec46527338f562a839c196749f3c5da721331c93ff2114ec63662fac2cba7e"
+        }
+      },
       "description": "Русский интерфейс приборки B216, обновлённая компоновка экрана зарядки и внешний прогноз запаса хода. Для навигационного знака нужен «Мост приборки» 0.7.61. Перед установкой сверьте совместимость заводского архива с инструкцией релиза.",
       "author": "IgorSpisivtsev"
     },
