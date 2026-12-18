@@ -72,6 +72,14 @@
       "source": {
         "type": "https",
         "url": "https://q05.kapitanapp.ru/install/laser-ultra-preheat"
+      },
+      "versionSource": {
+        "type": "signed-json",
+        "url": "https://q05.kapitanapp.ru/v1/releases/latest",
+        "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIazNC4wRS1dMZ8gZh77O+O1gRrcgNzsbA+sRvv4EHTWnMaa12pRC/BcwSqlV3p2VBhGkDfXcUspGxZuRCqz8fA==",
+        "packageField": "package_name",
+        "nameField": "version_name",
+        "codeField": "version_code"
       }
     }
   ],
