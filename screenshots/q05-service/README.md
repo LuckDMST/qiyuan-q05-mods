@@ -1,13 +1,11 @@
-# Скриншоты Q05 Сервиса
+# Q05 Сервис
 
-![Главный экран и список модулей](01-overview.png)
+[Скачать и установить](../../docs/modules/q05-service.md) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-service-2.0.38)
 
-![Резервные копии списков приложений](02-backups.png)
+![Модули](07-modules.png)
 
-![Настройка масштаба AIMP](03-aimp-scale-setting.png)
+![Приложения и доступные версии](08-apps.png)
 
-![Подсказка об области LSPosed и кнопка перехода](04-lsposed-reminder.png)
+![Обзор сервиса](09-overview.png)
 
-![Медиатека AIMP](05-aimp-at-300.png)
-
-![Обзор Q05 Сервиса](07-service-91-overview.png)
+![Значки верхней панели](10-icons.png)

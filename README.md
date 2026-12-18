@@ -17,14 +17,20 @@
 | --- | --- | --- |
 | [Q05 Русский интерфейс](docs/modules/russian-ui.md) | Переводит меню, настройки, климат и другие разделы центрального экрана. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.99.24/qiyuan-q05-russian-ui-3.99.24.apk) |
 | [Навигация на приборке](docs/modules/cluster-navigation.md) | Выводит карту Яндекс Навигатора на приборку по свайпу тремя пальцами. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.98/q05-navigation-0.98.apk)<br>[Установщик Windows](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.95-test/Qiyuan-Q05-B216-Cluster-Navigation.zip) |
-| [Масштаб приложений](docs/modules/app-scale.md) | Меняет размер выбранных приложений; совместимый вариант выбирается по версии LSPosed. | [Установить через Q05 Сервис](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.38/q05-service-1.0.38-r7.apk) |
-| [Интерфейс и настройки](docs/modules/interface-tweaks.md) | Добавляет виджеты кресел, настройки нижней панели, разделение экрана и автозагрузку приложений. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.202/q05-interface-0.1.202.apk) |
+| [Масштаб приложений](docs/modules/app-scale.md) | Меняет размер выбранных приложений; совместимый вариант выбирается по версии LSPosed. | [Установить через Q05 Сервис](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-2.0.38/q05-service-2.0.38.apk) |
+| [Интерфейс и настройки](docs/modules/interface-tweaks.md) | Добавляет виджеты кресел, настройки нижней панели, разделение экрана и автозагрузку приложений. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.203/q05-interface-0.1.203.apk) |
 | [Рабочая область EzMod](docs/modules/app-workspace.md) | Подгоняет окно EzMod, чтобы нижняя панель не закрывала элементы управления. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-workspace-code7/qiyuan-q05-app-workspace-code7.apk) |
 | [Русская озвучка Алисы](docs/modules/russian-voice.md) | Озвучивает по-русски поддерживаемые фразы штатной системы TSpeech. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code17/q05-alice-voice-code17.apk) |
 | [Q05 Голосовой помощник](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-giga-asr-0.41-q05-app-label) | Распознаёт русскую речь и выполняет поддерживаемые команды автомобиля. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-giga-asr-0.41-q05-app-label/q05-giga-asr-0.41-q05-app-label.apk) |
 | [Предупреждения камер 360°](docs/modules/avm-magisk.md) | Переводит предупреждение системы кругового обзора. | [Описание и ZIP-файлы](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/magisk-avm-1.3) |
-| [Русский интерфейс приборки](docs/modules/native-cluster.md) | Переводит подписи нативной Linux-приборки. | [Обновить через Q05 Сервис](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.38/q05-service-1.0.38-r7.apk) |
-| [Q05 Сервис](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-service-1.0.38) | Устанавливает и настраивает модули, включая обновления приборки. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-1.0.38/q05-service-1.0.38-r7.apk) |
+| [Русский интерфейс приборки](docs/modules/native-cluster.md) | Переводит подписи нативной Linux-приборки. | [Обновить через Q05 Сервис](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-2.0.38/q05-service-2.0.38.apk) |
+| [Q05 Сервис](docs/modules/q05-service.md) | Устанавливает и настраивает модули и приложения, ищет стабильные обновления в GitHub Releases. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-2.0.38/q05-service-2.0.38.apk) |
+
+## Новая Q05 Сервис 2.0
+
+[Что изменилось и как обновиться](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-service-2.0.38) · [Скриншоты Сервиса](screenshots/q05-service/README.md)
+
+![Приложения в Q05 Сервисе](screenshots/q05-service/08-apps.png)
 
 ## Примеры проекта
 
@@ -45,3 +51,4 @@
 - [Павлу](https://gitverse.ru/PavelAravin/q05ru) — за помощь с получением root-доступа к головному устройству.
 - Автору проекта [changan-a06-ru-assistant](https://github.com/voronoff2803/changan-a06-ru-assistant) — за работу над голосовым помощником. Этот проект я изучал при разработке решения.
 - Активным участникам обсуждения на [форуме 4PDA](https://4pda.to/forum/index.php?showtopic=1123480) — за обмен опытом по теме проекта.
+
