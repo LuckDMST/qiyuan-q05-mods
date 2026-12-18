@@ -2,7 +2,7 @@
 
 Установка, обновление и настройка модулей и приложений для головного устройства Changan Qiyuan Q05 B216. Новая ветка 2.0 объединяет компактную таблицу модулей, проверку версий приложений и настройки интерфейса.
 
-[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-2.0.38/q05-service-2.0.38-r8.apk) · [Изменения новой версии](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-service-2.0.38) · [Все модули](../../README.md)
+[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-2.0.38/q05-service-2.0.38.apk) · [Изменения новой версии](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-service-2.0.38) · [Все модули](../../README.md)
 
 ## Что понадобится
 
