@@ -71,7 +71,9 @@
       "icon": "icons/q05-energy.webp",
       "source": {
         "type": "https",
-        "url": "https://q05.kapitanapp.ru/install/laser-ultra-preheat"
+        "url": "https://q05.kapitanapp.ru/install/laser-ultra-preheat",
+        "format": "apk",
+        "certificateSha256": "e3f2c6815cc2afb12b5594dfc9f014b320bf98b1483053035325cf2c812e1e1a"
       },
       "versionSource": {
         "type": "signed-json",
@@ -79,7 +81,9 @@
         "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIazNC4wRS1dMZ8gZh77O+O1gRrcgNzsbA+sRvv4EHTWnMaa12pRC/BcwSqlV3p2VBhGkDfXcUspGxZuRCqz8fA==",
         "packageField": "package_name",
         "nameField": "version_name",
-        "codeField": "version_code"
+        "codeField": "version_code",
+        "sha256Field": "apk_sha256",
+        "sizeField": "apk_size"
       }
     }
   ],
