@@ -63,15 +63,19 @@
         "type": "rustore",
         "url": "https://www.rustore.ru/catalog/app/org.telegram.messenger.web"
       }
-    }
-  ],
-  "pendingApps": [
+    },
     {
       "packageId": "dev.q05.energy",
       "name": "Q05 Энергия",
       "description": "Показатели тяговой батареи, история поездок и зарядки.",
-      "icon": "icons/q05-energy.webp"
-    },
+      "icon": "icons/q05-energy.webp",
+      "source": {
+        "type": "https",
+        "url": "https://q05.kapitanapp.ru/install/laser-ultra-preheat"
+      }
+    }
+  ],
+  "pendingApps": [
     {
       "packageId": "dev.q05.upperdvr",
       "name": "Q05 Регистратор",
