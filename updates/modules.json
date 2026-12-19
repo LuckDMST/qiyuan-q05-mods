@@ -1,6 +1,16 @@
 {
   "schemaVersion": 1,
   "modules": {
+    "local.dhuappsmods.vector": {
+      "name": "DHU Apps Mods Vector",
+      "description": "Настройки интерфейса приложений и масштаба карты на ГУ.",
+      "author": "IgorSpisivtsev",
+      "minSdk": 30,
+      "versionCode": 142,
+      "versionName": "1.41",
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/dhu-apps-mods-1.41/dhu-apps-mods-vector-1.41.apk",
+      "sha256": "92e4f6f34da948c4e241aceb54007637f361cd6610efa443a37109ed86337856"
+    },
     "ru.wancheez.b216widgets": {
       "name": "QWidgets",
       "description": "Виджеты для штатного рабочего стола B216.",
