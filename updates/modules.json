@@ -105,6 +105,15 @@
     ]
   },
   "magiskModules": {
+    "b216_hfp_latency": {
+      "name": "Коррекция микрофона HFP",
+      "description": "Плавная коррекция задержки передачи звука между микрофоном и Bluetooth при звонках на B216. Для применения требуется перезагрузка ГУ.",
+      "author": "IgorSpisivtsev",
+      "versionCode": 3,
+      "versionName": "0.2.1",
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/b216-hfp-latency-0.2.1/b216-hfp-latency-0.2.1.zip",
+      "sha256": "8172f45996caac2fd58dee64507c2ec891c1b9b305d91d6adee9536c728d0545"
+    },
     "b216_cluster_ui": {
       "name": "Русский интерфейс приборки B216",
       "versionCode": 47,
