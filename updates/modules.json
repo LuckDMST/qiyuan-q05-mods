@@ -31,10 +31,10 @@
       "sha256": "918230d243a7bde3b11ddfc41521b7d8164cf698bb5b7017fbcece4b5b6d2ea2"
     },
     "io.github.luckdmst.qiyuanq05": {
-      "versionCode": 433,
-      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.99.24/qiyuan-q05-russian-ui-3.99.24.apk",
-      "sha256": "3b57a6074b77993412b91339f54b08860c93d5d475e9c9adf84f27256fe995d0",
-      "versionName": "3.99.24"
+      "versionCode": 486,
+      "downloadUrl": "https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.99.76/qiyuan-q05-russian-ui-3.99.76.apk",
+      "sha256": "4af26595b2644445e75bf8e4939e7b51d129a9046604237132d2f07e2e25996c",
+      "versionName": "3.99.76"
     },
     "io.github.luckdmst.q05.yandexcluster": {
       "versionCode": 98,

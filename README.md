@@ -15,7 +15,7 @@
 
 | Модуль | Что делает | Скачать или установить |
 | --- | --- | --- |
-| [Q05 Русский интерфейс](docs/modules/russian-ui.md) | Переводит меню, настройки, климат и другие разделы центрального экрана. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.99.24/qiyuan-q05-russian-ui-3.99.24.apk) |
+| [Q05 Русский интерфейс](docs/modules/russian-ui.md) | Переводит меню, настройки автомобиля, виджеты и подсказки на центральном экране. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.99.76/qiyuan-q05-russian-ui-3.99.76.apk) |
 | [Навигация на приборке](docs/modules/cluster-navigation.md) | Выводит карту Яндекс Навигатора на приборку по свайпу тремя пальцами. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.98/q05-navigation-0.98.apk)<br>[Установщик Windows](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.95-test/Qiyuan-Q05-B216-Cluster-Navigation.zip) |
 | [Масштаб приложений](docs/modules/app-scale.md) | Меняет размер выбранных приложений; совместимый вариант выбирается по версии LSPosed. | [Установить через Q05 Сервис](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-2.0.38/q05-service-2.0.38.apk) |
 | [Интерфейс и настройки](docs/modules/interface-tweaks.md) | Добавляет виджеты кресел, настройки нижней панели, разделение экрана и автозагрузку приложений. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.203/q05-interface-0.1.203.apk) |
