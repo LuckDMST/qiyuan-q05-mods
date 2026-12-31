@@ -39,7 +39,7 @@
 | [DHU Q05 Integration](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/dhu-q05-integration-1.8) | [Игорь](https://t.me/IgorSpisivtsev) | Навигация в штатном лаунчере | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/dhu-q05-integration-1.8/dhu-q05-integration-1.8.apk) |
 | [Часы MCU](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/b216-mcu-clock-0.4.0) | [Игорь](https://t.me/IgorSpisivtsev) | Синхронизация времени и часового пояса | [ZIP](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/b216-mcu-clock-0.4.0/b216-mcu-clock-0.4.0.zip) |
 | [Звук при звонках Bluetooth](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/b216-hfp-latency-0.2.1) | [Игорь](https://t.me/IgorSpisivtsev) | Коррекция задержки звука при разговоре | [ZIP](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/b216-hfp-latency-0.2.1/b216-hfp-latency-0.2.1.zip) |
-| [QWidgets](https://github.com/wancheez/qwidgets) | evg-zlg и Wancheez | Виджеты для главного экрана | [У автора](https://github.com/wancheez/qwidgets/releases/tag/v1.1.1) |
+| [QWidgets](https://github.com/wancheez/qwidgets) | [evg-zlg](https://t.me/evg_zlg) и [Wancheez](https://t.me/Wancheez) | Виджеты для главного экрана | [У автора](https://github.com/wancheez/qwidgets/releases/tag/v1.1.1) |
 
 **Как выбрать перевод приборки.** Сначала сверьте прошивку с инструкцией. Выберите один перевод. Если другой модуль уже изменил ресурсы приборки, восстановите штатные файлы перед переходом.
 
