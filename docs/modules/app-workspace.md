@@ -2,7 +2,7 @@
 
 [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-workspace-0.4.6/q05-appworkspace-0.4.6.apk) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/app-workspace-0.4.6) · [Все модули](../../README.md)
 
-Автор — [LuckDMST](https://github.com/LuckDMST)
+Автор — [LuckDMST](https://t.me/Luck_DMST)
 
 Модуль подгоняет окно EzMod под свободное место на центральном экране, чтобы нижняя панель автомобиля не закрывала нужные элементы.
 

@@ -2,7 +2,7 @@
 
 [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.286/q05-interface-0.1.286.apk) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/app-tweaks-0.1.286) · [Все модули](../../README.md)
 
-Автор — [LuckDMST](https://github.com/LuckDMST)
+Автор — [LuckDMST](https://t.me/Luck_DMST)
 
 Настраивайте нижнюю панель, открывайте сохранённые пары приложений и смотрите расход энергии прямо с верхней панели.
 

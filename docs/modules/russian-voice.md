@@ -2,7 +2,7 @@
 
 [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code25/alice-voice-0.25.apk) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/alice-voice-code25) · [Все модули](../../README.md)
 
-Автор — [LuckDMST](https://github.com/LuckDMST)
+Автор — [LuckDMST](https://t.me/Luck_DMST)
 
 [Русские реплики внешнего громкоговорителя](exterior-charge-voice.md)
 

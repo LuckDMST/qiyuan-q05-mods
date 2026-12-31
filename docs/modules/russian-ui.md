@@ -2,7 +2,7 @@
 
 [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.99.95/qiyuan-q05-russian-ui-3.99.95.apk) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-ru-3.99.95) · [Все модули](../../README.md)
 
-Автор — [LuckDMST](https://github.com/LuckDMST)
+Автор — [LuckDMST](https://t.me/Luck_DMST)
 
 Модуль переводит подписи штатных приложений на центральном экране. На русском языке доступны настройки автомобиля, панель управления, виджеты и подсказки в штатных приложениях. Состав меню зависит от комплектации и версии ПО.
 

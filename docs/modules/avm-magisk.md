@@ -2,7 +2,7 @@
 
 [Скачать Q05 Сервис](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-2.0.92/q05-service-2.0.92.apk) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/magisk-avm-1.3) · [Все модули](../../README.md)
 
-Автор — [LuckDMST](https://github.com/LuckDMST)
+Автор — [LuckDMST](https://t.me/Luck_DMST)
 
 Модуль переводит предупреждение системы кругового обзора AVM, которое появляется при открытом багажнике. Он устанавливается через Magisk.
 

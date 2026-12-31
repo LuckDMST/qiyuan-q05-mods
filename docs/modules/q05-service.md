@@ -2,7 +2,7 @@
 
 [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-2.0.92/q05-service-2.0.92.apk) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-service-2.0.92) · [Все модули](../../README.md)
 
-Автор — [LuckDMST](https://github.com/LuckDMST)
+Автор — [LuckDMST](https://t.me/Luck_DMST)
 
 Установка, обновление и настройка модулей и приложений для головного устройства Changan Qiyuan Q05 B216. Нажмите кнопку режима вверху экрана, чтобы переключиться между простым и расширенным режимами. Сервис запомнит выбор.
 

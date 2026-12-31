@@ -1,6 +1,6 @@
 # Windows-установщик для Qiyuan Q05
 
-Автор — [LuckDMST](https://github.com/LuckDMST).
+Автор — [LuckDMST](https://t.me/Luck_DMST).
 
 [Скачать Windows-установщик](https://raw.githubusercontent.com/LuckDMST/qiyuan-q05-mods/main/Downloads/Q05-Windows-Installer-test.zip) · [Все модули](../README.md)
 

@@ -2,7 +2,7 @@
 
 [Скачать для переноса настроек](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.100/q05-navigation-0.100.apk) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/yandex-cluster-0.100) · [Все модули](../../README.md)
 
-Автор — [LuckDMST](https://github.com/LuckDMST)
+Автор — [LuckDMST](https://t.me/Luck_DMST)
 
 Для новой установки выберите [«Мост приборки» Игоря](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/cluster-bridge-0.9.22). Не включайте оба модуля одновременно.
 
