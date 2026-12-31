@@ -1,6 +1,6 @@
 # Q05 Сервис
 
-[Как установить](../../docs/modules/q05-service.md) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-service-2.0.66)
+[Как установить](../../docs/modules/q05-service.md) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-service-2.0.92)
 
 Кнопка вверху показывает режим, в который можно перейти одним нажатием. Сервис запомнит выбор. Тема меняется вместе с оформлением ГУ.
 

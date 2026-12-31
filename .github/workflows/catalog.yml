@@ -1,0 +1,20 @@
+name: Проверка ссылок каталога
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 .github/check_catalog.py
+        env:
+          GH_TOKEN: ${{ github.token }}

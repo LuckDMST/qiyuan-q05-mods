@@ -1,12 +1,10 @@
 # Рабочая область EzMod
 
-[Все модули](../../README.md)
+[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-workspace-0.4.6/q05-appworkspace-0.4.6.apk) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/app-workspace-0.4.6) · [Все модули](../../README.md)
+
+Автор — [LuckDMST](https://github.com/LuckDMST)
 
 Модуль подгоняет окно EzMod под свободное место на центральном экране, чтобы нижняя панель автомобиля не закрывала нужные элементы.
-
-## Скачать
-
-[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-workspace-code7/qiyuan-q05-app-workspace-code7.apk)
 
 ## Что понадобится
 

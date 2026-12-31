@@ -1,6 +1,8 @@
 # Масштаб приложений
 
-[Все модули](../../README.md)
+[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-app-scale-1.0.18/q05-app-scale-1.0.18-api102.apk) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-app-scale-1.0.18) · [Все модули](../../README.md)
+
+Авторы — [LuckDMST](https://github.com/LuckDMST) и [Игорь](https://t.me/IgorSpisivtsev)
 
 Модуль позволяет менять размер текста, кнопок и других элементов отдельных приложений. В поддерживаемых приложениях масштаб карты настраивается отдельно.
 
@@ -18,4 +20,4 @@
 
 Если масштабом приложения управляет DHU, меняйте его в DHU. Q05 Сервис сохранит прежние проценты и покажет, что масштаб управляется DHU.
 
-Авторы — [LuckDMST](https://github.com/LuckDMST) и [Игорь](https://t.me/IgorSpisivtsev).
+![Масштаб приложений в Q05 Сервисе](../../screenshots/q05-service/07-service-scale.png)

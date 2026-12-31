@@ -6,29 +6,51 @@
 
 ## Windows-установщик
 
-[Скачать установщик и прочитать инструкцию](docs/windows-installer.md) — диагностика, получение root и установка русификации для поддерживаемых B216. Полный сценарий русификации на SWC.1460 ещё не подтверждён.
+[Скачать установщик и прочитать инструкцию](docs/windows-installer.md) — диагностика, получение root и установка русификации для поддерживаемых B216. Для SWC.1460 начните с диагностики. Полная установка на этой прошивке пока не гарантирована.
 
 ## С чего начать
 
-1. Найдите нужную функцию в таблице и откройте её инструкцию.
+1. Найдите нужную функцию в одном из двух списков и откройте её инструкцию.
 2. Проверьте требования к автомобилю и установленным программам.
-3. Для большинства Android-модулей нужны B216 и LSPosed. Для предупреждений камер используется Magisk, а обновление ресурсов приборки устанавливается через Q05 Сервис.
+3. Устанавливайте модули на стоянке в режиме P. Для большинства модулей Android нужен LSPosed, для системных ZIP-модулей — Magisk.
 4. Перед включением русского интерфейса отключите в LSPosed другие русификаторы для тех же приложений. Для каждого приложения оставляйте включённым только один переводчик.
 
-## Модули
+## Мои разработки
 
-| Модуль | Что делает | Скачать или установить |
-| --- | --- | --- |
-| [Q05 Русский интерфейс](docs/modules/russian-ui.md) | Переводит меню, настройки автомобиля, виджеты и подсказки на центральном экране. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.99.95/qiyuan-q05-russian-ui-3.99.95.apk) |
-| [Навигация на приборке](docs/modules/cluster-navigation.md) | Выводит карту Яндекс Навигатора на приборку по свайпу тремя пальцами. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.98/q05-navigation-0.98.apk)<br>[Установщик Windows](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/yandex-cluster-0.95-test/Qiyuan-Q05-B216-Cluster-Navigation.zip) |
-| [Масштаб приложений](docs/modules/app-scale.md) | Меняет размер выбранных приложений; совместимый вариант выбирается по версии LSPosed. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-app-scale-1.0.18/q05-app-scale-1.0.18-api102.apk) |
-| [Интерфейс и настройки](docs/modules/interface-tweaks.md) | Добавляет виджеты кресел, настройки нижней панели, разделение экрана и автозагрузку приложений. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.286/q05-interface-0.1.286.apk) |
-| [Рабочая область EzMod](docs/modules/app-workspace.md) | Подгоняет окно EzMod, чтобы нижняя панель не закрывала элементы управления. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-workspace-code7/qiyuan-q05-app-workspace-code7.apk) |
-| [Русская озвучка Алисы](docs/modules/russian-voice.md) | Озвучивает по-русски поддерживаемые фразы штатной системы TSpeech. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code17/q05-alice-voice-code17.apk) |
-| [Q05 Голосовой помощник](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-giga-asr-0.41-q05-app-label) | Распознаёт русскую речь и выполняет поддерживаемые команды автомобиля. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-giga-asr-0.41-q05-app-label/q05-giga-asr-0.41-q05-app-label.apk) |
-| [Предупреждения камер 360°](docs/modules/avm-magisk.md) | Переводит предупреждение системы кругового обзора. | [Описание и ZIP-файлы](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/magisk-avm-1.3) |
-| [Русский интерфейс приборки](docs/modules/native-cluster.md) | Переводит подписи нативной Linux-приборки. | [Обновить через Q05 Сервис](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-2.0.92/q05-service-2.0.92.apk) |
-| [Q05 Сервис](docs/modules/q05-service.md) | Устанавливает и настраивает модули и приложения, ищет стабильные обновления в GitHub Releases. | [Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-2.0.92/q05-service-2.0.92.apk) |
+| Модуль и инструкция | Автор | Что делает | Установка |
+| --- | --- | --- | --- |
+| [Q05 Сервис](docs/modules/q05-service.md) | [LuckDMST](https://github.com/LuckDMST) | Установка и обновление модулей | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-2.0.92/q05-service-2.0.92.apk) |
+| [Русский интерфейс](docs/modules/russian-ui.md) | [LuckDMST](https://github.com/LuckDMST) | Перевод меню, климата и настроек автомобиля | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.99.95/qiyuan-q05-russian-ui-3.99.95.apk) |
+| [Интерфейс и настройки](docs/modules/interface-tweaks.md) | [LuckDMST](https://github.com/LuckDMST) | Нижняя панель, виджеты кресел и разделение экрана | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.286/q05-interface-0.1.286.apk) |
+| [Масштаб приложений](docs/modules/app-scale.md) | [LuckDMST](https://github.com/LuckDMST) и [Игорь](https://t.me/IgorSpisivtsev) | Размер текста, кнопок и карт. Нужен LSPosed API 102 | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-app-scale-1.0.18/q05-app-scale-1.0.18-api102.apk) |
+| [Рабочая область EzMod](docs/modules/app-workspace.md) | [LuckDMST](https://github.com/LuckDMST) | Кнопки EzMod над нижней панелью | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-workspace-0.4.6/q05-appworkspace-0.4.6.apk) |
+| [Русская озвучка Алисы](docs/modules/russian-voice.md) | [LuckDMST](https://github.com/LuckDMST) | Русские ответы штатного помощника в салоне | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code25/alice-voice-0.25.apk) |
+| [Камеры 360°](docs/modules/avm-magisk.md) | [LuckDMST](https://github.com/LuckDMST) | Перевод предупреждения об открытом багажнике | [Через Сервис](docs/modules/avm-magisk.md) |
+| [Перевод приборки](docs/modules/native-cluster.md) | [LuckDMST](https://github.com/LuckDMST) | Русские подписи и сообщения на приборке B216 с SWC.1371 | [Через Сервис](docs/modules/native-cluster.md) |
+| [Озвучка зарядки](docs/modules/exterior-charge-voice.md) | [LuckDMST](https://github.com/LuckDMST) | Четыре фразы внешнего громкоговорителя | [Через Сервис](docs/modules/exterior-charge-voice.md) |
+
+## Сторонние модули
+
+| Модуль и инструкция | Автор | Что делает | Установка |
+| --- | --- | --- | --- |
+| [Мост приборки](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/cluster-bridge-0.9.22) | [Игорь](https://t.me/IgorSpisivtsev) | Навигация на приборке | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/cluster-bridge-0.9.22/cluster-bridge-vector-0.9.22.apk) |
+| [Перевод приборки (Magisk)](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/b216-cluster-ui-0.6.0) | [Игорь](https://t.me/IgorSpisivtsev) | Русские подписи на приборке, включая SDA OS-N 1.2.2 | [ZIP](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/b216-cluster-ui-0.6.0/b216-cluster-ui-0.6.0.zip) |
+| [DHU Apps Mods Vector](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/dhu-apps-mods-1.51) | [Игорь](https://t.me/IgorSpisivtsev) | Настройка интерфейса приложений и масштаба карты | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/dhu-apps-mods-1.51/dhu-apps-mods-vector-1.51.apk) |
+| [DHU Q05 Integration](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/dhu-q05-integration-1.8) | [Игорь](https://t.me/IgorSpisivtsev) | Навигация в штатном лаунчере | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/dhu-q05-integration-1.8/dhu-q05-integration-1.8.apk) |
+| [Часы MCU](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/b216-mcu-clock-0.4.0) | [Игорь](https://t.me/IgorSpisivtsev) | Синхронизация времени и часового пояса | [ZIP](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/b216-mcu-clock-0.4.0/b216-mcu-clock-0.4.0.zip) |
+| [Звук при звонках Bluetooth](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/b216-hfp-latency-0.2.1) | [Игорь](https://t.me/IgorSpisivtsev) | Коррекция задержки звука при разговоре | [ZIP](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/b216-hfp-latency-0.2.1/b216-hfp-latency-0.2.1.zip) |
+| [QWidgets](https://github.com/wancheez/qwidgets) | evg-zlg и Wancheez | Виджеты для главного экрана | [У автора](https://github.com/wancheez/qwidgets/releases/tag/v1.1.1) |
+
+**Как выбрать перевод приборки.** Сначала сверьте прошивку с инструкцией. Выберите один перевод. Если другой модуль уже изменил ресурсы приборки, восстановите штатные файлы перед переходом.
+
+**Если раньше использовали «Навигацию на приборке»**, [перенесите настройки масштаба](docs/modules/cluster-navigation.md). Для новой установки выберите [«Мост приборки»](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/cluster-bridge-0.9.22).
+
+<details>
+<summary>Архив моих разработок</summary>
+
+[Голосовой помощник Q05](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-giga-asr-0.41-q05-app-label) — ранняя версия. Новая версия на GigaAM в разработке.
+
+</details>
 
 ## Q05 Сервис
 
@@ -38,7 +60,7 @@
 | --- | --- |
 | [![Главная в светлой теме](screenshots/q05-service/01-home-light.png)](screenshots/q05-service/01-home-light.png) | [![Модули в тёмной теме](screenshots/q05-service/04-modules-dark.png)](screenshots/q05-service/04-modules-dark.png) |
 
-[Оба режима в светлой и тёмной темах](screenshots/q05-service/README.md) · [Как установить и обновить](docs/modules/q05-service.md) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-service-2.0.66)
+[Оба режима в светлой и тёмной темах](screenshots/q05-service/README.md) · [Как установить и обновить](docs/modules/q05-service.md) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/q05-service-2.0.92)
 
 ## Примеры проекта
 

@@ -1,8 +1,8 @@
 # Windows-установщик для Qiyuan Q05
 
-Автор проекта: [LuckDMST](https://github.com/LuckDMST).
+Автор — [LuckDMST](https://github.com/LuckDMST).
 
-[Скачать Windows-установщик](https://raw.githubusercontent.com/LuckDMST/qiyuan-q05-mods/main/Downloads/Q05-Windows-Installer-test.zip) · [SHA256](https://raw.githubusercontent.com/LuckDMST/qiyuan-q05-mods/main/Downloads/Q05-Windows-Installer-test.zip.sha256)
+[Скачать Windows-установщик](https://raw.githubusercontent.com/LuckDMST/qiyuan-q05-mods/main/Downloads/Q05-Windows-Installer-test.zip) · [Все модули](../README.md)
 
 ## Кому подходит
 
@@ -28,5 +28,3 @@
 5. **Включение перевода.** В Q05 Сервисе включите установленный модуль и необходимые области действия. Для одних и тех же приложений оставьте включённым только один русификатор. Выполните предлагаемый перезапуск и проверьте интерфейс.
 
 Если операция прервалась, сохраните папки установщика и следуйте его подсказке. В подробном меню проверка загрузочной операции — **5 → 8**, прерванной установки APK — **5 → 9**, LSPosed — **5 → 10**. При обращении за помощью приложите соответствующий отчёт из `Reports`, предварительно удалив личные данные.
-
-SHA256 ZIP: `59a705781e6f135e746ed78ce8104fcde38a4c7225ae4492fa6218a54fb93978`.

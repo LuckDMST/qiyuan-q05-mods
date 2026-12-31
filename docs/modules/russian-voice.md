@@ -1,12 +1,12 @@
 # Русская озвучка Алисы
 
-[Все модули](../../README.md) · [Русские реплики внешнего громкоговорителя](exterior-charge-voice.md)
+[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code25/alice-voice-0.25.apk) · [Что изменилось](https://github.com/LuckDMST/qiyuan-q05-mods/releases/tag/alice-voice-code25) · [Все модули](../../README.md)
+
+Автор — [LuckDMST](https://github.com/LuckDMST)
+
+[Русские реплики внешнего громкоговорителя](exterior-charge-voice.md)
 
 Этот Android-модуль заменяет отдельные штатные реплики TSpeech русскими записями голоса Алисы. Он сопоставляет поддерживаемые фразы с готовыми аудиоклипами.
-
-## Скачать
-
-[Скачать APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code14/q05-alice-voice-code14.apk)
 
 ## Что понадобится
 
@@ -21,4 +21,4 @@
 
 ## Как разрабатывался голосовой помощник
 
-При разработке решения я изучал проект [changan-a06-ru-assistant](https://github.com/voronoff2803/changan-a06-ru-assistant). Это внешний проект, который помог изучить возможный подход. Модуль на этой странице описывает замену поддерживаемых фраз TSpeech. Он не является копией или полной реализацией указанного проекта.
+При разработке решения я изучал проект [changan-a06-ru-assistant](https://github.com/voronoff2803/changan-a06-ru-assistant).
