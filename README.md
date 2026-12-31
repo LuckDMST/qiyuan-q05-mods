@@ -17,17 +17,19 @@
 
 ## Мои разработки
 
+[Мой профиль на GitHub](https://github.com/LuckDMST) · [Написать в Telegram](https://t.me/Luck_DMST)
+
 | Модуль и инструкция | Автор | Что делает | Установка |
 | --- | --- | --- | --- |
-| [Q05 Сервис](docs/modules/q05-service.md) | [LuckDMST](https://github.com/LuckDMST) | Установка и обновление модулей | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-2.0.92/q05-service-2.0.92.apk) |
-| [Русский интерфейс](docs/modules/russian-ui.md) | [LuckDMST](https://github.com/LuckDMST) | Перевод меню, климата и настроек автомобиля | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.99.95/qiyuan-q05-russian-ui-3.99.95.apk) |
-| [Интерфейс и настройки](docs/modules/interface-tweaks.md) | [LuckDMST](https://github.com/LuckDMST) | Нижняя панель, виджеты кресел и разделение экрана | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.286/q05-interface-0.1.286.apk) |
-| [Масштаб приложений](docs/modules/app-scale.md) | [LuckDMST](https://github.com/LuckDMST) и [Игорь](https://t.me/IgorSpisivtsev) | Размер текста, кнопок и карт. Нужен LSPosed API 102 | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-app-scale-1.0.18/q05-app-scale-1.0.18-api102.apk) |
-| [Рабочая область EzMod](docs/modules/app-workspace.md) | [LuckDMST](https://github.com/LuckDMST) | Кнопки EzMod над нижней панелью | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-workspace-0.4.6/q05-appworkspace-0.4.6.apk) |
-| [Русская озвучка Алисы](docs/modules/russian-voice.md) | [LuckDMST](https://github.com/LuckDMST) | Русские ответы штатного помощника в салоне | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code25/alice-voice-0.25.apk) |
-| [Камеры 360°](docs/modules/avm-magisk.md) | [LuckDMST](https://github.com/LuckDMST) | Перевод предупреждения об открытом багажнике | [Через Сервис](docs/modules/avm-magisk.md) |
-| [Перевод приборки](docs/modules/native-cluster.md) | [LuckDMST](https://github.com/LuckDMST) | Русские подписи и сообщения на приборке B216 с SWC.1371 | [Через Сервис](docs/modules/native-cluster.md) |
-| [Озвучка зарядки](docs/modules/exterior-charge-voice.md) | [LuckDMST](https://github.com/LuckDMST) | Четыре фразы внешнего громкоговорителя | [Через Сервис](docs/modules/exterior-charge-voice.md) |
+| [Q05 Сервис](docs/modules/q05-service.md) | [LuckDMST](https://t.me/Luck_DMST) | Установка и обновление модулей | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-service-2.0.92/q05-service-2.0.92.apk) |
+| [Русский интерфейс](docs/modules/russian-ui.md) | [LuckDMST](https://t.me/Luck_DMST) | Перевод меню, климата и настроек автомобиля | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-ru-3.99.95/qiyuan-q05-russian-ui-3.99.95.apk) |
+| [Интерфейс и настройки](docs/modules/interface-tweaks.md) | [LuckDMST](https://t.me/Luck_DMST) | Нижняя панель, виджеты кресел и разделение экрана | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-tweaks-0.1.286/q05-interface-0.1.286.apk) |
+| [Масштаб приложений](docs/modules/app-scale.md) | [LuckDMST](https://t.me/Luck_DMST) и [Игорь](https://t.me/IgorSpisivtsev) | Размер текста, кнопок и карт. Нужен LSPosed API 102 | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/q05-app-scale-1.0.18/q05-app-scale-1.0.18-api102.apk) |
+| [Рабочая область EzMod](docs/modules/app-workspace.md) | [LuckDMST](https://t.me/Luck_DMST) | Кнопки EzMod над нижней панелью | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/app-workspace-0.4.6/q05-appworkspace-0.4.6.apk) |
+| [Русская озвучка Алисы](docs/modules/russian-voice.md) | [LuckDMST](https://t.me/Luck_DMST) | Русские ответы штатного помощника в салоне | [APK](https://github.com/LuckDMST/qiyuan-q05-mods/releases/download/alice-voice-code25/alice-voice-0.25.apk) |
+| [Камеры 360°](docs/modules/avm-magisk.md) | [LuckDMST](https://t.me/Luck_DMST) | Перевод предупреждения об открытом багажнике | [Через Сервис](docs/modules/avm-magisk.md) |
+| [Перевод приборки](docs/modules/native-cluster.md) | [LuckDMST](https://t.me/Luck_DMST) | Русские подписи и сообщения на приборке B216 с SWC.1371 | [Через Сервис](docs/modules/native-cluster.md) |
+| [Озвучка зарядки](docs/modules/exterior-charge-voice.md) | [LuckDMST](https://t.me/Luck_DMST) | Четыре фразы внешнего громкоговорителя | [Через Сервис](docs/modules/exterior-charge-voice.md) |
 
 ## Сторонние модули
 
